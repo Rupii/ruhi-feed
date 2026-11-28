@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:10:08+00:00",
+ "updated": "2026-11-28T18:49:25+00:00",
  "count": 58,
  "stories": [
   {
@@ -12,11 +12,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Trump-linked crypto token WLFI plunges 50% to record lows",
-   "blurb": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
+   "headline": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+   "blurb": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
    "source": "CoinDesk",
-   "ts": "2026-11-28T09:32:51+00:00",
-   "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+   "ts": "2026-11-28T16:01:54+00:00",
+   "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
   },
   {
    "category": "Gold",
@@ -28,35 +28,35 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-   "blurb": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+   "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+   "blurb": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
    "source": "BBC",
-   "ts": "2026-11-28T07:31:14+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T18:01:05+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Butcher blames costs for closure after 127 years",
-   "blurb": "Bennett Butchers in Spalding says rises in National Insurance and energy have made it \"unviable\".",
+   "headline": "Being scammed is 'such a challenge to overcome'",
+   "blurb": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
    "source": "BBC",
-   "ts": "2026-11-28T07:18:47+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T15:05:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Texas AG-elect won't defend Ten Commandments classroom law",
-   "blurb": "Texas Attorney General-elect Nathan Johnson (D) said he won’t defend a state law that directs public schools to put the Ten Commandments in classrooms when he takes office in January. Johnson told The Dallas Morning News that in his jurisprudential opinion, the “law is unconstitutional.” \"The court will have the ultimate say as to what's...",
+   "headline": "Canada new border entry laws, modeled after CBP, to go into effect in December",
+   "blurb": "New rules for crossing the Canadian border are set to take effect on Dec. 1, making an end its Remote Area Border Crossing (RABC) Program and shifting to a U.S. Customs and Border Protection-like approach. Going forward, all travelers entering Canada will have to report their arrival through designated telephone reporting sites, according to a press...",
    "source": "The Hill",
-   "ts": "2026-11-28T03:44:48+00:00",
-   "url": "https://thehill.com/homenews/state-watch/6245846-texas-ag-johnson-ten-commandments/"
+   "ts": "2026-11-28T18:14:35+00:00",
+   "url": "https://thehill.com/policy/international/6246114-new-canadian-border-rules-cbp/"
   },
   {
    "category": "India Politics",
-   "headline": "Thirupparankundram row: 'Deepathoon' lamp lighting likely at 5:00 p.m.; SC-appointed receivers climb hill",
-   "blurb": "Supreme Court declared that Executive authorities had wilfully disobeyed the orders of the court over the failure to light the ceremonial Karthigai Deepam at the disputed stone pillar on Thirupparankundram",
+   "headline": "NDSA team inspects safety at Polavaram project",
+   "blurb": "The team reviews safety measures adopted since the construction began, instrumentation installed and data collected to assess condition and performance of the structures",
    "source": "The Hindu",
-   "ts": "2026-11-28T10:05:06+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/thiruparankundram-deepam-issue-supreme-court-contempt-tamil-nadu-karthigai-deepam-deepathoon-row-live-updates-november-28-2026/article71753437.ece"
+   "ts": "2026-11-28T18:37:40+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ndsa-team-inspects-safety-at-polavaram-project/article71755086.ece"
   },
   {
    "category": "AI",
@@ -76,11 +76,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
-   "blurb": "The prediction market is pitching protection against tariffs, weather and other business risks as courts challenge its ability to offer sports wagers.",
+   "headline": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+   "blurb": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
    "source": "CoinDesk",
-   "ts": "2026-11-27T13:19:10+00:00",
-   "url": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports"
+   "ts": "2026-11-28T14:00:00+00:00",
+   "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it"
   },
   {
    "category": "Gold",
@@ -92,35 +92,35 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Eight killed in Peruvian military helicopter crash",
-   "blurb": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
+   "headline": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "blurb": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
    "source": "BBC",
-   "ts": "2026-11-28T04:19:16+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T16:53:20+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Will new energy fixes cost more in January?",
-   "blurb": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+   "headline": "Christmas market 'absolutely vital' for businesses",
+   "blurb": "The Truro market began on 21 November.",
    "source": "BBC",
-   "ts": "2026-11-27T16:05:32+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T12:09:09+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Dean says 'Pennsylvania deserves better' as she mulls challenging Fetterman",
-   "blurb": "Rep. Madeleine Dean (D-Pa.) said she believed “Pennsylvania deserves better” amid speculation that she may launch a Senate bid in 2028 for Sen. John Fetterman's (D-Pa.) seat. She stated Sunday on NBC’s “Meet the Press” that she was taking her time to “seriously consider” the possibility of running. “I've known John a long time, and...",
+   "headline": "France is facing a fiscal reckoning. The US should pay attention.",
+   "blurb": "The lesson for the U.S. from France is that it could happen here.",
    "source": "The Hill",
-   "ts": "2026-11-28T01:27:03+00:00",
-   "url": "https://thehill.com/homenews/house/6245814-madeleine-dean-senate-bid-fetterman/"
+   "ts": "2026-11-28T18:00:00+00:00",
+   "url": "https://thehill.com/opinion/finance/6242022-france-riots-us-fiscal-crisis/"
   },
   {
    "category": "India Politics",
-   "headline": "Tamil Nadu library scam: Every reader of a spurious book becomes an invisible victim of an unpardonable crime, says Special Court",
-   "blurb": "Special Judge L.S. Sathiyamurthy also states that filling the shelves of a library with fake books containing misleading content by fictitious authors is a grave offence against civilization and culture",
+   "headline": "Input subsidies must reach farmers affected by drought and cyclones without delay, says Andhra Pradesh CM",
+   "blurb": "Proposals seeking ₹2,459 crore from State Disaster Response Fund to compensate for the losses caused to farmers by El Nino-induced drought and cyclones Arnav and Murasu, officials inform Naidu",
    "source": "The Hindu",
-   "ts": "2026-11-28T10:03:23+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-library-scam-every-reader-of-a-spurious-book-becomes-an-invisible-victim-of-an-unpardonable-crime-says-special-court/article71753901.ece"
+   "ts": "2026-11-28T18:36:15+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/input-subsidies-must-reach-farmers-affected-by-drought-and-cyclones-without-delay-says-andhra-pradesh-cm/article71754715.ece"
   },
   {
    "category": "AI",
@@ -140,43 +140,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-   "blurb": "Your day-ahead look for Nov. 27, 2026",
+   "headline": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+   "blurb": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
    "source": "CoinDesk",
-   "ts": "2026-11-27T12:16:07+00:00",
-   "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13"
+   "ts": "2026-11-28T13:02:18+00:00",
+   "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
   },
   {
    "category": "Geopolitics",
-   "headline": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-   "blurb": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
+   "headline": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+   "blurb": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
    "source": "BBC",
-   "ts": "2026-11-28T04:13:45+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T16:18:58+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "My self-care ritual is a meal at a fancy restaurant - on my own",
-   "blurb": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
+   "headline": "Poundland closure 'big loss' for former mining town",
+   "blurb": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne.",
    "source": "BBC",
-   "ts": "2026-11-27T10:10:36+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T12:07:08+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Mamdani recovering after 'successful' Achilles surgery",
-   "blurb": "New York City Mayor Zohran Mamdani is recovering at Gracie Mansion—the mayor's official residence—following a “successful” surgery on his injured Achilles, which was caused by a recreational soccer game earlier this month. “Today, Mayor Zohran Kwame Mamdani underwent a surgical procedure to repair his Achilles tendon,” Joe Calvello, Mamdani’s press secretary, said in a statement. ...",
+   "headline": "Bipartisan lawmakers mourn 'trailblazer' New York state Sen. Stewart-Cousins",
+   "blurb": "New York lawmakers are lauding late state Senate Majority Leader Andrea Stewart-Cousins (D) as a history-maker in Empire State politics after she died Friday at age 76, just days after her caucus selected her to serve another term as leader. Stewart-Cousins was the first woman to lead a state legislative chamber in New York. She...",
    "source": "The Hill",
-   "ts": "2026-11-28T00:33:21+00:00",
-   "url": "https://thehill.com/homenews/state-watch/6245795-nyc-mayor-achilles-surgery-success/"
+   "ts": "2026-11-28T17:56:01+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6246105-new-york-senate-leader-death-tributes/"
   },
   {
    "category": "India Politics",
-   "headline": "Supreme Court refuses to entertain plea to reduce minimum age for contesting elections",
-   "blurb": "When the bench observed that it was not an appropriate petition, the counsel said, ‘The respondent can just inform the petitioner what is the outcome of his representation’",
+   "headline": "AI stack to streamline legal governance, litigation management in Andhra Pradesh, says CM Naidu",
+   "blurb": "The initiative enables legal scrutiny of proposed G.O.s, administrative decisions, and agreements before they are issued to prevent disputes, besides real-time monitoring of court directions, compliance, says Naidu",
    "source": "The Hindu",
-   "ts": "2026-11-28T10:02:51+00:00",
-   "url": "https://www.thehindu.com/news/national/supreme-court-refuses-to-entertain-plea-to-reduce-minimum-age-for-contesting-elections/article71753945.ece"
+   "ts": "2026-11-28T18:34:41+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/ai-stack-to-streamline-legal-governance-litigation-management-in-andhra-pradesh-says-cm-naidu/article71754370.ece"
   },
   {
    "category": "AI",
@@ -196,43 +196,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-   "blurb": "Bitcoin (BTC) has risen 1.8% since midnight UTC to around $61,600 and is on course to end seven straight weekly losses.",
+   "headline": "Trump-linked crypto token WLFI plunges 50% to record lows",
+   "blurb": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
    "source": "CoinDesk",
-   "ts": "2026-11-27T11:45:47+00:00",
-   "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound"
+   "ts": "2026-11-28T09:32:51+00:00",
+   "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
   },
   {
    "category": "Geopolitics",
-   "headline": "Nigeria's acting legend who was loved across Africa and beyond",
-   "blurb": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
+   "headline": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+   "blurb": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
    "source": "BBC",
-   "ts": "2026-11-28T01:20:35+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T14:10:01+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "'We're scared to turn our heating on'",
-   "blurb": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
+   "headline": "Butcher blames costs for closure after 127 years",
+   "blurb": "Bennett Butchers in Spalding says rises in National Insurance and energy have made it \"unviable\".",
    "source": "BBC",
-   "ts": "2026-11-27T08:47:00+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T07:18:47+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "15 hospitalized in potential Thanksgiving food poisoning at Florida medical center",
-   "blurb": "Fifteen people were hospitalized due to possible food poisoning from Leon Medical Center headquarters' Thanksgiving event, according to Miami-Dade Fire Rescue officials. Miami-Dade Fire Rescue told a local NBC affiliate that crews responded to reports of potential food poisoning before the call was shifted to a Level 1 mass casualty incident. The agency continued that...",
+   "headline": "Live updates: Postponed Macy's parade ends; Democrats prepare for Congress takeover",
+   "blurb": "The Macy’s Thanksgiving Day Parade wrapped up Saturday afternoon with clear skies after it was postponed for the first time in the event's 100-year history due to poor weather conditions. Officials opted to delay the iconic New York City celebration as severe storms and flooding rocked the Northeast — causing Govs. Kathy Hochul (D) of...",
    "source": "The Hill",
-   "ts": "2026-11-27T23:47:03+00:00",
-   "url": "https://thehill.com/homenews/state-watch/6245776-leon-medical-center-food-poisoning/"
+   "ts": "2026-11-28T17:07:53+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress/"
   },
   {
    "category": "India Politics",
-   "headline": "Delimitation is about gerrymandering, nothing to do with women’s reservation: Arundhati Roy",
-   "blurb": "Full text of Arundhati Roy’s speech delivered at the National Conclave of Writers & Artists",
+   "headline": "Road-rage robbery case cracked; gang involved in chain snatching, extortion and drug peddling busted",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-11-28T09:59:48+00:00",
-   "url": "https://www.thehindu.com/news/national/delimitation-is-about-gerrymandering-nothing-to-do-with-womens-reservation-arundhati-roy/article71754110.ece"
+   "ts": "2026-11-28T18:33:27+00:00",
+   "url": "https://www.thehindu.com/news/national/karnataka/staged-road-rage-robbery-cracked-gang-involved-in-chain-snatching-extortion-and-drug-peddling-busted/article71754994.ece"
   },
   {
    "category": "AI",
@@ -252,43 +252,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-   "blurb": "Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance.",
+   "headline": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
+   "blurb": "The prediction market is pitching protection against tariffs, weather and other business risks as courts challenge its ability to offer sports wagers.",
    "source": "CoinDesk",
-   "ts": "2026-11-27T11:34:37+00:00",
-   "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains"
+   "ts": "2026-11-27T13:19:10+00:00",
+   "url": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports"
   },
   {
    "category": "Geopolitics",
-   "headline": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-   "blurb": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
+   "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+   "blurb": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
    "source": "BBC",
-   "ts": "2026-11-28T00:56:55+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T11:35:34+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "How much is your rent in Birmingham?",
-   "blurb": "We ask people in the UK's second biggest how much they pay for their homes.",
+   "headline": "Will new energy fixes cost more in January?",
+   "blurb": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
    "source": "BBC",
-   "ts": "2026-11-27T06:11:32+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-27T16:05:32+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Meta whistleblower says gag order reminiscent of '1984'",
-   "blurb": "Sarah Wynn-Williams, a former Facebook employee whose book warned about the company’s power, said a gag order preventing her from speaking about the tech giant was akin to the reality in George Orwell’s “1984” novel. “Control what people are allowed to remember or what they are allowed to know, and you control what they are...",
+   "headline": "Libraries are the last bastion of affordability",
+   "blurb": "As voters prioritize affordability, advocates urge federal and local governments to protect public library funding against ongoing budget cuts and tax reforms.",
    "source": "The Hill",
-   "ts": "2026-11-27T23:08:04+00:00",
-   "url": "https://thehill.com/policy/technology/6245761-sarah-wynn-williams-meta-gag-order/"
+   "ts": "2026-11-28T17:00:00+00:00",
+   "url": "https://thehill.com/opinion/congress-blog/economy-budget/6245553-public-library-funding-threatened/"
   },
   {
    "category": "India Politics",
-   "headline": "Delimitation Bill a bid to reduce political representation of south Indian States: Chennithala",
-   "blurb": "The Minister, in a statement on Saturday (November 28, 2026), said the Bharatiya Janata Party (BJP) was implementing its agenda of political interests and cementing power.",
+   "headline": "83.5 lakh people to vote in second phase of panchayat polls in Andhra Pradesh today",
+   "blurb": "Polling to be held in 3,880 panchayats across 27 districts; 10,295 candidates in the fray for sarpanch posts; officials have identified 1,840 hyper sensitive and 8,164 sensitive polling stations",
    "source": "The Hindu",
-   "ts": "2026-11-28T09:59:43+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/delimitation-bill-a-bid-to-reduce-political-representation-of-south-indian-states-chennithala/article71754017.ece"
+   "ts": "2026-11-28T18:32:06+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/835-lakh-people-to-vote-in-second-phase-of-panchayat-polls-in-andhra-pradesh-today/article71754216.ece"
   },
   {
    "category": "AI",
@@ -308,43 +308,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-   "blurb": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and banks holding bitcoin.",
+   "headline": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
+   "blurb": "Your day-ahead look for Nov. 27, 2026",
    "source": "CoinDesk",
-   "ts": "2026-11-27T11:22:42+00:00",
-   "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin"
+   "ts": "2026-11-27T12:16:07+00:00",
+   "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13"
   },
   {
    "category": "Geopolitics",
-   "headline": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-   "blurb": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
+   "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "blurb": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
    "source": "BBC",
-   "ts": "2026-11-28T00:50:11+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T10:34:58+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "The food bank helping pet owners with rising bills",
-   "blurb": "RSPCA hands out food, vet vouchers, cat litter and toys to pet owners struggling with bills.",
+   "headline": "My self-care ritual is a meal at a fancy restaurant - on my own",
+   "blurb": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry.",
    "source": "BBC",
-   "ts": "2026-11-27T06:11:13+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c623jgz7zmg8o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-27T10:10:36+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Employees at GTA 6 developer Rockstar Games reject union",
-   "blurb": "Employees at Rockstar Games, the developer behind “Grand Theft Auto VI,” overwhelmingly voted against recognizing a union this week. In a Thursday vote, 75.3 percent of employees, or 1,163 team members, voted against recognizing the Rockstar Game Workers Union with the Independent Workers of Great Britain (IWGB), while 24.7 percent, or 381 members, voted in...",
+   "headline": "Let's go retro: Today’s cyber chaos may need an analog solution",
+   "blurb": "Isn’t the advance of technology supposed to make our lives better?",
    "source": "The Hill",
-   "ts": "2026-11-27T22:56:41+00:00",
-   "url": "https://thehill.com/blogs/in-the-know/6245743-rockstar-employees-reject-union/"
+   "ts": "2026-11-28T17:00:00+00:00",
+   "url": "https://thehill.com/opinion/technology/6241265-unhackable-retro-towns/"
   },
   {
    "category": "India Politics",
-   "headline": "Rahul, Akhilesh, Mamata to participate in ‘Constitution Protection March’ in Bhopal",
-   "blurb": "The Madhya Pradesh Congress says the December 12 march could draw 1 lakh to 1.5 lakh people, though the venue permission is still pending with the administration",
+   "headline": "Auto drivers stage protest seeking financial aid",
+   "blurb": "Union seeks ₹20,000 assistance, including 2024 arrears; alleges that the government has failed to honour its pre-election promises",
    "source": "The Hindu",
-   "ts": "2026-11-28T09:59:17+00:00",
-   "url": "https://www.thehindu.com/news/national/rahul-akhilesh-mamata-to-participate-in-constitution-protection-march-in-bhopal/article71754029.ece"
+   "ts": "2026-11-28T18:31:32+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/auto-drivers-stage-protest-seeking-financial-aid/article71754352.ece"
   },
   {
    "category": "AI",
@@ -364,43 +364,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Injective asks SEC to allow order books for tokenized stock trading",
-   "blurb": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to open stock trading to order-book systems.",
+   "headline": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
+   "blurb": "Bitcoin (BTC) has risen 1.8% since midnight UTC to around $61,600 and is on course to end seven straight weekly losses.",
    "source": "CoinDesk",
-   "ts": "2026-11-27T11:07:17+00:00",
-   "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading"
+   "ts": "2026-11-27T11:45:47+00:00",
+   "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound"
   },
   {
    "category": "Geopolitics",
-   "headline": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
-   "blurb": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+   "headline": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+   "blurb": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
    "source": "BBC",
-   "ts": "2026-11-28T00:05:17+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T07:31:14+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-   "blurb": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
+   "headline": "'We're scared to turn our heating on'",
+   "blurb": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
    "source": "BBC",
-   "ts": "2026-11-27T00:58:49+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-27T08:47:00+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/c6jd7yj4ve9xo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Russian sabotage spikes in Europe, including 'risk of mass-casualty incident': Analysis",
-   "blurb": "Incidents of sabotage blamed on Russia in Europe were up 16 percent year-over-year in September, according to a new report, which warns about the potential for a future “mass-casualty” event by Moscow. The report from the International Institute for Strategic Studies (IISS) said the Kremlin's “unconventional war” on Europe has included attacks on critical infrastructure...",
+   "headline": "5 people who could run for president as independents",
+   "blurb": "As the 2028 presidential race starts to take shape, potential White House hopefuls could try to break the political duopoly with independent or third-party bids. Independents had hoped the midterm elections would offer a rare opportunity to buck the two-party system amid voter frustration with both the Republicans in power and the Democrats still grappling...",
    "source": "The Hill",
-   "ts": "2026-11-27T22:39:50+00:00",
-   "url": "https://thehill.com/policy/international/6245694-russian-sabotage-ukraine-war-zelensky-trump-putin-friend/"
+   "ts": "2026-11-28T17:00:00+00:00",
+   "url": "https://thehill.com/homenews/campaign/6244015-2028-presidential-race-possible-independents/"
   },
   {
    "category": "India Politics",
-   "headline": "Former High Court judges review arrangements at Thirupparankundram ahead of ‘deepathoon’ lamp lighting",
-   "blurb": "Temple administrators and the District Collector apprised the judges of the logistical measures currently in place to regulate crowd movement and maintain public order",
+   "headline": "Digital services have made India a global leader in telecom, says CGCA official",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-11-28T09:56:00+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/former-high-court-judges-review-arrangements-at-thirupparankundram-ahead-of-deepathoon-lamp-lighting-crpf-takes-over-security/article71753979.ece"
+   "ts": "2026-11-28T18:29:33+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/digital-services-have-made-india-a-global-leader-in-telecom-says-cgca-official/article71754936.ece"
   },
   {
    "category": "AI",
@@ -420,43 +420,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-   "blurb": "Banco B3 will issue the token, backed one-to-one by reais, and other financial institutions can join from launch.",
+   "headline": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
+   "blurb": "Stocks are broadly higher, but bitcoin has slipped back near $60,000, reversing a turkey day advance.",
    "source": "CoinDesk",
-   "ts": "2026-11-27T10:51:27+00:00",
-   "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin"
+   "ts": "2026-11-27T11:34:37+00:00",
+   "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains"
   },
   {
    "category": "Geopolitics",
-   "headline": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-   "blurb": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
+   "headline": "Eight killed in Peruvian military helicopter crash",
+   "blurb": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
    "source": "BBC",
-   "ts": "2026-11-27T23:02:35+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-28T04:19:16+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Why is there a shortage of 'wizard' elevator mechanics?",
-   "blurb": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+   "headline": "How much is your rent in Birmingham?",
+   "blurb": "We ask people in the UK's second biggest how much they pay for their homes.",
    "source": "BBC",
-   "ts": "2026-11-27T00:02:19+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-27T06:11:32+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "'SNL' caregiving sketch gives new momentum to bipartisan push in Congress",
-   "blurb": "A legislative push to support people who provide out-of-pocket care for their aging parents got a boost from a viral “Saturday Night Live” (\"SNL\") sketch that sparked renewed conversation about the reality of gender disparities in unpaid caregiving networks. The comedy sketch “Sister” drew laughter when it aired Nov. 14, but its truth has...",
+   "headline": "OCC shutters United Fidelity Bank, marking biggest US bank failure in 2 years",
+   "blurb": "Federal regulators closed Indiana-based United Fidelity Bank, handing over its nearly $6 billion assets to First Citizens Bank in the biggest U.S. bank failure in over two years. The Office of the Comptroller of the Currency (OCC) appointed Friday the Federal Deposit Insurance Corporation (FDIC) as receiver for United Fidelity, it announced in a press release....",
    "source": "The Hill",
-   "ts": "2026-11-27T22:00:00+00:00",
-   "url": "https://thehill.com/homenews/6243704-snl-skit-boosts-caregiver-legislation/"
+   "ts": "2026-11-28T16:39:10+00:00",
+   "url": "https://thehill.com/business/6246057-comptroller-united-fidelity-bank-failure/"
   },
   {
    "category": "India Politics",
-   "headline": "Methil Radhakrishnan receives Ezhuthachan Award, Keralam’s highest literary honour",
-   "blurb": "Methil Radhakrishnan is an original writer, says Keralam CM Satheesan while presenting Ezhuthachan Award to Radhakrishnan in Kozhikode",
+   "headline": "Cigarettes worth ₹50 lakh stolen from APMC warehouse",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-11-28T09:43:21+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/methil-radhakrishnan-receives-ezhuthachan-award-keralams-highest-literary-honour/article71753774.ece"
+   "ts": "2026-11-28T18:29:29+00:00",
+   "url": "https://www.thehindu.com/news/national/karnataka/cigarettes-worth-50-lakh-stolen-from-apmc-warehouse/article71755046.ece"
   },
   {
    "category": "AI",
