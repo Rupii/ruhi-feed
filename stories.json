@@ -1,7 +1,71 @@
 {
- "updated": "2026-11-30T07:54:50+00:00",
+ "updated": "2026-11-30T21:11:57+00:00",
  "count": 58,
  "stories": [
+  {
+   "category": "Equities",
+   "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
+   "blurb": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+   "source": "CNBC",
+   "ts": "2026-11-30T11:06:32+00:00",
+   "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+  },
+  {
+   "category": "Crypto",
+   "headline": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "blurb": "A paper produced with Anthropic’s Claude focuses on lattice-based cryptography, a potential defense against quantum computers, but does not threaten Bitcoin, researchers said.",
+   "source": "CoinDesk",
+   "ts": "2026-11-30T20:38:01+00:00",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe"
+  },
+  {
+   "category": "Gold",
+   "headline": "Gold Flashes Bullish Signals, But Bond Yields Warn Otherwise",
+   "blurb": "",
+   "source": "Investing.com",
+   "ts": "2026-11-30T19:54:00+00:00",
+   "url": "https://www.investing.com/analysis/gold-flashes-bullish-signals-but-bond-yields-warn-otherwise-200692568"
+  },
+  {
+   "category": "Geopolitics",
+   "headline": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+   "blurb": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+   "source": "BBC",
+   "ts": "2026-11-30T20:25:07+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "Macro",
+   "headline": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+   "blurb": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+   "source": "BBC",
+   "ts": "2026-11-30T18:40:42+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "US Politics",
+   "headline": "Jeffires urges Democrats to oppose procedural vote on permitting reform",
+   "blurb": "House Minority Leader Hakeem Jeffries (D-N.Y.) on Monday urged Democrats to vote against a procedural step toward a permitting reform bill — even if they support the underlying legislation. Before lawmakers vote on the measure, which seeks to speed up the buildout of the nation’s energy and other infrastructure projects, they will consider a “rule”...",
+   "source": "The Hill",
+   "ts": "2026-11-30T21:06:11+00:00",
+   "url": "https://thehill.com/policy/energy-environment/6249528-jeffires-democrats-permitting-reform-bill/"
+  },
+  {
+   "category": "India Politics",
+   "headline": "Delimitation Bill: Rahul, Rijiju urge each other to vote in favour of the opposite side",
+   "blurb": "Rahul Gandhi said he shared a good equation with people like Kiren Rijiju, Shivraj Singh Chouhan and Nitin Gadkari in the BJP, but certain other people in that party were \"hateful\"",
+   "source": "The Hindu",
+   "ts": "2026-11-30T20:34:32+00:00",
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-rahul-rijiju-urge-each-other-to-vote-in-favour-of-the-opposite-side/article71762727.ece"
+  },
+  {
+   "category": "AI",
+   "headline": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+   "blurb": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+   "source": "The Verge",
+   "ts": "2026-11-30T20:34:30+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+  },
   {
    "category": "Equities",
    "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
@@ -12,59 +76,59 @@
   },
   {
    "category": "Crypto",
-   "headline": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-   "blurb": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
+   "headline": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+   "blurb": "Agent orders are growing fast, but remain a sliver of commerce: Forter saw 115× year-over-year growth, while agents made 68.3 million blockchain payments worth $3.7 million in Q3.",
    "source": "CoinDesk",
-   "ts": "2026-11-30T05:13:26+00:00",
-   "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
+   "ts": "2026-11-30T19:09:31+00:00",
+   "url": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders"
   },
   {
    "category": "Gold",
-   "headline": "Silver’s 35 Million-Ounce Deficit Meets a Technical Test Near $45",
+   "headline": "Gold’s Bearish Outlook Persists Despite Iran’s Warning of an Economic Crisis",
    "blurb": "",
    "source": "Investing.com",
-   "ts": "2026-11-30T07:04:00+00:00",
-   "url": "https://www.investing.com/analysis/silvers-35-millionounce-deficit-meets-a-technical-test-near-45-200692505"
+   "ts": "2026-11-30T18:41:00+00:00",
+   "url": "https://www.investing.com/analysis/golds-bearish-outlook-persists-despite-irans-warning-of-an-economic-crisis-200692560"
   },
   {
    "category": "Geopolitics",
-   "headline": "Kim Jong Un to visit China, says state media",
-   "blurb": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+   "headline": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+   "blurb": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
    "source": "BBC",
-   "ts": "2026-11-30T06:37:43+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T19:37:09+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Chancellor to advise households to fix energy prices ahead of January increase",
-   "blurb": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "headline": "East Midlands Railway to enter public ownership in May",
+   "blurb": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
    "source": "BBC",
-   "ts": "2026-11-30T07:22:31+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T18:28:22+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Trump calls Jensen Huang 'brilliant guy,' compares him to Babe Ruth",
-   "blurb": "President Trump on Sunday compared Nvidia CEO Jensen Huang to legendary baseball player Babe Ruth, calling the tech mogul a “brilliant guy” after his reinstatement to his role. While talking to reporters at the White House, the president was asked if he and Huang had talked before his appearances before Congress this week. “I haven’t,...",
+   "headline": "Mississippi governor calls for Supreme Court redistricting special session",
+   "blurb": "Mississippi Gov. Tate Reeves (R) called a special legislative session Monday to redraw the state’s Supreme Court electoral map. Reeves announced the session amid a years-long court battle over the judicial map that was reignited by the U.S. Supreme Court’s Louisiana v. Callais ruling eliminating the need to draw majority-minority districts earlier this year. The...",
    "source": "The Hill",
-   "ts": "2026-11-30T03:59:55+00:00",
-   "url": "https://thehill.com/policy/technology/6247818-trump-calls-jensen-huang-brilliant-guy-compares-him-to-babe-ruth/"
+   "ts": "2026-11-30T21:01:15+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6249522-reeves-calls-supreme-court-redistricting/"
   },
   {
    "category": "India Politics",
-   "headline": "Special Parliamentary session on Delimitation LIVE: Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha",
-   "blurb": "Union Minister Amit Shah says the Constitution Amendment Bill will not interfere with the free functioning of Parliament; Opposition members raise concerns about attack on federal structure and parliamentary democracy",
+   "headline": "Former ED officer gets four years’ jail term in bribery case",
+   "blurb": "He was sentenced after being convicted of accepting ₹1.5 lakh to facilitate the release of money seized during an investigation",
    "source": "The Hindu",
-   "ts": "2026-11-30T07:43:52+00:00",
-   "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece"
+   "ts": "2026-11-30T20:06:04+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/former-ed-officer-gets-four-years-jail-term-in-bribery-case/article71762125.ece"
   },
   {
    "category": "AI",
-   "headline": "Jensen Huang scheduled to testify before Congress this week",
-   "blurb": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+   "headline": "The College Board says SAT test taker data was breached with help from AI",
+   "blurb": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
    "source": "The Verge",
-   "ts": "2026-11-29T21:43:48+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+   "ts": "2026-11-30T20:32:52+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
   },
   {
    "category": "Equities",
@@ -76,59 +140,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
-   "blurb": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
+   "headline": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+   "blurb": "Localhost Research’s NAEST proposal would let users monitor funds with their spending keys offline and receive payments through reusable stealth addresses.",
    "source": "CoinDesk",
-   "ts": "2026-11-30T04:15:23+00:00",
-   "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
-  },
-  {
-   "category": "Gold",
-   "headline": "Gold Faces Fresh Selling Risk as Iran Conflict Keeps Geopolitical Uncertainty High",
-   "blurb": "",
-   "source": "Investing.com",
-   "ts": "2026-11-30T06:05:00+00:00",
-   "url": "https://www.investing.com/analysis/gold-faces-fresh-selling-risk-as-iran-conflict-keeps-geopolitical-uncertainty-high-200692503"
+   "ts": "2026-11-30T17:02:15+00:00",
+   "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost"
   },
   {
    "category": "Geopolitics",
-   "headline": "Spain's far right eyeing role in power for first time in 51 years",
-   "blurb": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+   "headline": "What Spain's election means for Europe",
+   "blurb": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
    "source": "BBC",
-   "ts": "2026-11-30T06:03:19+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T19:23:04+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-   "blurb": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+   "headline": "Some Scots in higher council tax bands to get £100 energy payment",
+   "blurb": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
    "source": "BBC",
-   "ts": "2026-11-30T06:07:45+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T16:04:08+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Incoming Democratic veterans urge end to Iran war",
-   "blurb": "Multiple incoming Democratic members of Congress who are veterans are pressing for an end to the Iran war. “We are at a stalemate, more or less, right, with a blockade in place. And I think at this point, we need to call in the professional diplomats to start talking,” Rep.-elect Nancy Lacore (D-S.C.) told ABC...",
+   "headline": "Supreme Court appears split over whether fired employees can sue Georgia university system under Title IX",
+   "blurb": "The Supreme Court appeared split Monday over whether two former employees of the Georgia university system can privately sue for workplace discrimination under a federal civil rights law that prohibits sex-based discrimination in federally funded educational institutions. The case, which arose from separate lawsuits filed by MaChelle Joseph and Thomas Crowther, centers on whether Title IX creates a...",
    "source": "The Hill",
-   "ts": "2026-11-30T02:29:20+00:00",
-   "url": "https://thehill.com/the-120/6247800-incoming-democratic-veterans-urge-end-to-iran-war/"
+   "ts": "2026-11-30T20:51:26+00:00",
+   "url": "https://thehill.com/regulation/court-battles/6249491-supreme-court-title-ix-georgia-university-employees/"
   },
   {
    "category": "India Politics",
-   "headline": "Naidu urges political parties to support women’s reservation, delimitation Bills",
-   "blurb": "Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women",
+   "headline": "Special Parliamentary session on Delimitation highlights: Lok Sabha adjourned after late-night debate on Day 1",
+   "blurb": "Voting on the Bills is scheduled for 4 p.m. on December 1; Opposition centred its objections on issued that using old census data could affect SC/ST representation and that the exercise carried risks of gerrymandering",
    "source": "The Hindu",
-   "ts": "2026-11-30T07:43:10+00:00",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-political-parties-to-support-womens-reservation-delimitation-bills/article71759622.ece"
+   "ts": "2026-11-30T20:02:41+00:00",
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece"
   },
   {
    "category": "AI",
-   "headline": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-   "blurb": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+   "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "blurb": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
    "source": "The Verge",
-   "ts": "2026-11-28T18:54:58+00:00",
-   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+   "ts": "2026-11-30T19:14:07+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
   },
   {
    "category": "Equities",
@@ -140,51 +196,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-   "blurb": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+   "headline": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+   "blurb": "CoinDesk's analysis of onchain records shows how World Liberty remained a major depositor and net borrower over several months, and how holding both positions allowed it to repay debt without moving cash when the pool ran dry.",
    "source": "CoinDesk",
-   "ts": "2026-11-29T22:37:00+00:00",
-   "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
+   "ts": "2026-11-30T16:50:00+00:00",
+   "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits"
   },
   {
    "category": "Geopolitics",
-   "headline": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-   "blurb": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+   "headline": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+   "blurb": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
    "source": "BBC",
-   "ts": "2026-11-30T05:46:03+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T18:41:40+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "blurb": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "headline": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "blurb": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
    "source": "BBC",
-   "ts": "2026-11-30T06:02:15+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T15:11:54+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Israeli cabinet backs international force's initial Gaza deployment",
-   "blurb": "In a statement on Sunday, the Israeli cabinet said that the aim is “to disarm Hamas.”",
+   "headline": "NWS warns of 'life-threatening flash flooding' in Southern California",
+   "blurb": "The National Weather Service (NWS) on Monday warned of \"life-threatening flash flooding\" in Southern California as strong storms are expected to hit the region going into Tuesday. Significant, life-threatening flash flooding is expected across portions of southern CA on Tuesday, with a High Risk of Excessive Rainfall in effect,\" the NWS's Los Angeles office posted...",
    "source": "The Hill",
-   "ts": "2026-11-30T00:17:02+00:00",
-   "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment/"
+   "ts": "2026-11-30T20:27:09+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6249315-nws-warns-southern-california-flooding/"
   },
   {
    "category": "India Politics",
-   "headline": "Keralam Assembly: 51.98 lakh files were pending when UDF came to power, says CM",
-   "blurb": "Satheesan says study will be held to determine reasons for delay in file clearance",
+   "headline": "Kerala High Court revokes suspension of Cusat employees",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-11-30T07:43:08+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/keralam-assembly-5198-lakh-files-were-pending-when-udf-came-to-power-says-cm/article71760025.ece"
+   "ts": "2026-11-30T19:43:16+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-revokes-suspension-of-cusat-employees/article71762056.ece"
   },
   {
    "category": "AI",
-   "headline": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-   "blurb": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]",
+   "headline": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+   "blurb": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
    "source": "The Verge",
-   "ts": "2026-11-26T09:54:40+00:00",
-   "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+   "ts": "2026-11-30T15:15:41+00:00",
+   "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
   },
   {
    "category": "Equities",
@@ -196,51 +252,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Prediction market court moves will take some time: State of Crypto",
-   "blurb": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+   "headline": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+   "blurb": "About $69 million will repay founder Rune Christensen’s stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan.",
    "source": "CoinDesk",
-   "ts": "2026-11-29T22:22:44+00:00",
-   "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto"
+   "ts": "2026-11-30T16:47:12+00:00",
+   "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool"
   },
   {
    "category": "Geopolitics",
-   "headline": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?",
-   "blurb": "The PP already works with the far right party in four regions, but governing nationally would be very different.",
+   "headline": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+   "blurb": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
    "source": "BBC",
-   "ts": "2026-11-30T05:19:34+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T15:46:43+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Warm hub expecting more users after energy bill rise",
-   "blurb": "Charity bosses say they expect user numbers to \"grow and grow\" as bills rise by 26% in January.",
+   "headline": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "blurb": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
    "source": "BBC",
-   "ts": "2026-11-30T05:57:57+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T10:17:10+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Google stops construction on Belgian data center over permit dispute",
-   "blurb": "Google stopped construction on a data center in Belgium amid a permit dispute with regional authorities who said the construction was underway without proper approval. \"It was found that a building of 30,000 square meters, 3 hectares, was almost finished, in bulk closed work, while the permit had been refused by the minister,\" Raphaël Stokis,...",
+   "headline": "Watch: Jeffries speaks as Democrats gear up for House takeover",
+   "blurb": "House Minority Leader Hakeem Jeffries (D-N.Y.) is expected to speak to reporters Monday afternoon as lawmakers return to Capitol Hill following the Thanksgiving break, with a lengthy legislative to-do list ahead of the new year. Lawmakers are staring down a Dec. 11 government funding deadline, while Republicans are scrambling to advance key legislative priorities before...",
    "source": "The Hill",
-   "ts": "2026-11-29T23:58:29+00:00",
-   "url": "https://thehill.com/policy/technology/6247546-google-stops-construction-on-belgium-data-center-over-permit-dispute/"
+   "ts": "2026-11-30T20:09:01+00:00",
+   "url": "https://thehill.com/homenews/house/6249321-watch-live-jeffries-speaks-as-democrats-gear-up-for-house-takeover/"
   },
   {
    "category": "India Politics",
-   "headline": "DMK’s stand on delimitation against Tamil Nadu’s political tradition: Ramesh Chennithala",
-   "blurb": "Chennithala says all INDIA bloc MPs from Keralam will vote against the Bill, which he describes as ‘a threat to the country’s federal structure and democracy’",
+   "headline": "10,023 matrimonial disputes recorded during COVID-19 pandemic in Tamil Nadu and Puducherry, says Madras High Court",
+   "blurb": "Justice N. Anand Venkatesh decides to order special counselling to resolve the matrimonial disputes that had arisen during the COVID-19 period",
    "source": "The Hindu",
-   "ts": "2026-11-30T07:42:33+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/dmks-stand-on-delimitation-against-tamil-nadus-political-tradition-ramesh-chennithala/article71759770.ece"
+   "ts": "2026-11-30T19:33:13+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/10023-matrimonial-disputes-recorded-during-covid-19-pandemic-in-tamil-nadu-and-puducherry-says-madras-high-court/article71761240.ece"
   },
   {
    "category": "AI",
-   "headline": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-   "blurb": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]",
+   "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+   "blurb": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
    "source": "The Verge",
-   "ts": "2026-11-25T21:51:26+00:00",
-   "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent"
+   "ts": "2026-11-30T15:06:45+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
   },
   {
    "category": "Equities",
@@ -252,51 +308,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-   "blurb": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+   "headline": "DATs are attracting activist investors. Here’s what shareholders can expect",
+   "blurb": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood.",
    "source": "CoinDesk",
-   "ts": "2026-11-29T18:27:05+00:00",
-   "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+   "ts": "2026-11-30T15:53:47+00:00",
+   "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect"
   },
   {
    "category": "Geopolitics",
-   "headline": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-   "blurb": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+   "headline": "Court rejects Sarkozy appeal in Libya campaign financing case",
+   "blurb": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
    "source": "BBC",
-   "ts": "2026-11-30T02:00:50+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T15:42:06+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-   "blurb": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+   "headline": "Should I fix my energy bill? Four things to consider as prices soar",
+   "blurb": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
    "source": "BBC",
-   "ts": "2026-11-30T00:02:13+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T10:13:20+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Colom presses for tech jobs to go to Americans",
-   "blurb": "Mississippi Sen.-elect Scott Colom (D) pushed for more tech jobs to go to Americans instead of people from outside the country. “For example, you probably haven't heard a Democrat say this, but when it comes to [H-1B] visas, I think we need to make sure that people in America can get these tech jobs that...",
+   "headline": "Anthropic CEO outlines five principles for AI legislation",
+   "blurb": "Anthropic CEO Dario Amodei outlined his five principles for AI development legislation amid a push in Congress concerning regulation of the emerging technology. Amodei listed the principles for legislation that focus primarily on blocking recursive self-improvement, which prevents AI models from developing without any human input. “Whether an AI system can be misused to carry...",
    "source": "The Hill",
-   "ts": "2026-11-29T23:52:56+00:00",
-   "url": "https://thehill.com/business/6247697-scott-colom-presses-for-tech-jobs-to-go-to-americans/"
+   "ts": "2026-11-30T19:59:31+00:00",
+   "url": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/"
   },
   {
    "category": "India Politics",
-   "headline": "Bombay High Court defers verdict on Skoda Auto Volkswagen India’s $1.4 billion customs duty dispute to December 14",
-   "blurb": "A Bench headed by Justice M.S. Karnik postponed the judgment as the order was not ready, on a plea challenging a September 2024 customs notice",
+   "headline": "Lynchings continue as a “sombre and terrifying reality” in India: Harsh Mander",
+   "blurb": "He said lynching was designed to burn fear in the hearts of all members of the racial, religious, caste, ethnic or gender group to which the victim of lynching belonged",
    "source": "The Hindu",
-   "ts": "2026-11-30T07:42:14+00:00",
-   "url": "https://www.thehindu.com/news/national/bombay-high-court-defers-verdict-on-skoda-auto-volkswagen-indias-14-billion-customs-duty-dispute-to-december-14/article71760166.ece"
+   "ts": "2026-11-30T19:32:27+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/lynchings-continueas-a-sombre-and-terrifying-reality-in-indiaharsh-mander/article71762454.ece"
   },
   {
    "category": "AI",
-   "headline": "Android’s DIY widgets are a bit of vibe-coding fun",
-   "blurb": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+   "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "blurb": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
    "source": "The Verge",
-   "ts": "2026-11-25T21:43:14+00:00",
-   "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+   "ts": "2026-11-30T13:14:30+00:00",
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
   },
   {
    "category": "Equities",
@@ -308,51 +364,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-   "blurb": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+   "headline": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+   "blurb": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors.",
    "source": "CoinDesk",
-   "ts": "2026-11-29T12:43:57+00:00",
-   "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"
+   "ts": "2026-11-30T15:25:16+00:00",
+   "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in"
   },
   {
    "category": "Geopolitics",
-   "headline": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-   "blurb": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+   "headline": "Spain's likely new leader looks to his right as coalition looms",
+   "blurb": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
    "source": "BBC",
-   "ts": "2026-11-29T23:19:35+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T15:36:37+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "What's a tax code? And why you should check yours",
+   "headline": "Are you paying too much tax? Here's how to check",
    "blurb": "Millions of people will receive their tax code digitally rather than through the post from February.",
    "source": "BBC",
-   "ts": "2026-11-30T00:01:31+00:00",
+   "ts": "2026-11-30T09:33:20+00:00",
    "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "McCaul predicts 'strong, bipartisan support' on Huang investigation",
-   "blurb": "Rep. Michael McCaul (R-Texas) on Sunday predicted “strong, bipartisan support” for investigating Nvidia CEO Jensen Huang after his recent scandal. “Look, I think there’s strong, bipartisan support. You mentioned the House closed-door session, the hearings in the Senate. You know, there are China hawks, like myself, in the House and Senate, that we will come...",
+   "headline": "Blinken returns to WestExec, consulting firm he co-founded",
+   "blurb": "Former Secretary of State Antony Blinken is returning to WestExec Advisors, which he co-founded in 2017, the firm announced Monday. Blinken is returning as a partner, and will advise CEOs, boards and senior leaders on a “wide range of strategic issues at the intersection of global business, geopolitics, public policy and government,” WestExec said in...",
    "source": "The Hill",
-   "ts": "2026-11-29T22:32:45+00:00",
-   "url": "https://thehill.com/policy/national-security/6247542-mccaul-predicts-strong-bipartisan-support-on-huang-investigation/"
+   "ts": "2026-11-30T19:41:40+00:00",
+   "url": "https://thehill.com/business/6249259-antony-blinken-westexec-return/"
   },
   {
    "category": "India Politics",
-   "headline": "Congress-DMK ties: a saga of love-hate relationship",
-   "blurb": "This was not the first time that the Congress had reached out to its former ally after a round of sparring, but this time, the DMK might have already been pushed to its limits",
+   "headline": "DMK to maintain equidistance from BJP and Congress",
+   "blurb": "DMK president Stalin firmly rules out any tie-up with the BJP following speculation over his party’s decision to support the delimitation Bill",
    "source": "The Hindu",
-   "ts": "2026-11-30T07:41:53+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/congress-dmk-ties-a-saga-of-love-hate-relationship/article71759987.ece"
+   "ts": "2026-11-30T19:19:53+00:00",
+   "url": "https://www.thehindu.com/news/national/dmk-to-maintain-equidistance-from-bjp-and-congress/article71762697.ece"
   },
   {
    "category": "AI",
-   "headline": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-   "blurb": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency […]",
+   "headline": "Jensen Huang scheduled to testify before Congress this week",
+   "blurb": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
    "source": "The Verge",
-   "ts": "2026-11-25T17:44:57+00:00",
-   "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers"
+   "ts": "2026-11-29T21:43:48+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
   },
   {
    "category": "Equities",
@@ -364,107 +420,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-   "blurb": "Latvia's FIU backed a 10% crypto tax declaration window even as it raised crypto firms' risk rating to medium-high.",
+   "headline": "Crypto powers daily payments across Latin America, frequently without users knowing",
+   "blurb": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
    "source": "CoinDesk",
-   "ts": "2026-11-28T19:06:11+00:00",
-   "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
+   "ts": "2026-11-30T15:08:11+00:00",
+   "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing"
   },
   {
    "category": "Geopolitics",
-   "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-   "blurb": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+   "headline": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+   "blurb": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
    "source": "BBC",
-   "ts": "2026-11-29T21:25:49+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T14:28:39+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Why solo dining is a rising self-care trend",
-   "blurb": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+   "headline": "DWP deploys 600 extra staff with services still offline after cyber attack",
+   "blurb": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
    "source": "BBC",
-   "ts": "2026-11-29T14:37:52+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-11-30T09:30:36+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "GOP rep calls for global AI guardrails",
-   "blurb": "Rep. Brian Fitzpatrick (R-Pa.) on Sunday called for global cooperation in implementing guardrails on AI to avoid possible risks that the technology poses internationally. CBS News's chief White House correspondent Nancy Cordes read a statement from Meta's chief AI officer, Alexandr Wang, warning that \"superintelligence is arriving.\" He wrote that humans will have to \"be...",
+   "headline": "Why Danny Trejo says he's stuck in controversial immigration film",
+   "blurb": "Danny Trejo says he tried to leave the project but was warned he could face legal consequences if he did.",
    "source": "The Hill",
-   "ts": "2026-11-29T22:27:28+00:00",
-   "url": "https://thehill.com/homenews/house/6247415-gop-rep-calls-for-global-ai-guardrails/"
+   "ts": "2026-11-30T19:14:22+00:00",
+   "url": "https://thehill.com/blogs/in-the-know/6247474-danny-trejo-controversy-pawn-shop-movie-ice-critics/"
   },
   {
    "category": "India Politics",
-   "headline": "Delimitation Bill 2026: Who’s backing the Bill and who isn’t?",
-   "blurb": "Centre introduces three Constitution Amendment bills to expand Lok Sabha seats and reserve 33% for women, while freezing delimitation figures until 2051; Know who backs the legislation and who doesn’t.",
+   "headline": "Box of ornaments found at Melukote temple to be probed",
+   "blurb": "The discovery of the box of ornaments has sparked speculation among the temple authorities, who believe that the ornaments could be the valuables that went missing from the temple more than 10 years ago.",
    "source": "The Hindu",
-   "ts": "2026-11-30T07:38:35+00:00",
-   "url": "https://www.thehindu.com/news/national/delimitation-bill-2026-who-backs-nda-and-who-does-not-lok-sabha-parliament-bill-update/article71759956.ece"
+   "ts": "2026-11-30T19:19:50+00:00",
+   "url": "https://www.thehindu.com/news/national/karnataka/box-of-ornaments-found-at-melukote-temple-to-be-probed/article71762383.ece"
   },
   {
    "category": "AI",
-   "headline": "Nothing offers a full look at its AI earbuds and charging case",
-   "blurb": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3, the Ear Note's microphone-equipped case comes with a \"Talk\" button that you […]",
+   "headline": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "blurb": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
    "source": "The Verge",
-   "ts": "2026-11-25T16:00:59+00:00",
-   "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal"
-  },
-  {
-   "category": "Equities",
-   "headline": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-   "blurb": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
-   "source": "CNBC",
-   "ts": "2026-11-25T21:56:43+00:00",
-   "url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html"
-  },
-  {
-   "category": "Crypto",
-   "headline": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-   "blurb": "The purchase increased Tether's total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution.",
-   "source": "CoinDesk",
-   "ts": "2026-11-28T16:01:54+00:00",
-   "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
-  },
-  {
-   "category": "Geopolitics",
-   "headline": "Harry Styles fan injured after falling from balcony at concert",
-   "blurb": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-   "source": "BBC",
-   "ts": "2026-11-29T21:00:57+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "Macro",
-   "headline": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "blurb": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-   "source": "BBC",
-   "ts": "2026-11-29T08:54:20+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "US Politics",
-   "headline": "Virginia school to reopen after more than 500 staff members weren’t screened for child abuse",
-   "blurb": "A Virginia school district is set to reopen Monday after it was discovered that more than 500 staff members were not checked for past child abuse complaints. Chandra Hayes, the acting superintendent of Albemarle County Public Schools, said in a statement that all but five of the 524 employees who required screening against the Child...",
-   "source": "The Hill",
-   "ts": "2026-11-29T22:00:05+00:00",
-   "url": "https://thehill.com/homenews/education/6247429-virginia-school-to-reopen-after-over-500-staff-members-werent-screened-for-child-abuse/"
-  },
-  {
-   "category": "India Politics",
-   "headline": "I will not accept Congress working president’s post, says former minister H.C. Mahadevappa",
-   "blurb": "Stating that the post does not match his political stature, the former minister says he prefers to remain an ordinary Congress worker",
-   "source": "The Hindu",
-   "ts": "2026-11-30T07:37:58+00:00",
-   "url": "https://www.thehindu.com/news/national/karnataka/i-will-not-accept-congress-working-presidents-post-says-former-minister-hc-mahadevappa/article71758022.ece"
-  },
-  {
-   "category": "AI",
-   "headline": "Amazon is reportedly in talks to end Muse AI shopping block",
-   "blurb": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue. As reported by Fortune, […]",
-   "source": "The Verge",
-   "ts": "2026-11-25T14:12:33+00:00",
-   "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions"
+   "ts": "2026-11-28T18:54:58+00:00",
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
   }
  ]
 }
