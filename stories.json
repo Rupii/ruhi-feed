@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:51:50+00:00",
+ "updated": "2026-12-04T23:47:29+00:00",
  "count": 58,
  "stories": [
   {
@@ -12,59 +12,59 @@
   },
   {
    "category": "Crypto",
-   "headline": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-   "blurb": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
+   "headline": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+   "blurb": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
    "source": "CoinDesk",
-   "ts": "2026-12-04T15:10:31+00:00",
-   "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade"
+   "ts": "2026-12-04T23:08:22+00:00",
+   "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
   },
   {
    "category": "Gold",
-   "headline": "Uranium’s Sell-Off May Be Overshadowing Its Long-Term Demand Story",
+   "headline": "Gold Stocks Show Bullish Divergence Despite Fed Rate-Hike Fears",
    "blurb": "",
    "source": "Investing.com",
-   "ts": "2026-12-04T13:48:00+00:00",
-   "url": "https://www.investing.com/analysis/uraniums-selloff-may-be-overshadowing-its-longterm-demand-story-200692929"
+   "ts": "2026-12-04T17:54:00+00:00",
+   "url": "https://www.investing.com/analysis/gold-stocks-show-bullish-divergence-despite-fed-ratehike-fears-200692951"
   },
   {
    "category": "Geopolitics",
-   "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "blurb": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "blurb": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
    "source": "BBC",
-   "ts": "2026-12-04T16:09:39+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T22:26:29+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "How much ££ on a Secret Santa present?",
-   "blurb": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received...",
+   "headline": "Chancellor confirms £1.2bn miners' pension cash move",
+   "blurb": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
    "source": "BBC",
-   "ts": "2026-12-04T15:31:24+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T20:51:29+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Vance jabs Rove after populist speech criticism",
-   "blurb": "Vice President Vance fired back at Republican strategist Karl Rove Friday after he criticized the vice president’s recent address on a college campus. The former adviser to President George W. Bush ripped Vance’s speech, which contained strong populist messaging, saying the vice president is “not a conservative.” Vance replied to The Hill’s report about Rove’s...",
+   "headline": "Paul, Comer call on Trump to delay hemp ban for a year",
+   "blurb": "Sen. Rand Paul and Rep. James Comer, both Kentucky Republicans, are calling on the Trump administration to delay federal restrictions on hemp for a year. The lawmakers argue that without a change in the law, the $38 billion hemp industry “will be destroyed” on Dec. 11, when a law takes effect that effectively bans intoxicating...",
    "source": "The Hill",
-   "ts": "2026-12-04T16:11:54+00:00",
-   "url": "https://thehill.com/homenews/administration/6259535-vance-fires-back-rove/"
+   "ts": "2026-12-04T23:18:31+00:00",
+   "url": "https://thehill.com/policy/healthcare/6260696-paul-comer-hemp-ban-delay/"
   },
   {
    "category": "India Politics",
-   "headline": "Utnoor to host Giri Utsav this month-end",
-   "blurb": "",
+   "headline": "J&K highways to get traffic aid posts at 50-km gaps, 3D mapping of accident spots",
+   "blurb": "According to official figures, a total of 514 people were killed in 3,562 accidents reported between January 2025 and September 2026 in Kashmir",
    "source": "The Hindu",
-   "ts": "2026-12-04T16:49:20+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/utnoor-to-host-giri-utsav-this-month-end/article71778234.ece"
+   "ts": "2026-12-04T23:15:02+00:00",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-highways-to-get-traffic-aid-posts-at-50-km-gaps-3d-mapping-of-accident-spots/article71778365.ece"
   },
   {
    "category": "AI",
-   "headline": "DoorDash systems were hacked using ‘automated AI tools’",
-   "blurb": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+   "headline": "Rumors of the encryption AI apocalypse keep coming",
+   "blurb": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
    "source": "The Verge",
-   "ts": "2026-12-04T13:57:34+00:00",
-   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+   "ts": "2026-12-04T22:09:09+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
   },
   {
    "category": "Equities",
@@ -76,59 +76,59 @@
   },
   {
    "category": "Crypto",
-   "headline": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-   "blurb": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
+   "headline": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+   "blurb": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights.",
    "source": "CoinDesk",
-   "ts": "2026-12-04T13:32:32+00:00",
-   "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
+   "ts": "2026-12-04T20:22:40+00:00",
+   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
   },
   {
    "category": "Gold",
-   "headline": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure",
+   "headline": "The Energy Report: Fizzle Sticks",
    "blurb": "",
    "source": "Investing.com",
-   "ts": "2026-12-04T10:41:00+00:00",
-   "url": "https://www.investing.com/analysis/oil-prices-slide-despite-escalating-attacks-on-gulf-energy-infrastructure-200692919"
+   "ts": "2026-12-04T17:10:00+00:00",
+   "url": "https://www.investing.com/analysis/the-energy-report-fizzle-sticks-200692947"
   },
   {
    "category": "Geopolitics",
-   "headline": "How deadly riots in Indonesia's Papua region unfolded",
-   "blurb": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+   "headline": "Trump posthumously pardons jazz legend Billie Holiday",
+   "blurb": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
    "source": "BBC",
-   "ts": "2026-12-04T16:00:32+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T21:55:57+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Wall Street to launch all-night share trading",
-   "blurb": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+   "headline": "State pension and child maintenance sites back online after cyber-attack",
+   "blurb": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
    "source": "BBC",
-   "ts": "2026-12-04T13:26:00+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T19:29:18+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Gift-buying intentions holding steady: Gallup",
-   "blurb": "Americans’ plans for gift-buying this holiday season held steady in November despite persistent inflation, Gallup reported Friday. U.S. adults estimated they will spend an average of $1,011 on gifts, according to the Gallup survey. That was unchanged from October, as Gallup stated spending estimates “have more often declined” from October to November in past years....",
+   "headline": "Markey lays out Senate Small Business panel priorities",
+   "blurb": "Welcome to The Hill's Business & Economy newsletter {beacon} Business & Economy Business & Economy The Big Story Markey lays out Senate Small Business panel priorities Sen. Ed Markey (D-Mass.) announced Friday that he will chair the Senate Small Business and Entrepreneurship Committee in January, as he also laid out his priorities. © Greg Nash...",
    "source": "The Hill",
-   "ts": "2026-12-04T16:00:36+00:00",
-   "url": "https://thehill.com/business/6259359-americans-gift-spending-steady/"
+   "ts": "2026-12-04T23:00:04+00:00",
+   "url": "https://thehill.com/newsletters/business-economy/6260670-markey-lays-out-senate-small-business-panel-priorities/"
   },
   {
    "category": "India Politics",
-   "headline": "Left parties protest against delimitation in Visakhapatnam",
-   "blurb": "",
+   "headline": "Rains, snowfall end prolonged dry spell in Kashmir",
+   "blurb": "District Control Rooms have been set up in all 10 districts of Kashmir to help residents in case of any eventuality",
    "source": "The Hindu",
-   "ts": "2026-12-04T16:48:54+00:00",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/left-parties-protest-against-delimitation-in-visakhapatnam/article71778202.ece"
+   "ts": "2026-12-04T22:42:45+00:00",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/rains-snowfall-end-prolonged-dry-spell-in-kashmir/article71778284.ece"
   },
   {
    "category": "AI",
-   "headline": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "blurb": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+   "headline": "Silicon Valley, is this your king?",
+   "blurb": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
    "source": "The Verge",
-   "ts": "2026-12-04T13:20:48+00:00",
-   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+   "ts": "2026-12-04T19:15:02+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
   },
   {
    "category": "Equities",
@@ -140,51 +140,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-   "blurb": "Your day-ahead look for Dec. 4, 2026",
+   "headline": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+   "blurb": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned.",
    "source": "CoinDesk",
-   "ts": "2026-12-04T12:17:26+00:00",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data"
+   "ts": "2026-12-04T17:11:04+00:00",
+   "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest"
   },
   {
    "category": "Geopolitics",
-   "headline": "Five killed in explosion at Russian nuclear centre, officials say",
-   "blurb": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+   "headline": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+   "blurb": "There has been a backlash against extending the TV licence to cover streaming services.",
    "source": "BBC",
-   "ts": "2026-12-04T15:41:38+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T21:32:30+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "blurb": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "headline": "Race to find new home for town centre post office",
+   "blurb": "Post Office says it may take six months to replace a branch within TG Jones, which is due to close.",
    "source": "BBC",
-   "ts": "2026-12-04T12:41:08+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T18:04:45+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "If the AI bubble bursts, here’s what the economic fallout might look like",
-   "blurb": "My analysis of market bubbles suggests there are common patterns investors should consider in assessing the fallout.",
+   "headline": "ICE-involved shooting reported in San Antonio",
+   "blurb": "An officer with the Immigration and Customs Enforcement (ICE) shot and injured a person in San Antonio, Texas, the city's police department confirmed during a Friday evening press conference. During the briefing, San Antonion Police Department (SAPD) authorities said two agents from ICE's Enforcement and Removal Operations division shot a man while they were pursuing...",
    "source": "The Hill",
-   "ts": "2026-12-04T16:00:00+00:00",
-   "url": "https://thehill.com/opinion/technology/6257788-ai-stock-market-bubble-fallout/"
+   "ts": "2026-12-04T22:35:53+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6260614-ice-involved-shooting-san-antonio-texas/"
   },
   {
    "category": "India Politics",
-   "headline": "CESC staff honoured for restoring power in cyclone-hit Andhra",
-   "blurb": "",
+   "headline": "Co-ordination between police, prosecution key to ensure justice for poor: Panchkula CP",
+   "blurb": "Panchkula Police Commissioner Pankaj Nain addressed a Police-Prosecution Interaction programme",
    "source": "The Hindu",
-   "ts": "2026-12-04T16:48:42+00:00",
-   "url": "https://www.thehindu.com/news/national/karnataka/cesc-staff-honoured-for-restoring-power-in-cyclone-hit-andhra/article71778064.ece"
+   "ts": "2026-12-04T22:38:02+00:00",
+   "url": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece"
   },
   {
    "category": "AI",
-   "headline": "Silicon Valley, is this your king?",
-   "blurb": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+   "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "blurb": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
    "source": "The Verge",
-   "ts": "2026-12-03T23:34:16+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+   "ts": "2026-12-04T18:45:03+00:00",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
   },
   {
    "category": "Equities",
@@ -196,51 +196,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-   "blurb": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
+   "headline": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
+   "blurb": "As if the quantum threat weren't enough, bitcoin is also under pressure as traditional risk markets tumble on Friday.",
    "source": "CoinDesk",
-   "ts": "2026-12-04T11:55:07+00:00",
-   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"
+   "ts": "2026-12-04T16:40:07+00:00",
+   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
   },
   {
    "category": "Geopolitics",
-   "headline": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "blurb": "Economists had expected the economy to add 90,000 in the month.",
+   "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "blurb": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
    "source": "BBC",
-   "ts": "2026-12-04T14:59:42+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T21:14:42+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Designer Sir Paul Smith pledges estate to foundation",
-   "blurb": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+   "headline": "How much ££ on a Secret Santa present?",
+   "blurb": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received...",
    "source": "BBC",
-   "ts": "2026-12-04T12:37:44+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T15:31:24+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Incoming GOP rep threatens to 'harm' 2 Senate Republicans' reputations",
-   "blurb": "Rep.-elect Anthony Constantino (R-N.Y.) took to social media Thursday to bash Sens. Josh Hawley (R-Mo.) and John Kennedy (R-La.) for being critical of Nvidia CEO Jensen Huang, promising to “harm their reputations” if they do not apologize. “I am deeply upset with the few [Republicans] that sided with Democrats regarding @JensenHuang,” Constantino wrote on social...",
+   "headline": "Person shot by ICE agent in San Antonio, police say",
+   "blurb": "The San Antonio Police Department said someone was shot and injured by an ICE officer Friday.",
    "source": "The Hill",
-   "ts": "2026-12-04T15:57:51+00:00",
-   "url": "https://thehill.com/homenews/house/6259387-anthony-constantino-gop-senators-josh-hawley-john-kennedy-reputations/"
+   "ts": "2026-12-04T22:25:43+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6260599-person-shot-by-ice-agent-in-san-antonio-police-say/"
   },
   {
    "category": "India Politics",
-   "headline": "Second edition of Ramagiri Fort trek on December 6",
-   "blurb": "",
+   "headline": "UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
+   "blurb": "The Allahabad High Court on Friday (December 4, 2026) refused to stay or postpone the PCS premlims amid protests over the recruitment process",
    "source": "The Hindu",
-   "ts": "2026-12-04T16:47:05+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/second-edition-of-ramagiri-fort-trek-on-december-6/article71778389.ece"
+   "ts": "2026-12-04T22:15:40+00:00",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-row-aspirants-hold-candle-march-as-postponement-demand-goes-unheard/article71778303.ece"
   },
   {
    "category": "AI",
-   "headline": "Rumors of the encryption AI apocalypse keep coming",
-   "blurb": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+   "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "blurb": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
    "source": "The Verge",
-   "ts": "2026-12-03T23:24:01+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+   "ts": "2026-12-04T17:44:43+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
   },
   {
    "category": "Equities",
@@ -252,51 +252,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-   "blurb": "The move does not signal an immediate sale, but it underscores the growing urgency around bitcoin’s exposure to future cryptographic threats.",
+   "headline": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+   "blurb": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
    "source": "CoinDesk",
-   "ts": "2026-12-04T11:20:46+00:00",
-   "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
+   "ts": "2026-12-04T15:10:31+00:00",
+   "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade"
   },
   {
    "category": "Geopolitics",
-   "headline": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-   "blurb": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+   "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "blurb": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
    "source": "BBC",
-   "ts": "2026-12-04T14:55:25+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T21:13:36+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "OECD upgrades UK growth outlook but says inflation risks remain",
-   "blurb": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "headline": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "blurb": "Economists had expected the economy to add 90,000 in the month.",
    "source": "BBC",
-   "ts": "2026-12-04T12:17:21+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T14:59:42+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Trump compares MLBPA, club owners to 'children fighting'",
-   "blurb": "President Trump weighed in Friday on the MLB's ongoing labor dispute with its players and telegraphed that he may get involved in resolving the issues between them this offseason. \"Sometimes, you have to let people fight, whether it's children in a park just growing up or whether it's Major League Baseball owners and the players,\"...",
+   "headline": "Watch live: Trump gives remarks at Reagan National Defense Forum",
+   "blurb": "President Trump will deliver remarks Friday evening at the annual Reagan National Defense Forum in Simi Valley, Calif. The speech marks the first time a sitting president has addressed the forum, which brings together lawmakers, military leaders, administration officials and defense industry executives to discuss U.S. national security policy. Trump’s address comes as the war...",
    "source": "The Hill",
-   "ts": "2026-12-04T15:49:06+00:00",
-   "url": "https://thehill.com/policy/sports-gaming/6259408-trump-mlbpa-lockout/"
+   "ts": "2026-12-04T22:00:00+00:00",
+   "url": "https://thehill.com/homenews/administration/6260191-watch-live-donald-trump-reagan-national-defense-forum-california-remarks/"
   },
   {
    "category": "India Politics",
-   "headline": "Mobile geotechnical laboratory to assess landslide risks in Wayanad",
-   "blurb": "The project, being implemented at a cost of ₹50 lakh under the Wayanad development package, involves a specially equipped vehicle fitted with around 20 modern testing instruments",
+   "headline": "Kashmir Times’ YouTube, WhatsApp channels blocked in India, says editor",
+   "blurb": "Editor Anuradha Bhasin alleged “a coordinated attempt to silence” the news portal",
    "source": "The Hindu",
-   "ts": "2026-12-04T16:46:46+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/mobile-geotechnical-laboratory-to-assess-landslide-risks-in-wayanad/article71777030.ece"
+   "ts": "2026-12-04T21:36:02+00:00",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-times-youtube-whatsapp-channels-blocked-in-india-says-editor/article71778428.ece"
   },
   {
    "category": "AI",
-   "headline": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "blurb": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
+   "headline": "DoorDash systems were hacked using ‘automated AI tools’",
+   "blurb": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
    "source": "The Verge",
-   "ts": "2026-12-03T21:08:06+00:00",
-   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+   "ts": "2026-12-04T17:11:26+00:00",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
   },
   {
    "category": "Equities",
@@ -308,51 +308,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-   "blurb": "Bitcoin fell to $51,000 on Thursday, its lowest level in over two years, taking shares of publicly traded crypto companies with it.",
+   "headline": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+   "blurb": "The data isn't likely to sway the Fed from a 25-basis-point rate hike next week and from signaling continued monetary tightening in early 2027.",
    "source": "CoinDesk",
-   "ts": "2026-12-04T11:01:10+00:00",
-   "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months"
+   "ts": "2026-12-04T13:32:32+00:00",
+   "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
   },
   {
    "category": "Geopolitics",
-   "headline": "Two people and dog rescued from fast moving floodwaters in Arizona",
-   "blurb": "Video shows firefighters extending a ladder over the rushing floodwaters as the vehicles occupants escaped through the sunroof.",
+   "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "blurb": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
    "source": "BBC",
-   "ts": "2026-12-04T14:52:51+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T21:00:52+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
-   "blurb": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
+   "headline": "Wall Street to launch all-night share trading",
+   "blurb": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
    "source": "BBC",
-   "ts": "2026-12-04T11:44:26+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T13:26:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Trump says Putin won't attend G20 summit at his resort",
-   "blurb": "President Trump said Friday he does not expect Russian President Vladimir Putin to personally join the Group of 20 summit in Florida later this month. “I don’t believe so,” Trump told reporters when asked if Putin would be coming. “I believe he’s being represented by a top person.” The G20 will be hosted at Trump’s...",
+   "headline": "Brennan: Bipartisan Huang criticism a signal to White House 'there's something really wrong here'",
+   "blurb": "Former CIA Director John Brennan said the bipartisan grilling faced by embattled Nvidia CEO Jensen Huang should show both the technology company and the Trump administration that “there’s something really wrong here.” Brennan reacted on MS NOW to Huang's testimony, specifically when Sen. Elizabeth Warren (D-Mass.) asked Huang if anyone at Nvidia was investigated by...",
    "source": "The Hill",
-   "ts": "2026-12-04T15:34:44+00:00",
-   "url": "https://thehill.com/policy/international/6259389-trump-expects-putin-absence-g20/"
+   "ts": "2026-12-04T21:57:54+00:00",
+   "url": "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/"
   },
   {
    "category": "India Politics",
-   "headline": "Talks with Keralam Forest Minister soon on Peppara Dam water-level raise: Mons Joseph",
-   "blurb": "Kerala Water Authority had submitted a proposal to increase the water level from the present 107.5 m to 110.5 m in 2019, but it has not been cleared by the Forest department",
+   "headline": "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on two-year-old girl",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-04T16:46:40+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/talks-with-keralam-forest-minister-soon-on-peppara-dam-water-level-raise-mons-joseph/article71777995.ece"
+   "ts": "2026-12-04T20:42:09+00:00",
+   "url": "https://www.thehindu.com/news/cities/Hyderabad/government-ent-hospital-at-koti-performs-indias-first-nexa-cochlear-implant-on-two-year-old-girl/article71777263.ece"
   },
   {
    "category": "AI",
-   "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "blurb": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+   "headline": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "blurb": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
    "source": "The Verge",
-   "ts": "2026-12-03T20:22:46+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+   "ts": "2026-12-04T13:20:48+00:00",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
   },
   {
    "category": "Equities",
@@ -364,51 +364,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
-   "blurb": "The U.S. unexpectedly lost 6,000 jobs in November, with sizable downward revisions to previously reported gains in October and September.",
+   "headline": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
+   "blurb": "Your day-ahead look for Dec. 4, 2026",
    "source": "CoinDesk",
-   "ts": "2026-12-04T11:00:12+00:00",
-   "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
+   "ts": "2026-12-04T12:17:26+00:00",
+   "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data"
   },
   {
    "category": "Geopolitics",
-   "headline": "What we know about deadly accident at Russian nuclear centre",
-   "blurb": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+   "headline": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+   "blurb": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
    "source": "BBC",
-   "ts": "2026-12-04T14:19:25+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T20:54:46+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Bitcoin hits two-year low over AI encryption fears",
-   "blurb": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+   "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "blurb": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
    "source": "BBC",
-   "ts": "2026-12-04T10:09:32+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T12:41:08+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "An agenda for Eisenkot's first months in office",
-   "blurb": "Eisenkot is confident he will be Israel's next prime minister, but his efforts nevertheless will come down to the last minute.",
+   "headline": "Trump praises Lutnick amid Nvidia scrutiny",
+   "blurb": "President Trump publicly praised Commerce Secretary Howard Lutnick at an event Friday in Arizona amid growing scrutiny of Lutnick’s ties to Nvidia’s advanced chips finding their way to China. Trump said Lutnick is doing “a fantastic job” while attending the groundbreaking for Taiwan Semiconductor Manufacturing Co.’s computer chip factory in Phoenix. The Taiwan-based company makes...",
    "source": "The Hill",
-   "ts": "2026-12-04T15:30:00+00:00",
-   "url": "https://thehill.com/opinion/international/6255650-an-agenda-for-eisenkots-first-months-in-office/"
+   "ts": "2026-12-04T21:23:20+00:00",
+   "url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/"
   },
   {
    "category": "India Politics",
-   "headline": "Dispute over group dance result at Kannur district school arts fest",
-   "blurb": "Students and teachers from Kadambur Higher Secondary School reportedly entered the stage and questioned the judges’ decision",
+   "headline": "What changes does delimitation package propose? | Explained",
+   "blurb": "The Bill allows the maximum permissible strength of the Lok Sabha to go up from 550 to 850; the figure for Legislative Assemblies is raised from 500 to 650",
    "source": "The Hindu",
-   "ts": "2026-12-04T16:46:35+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/dispute-over-group-dance-result-at-kannur-district-school-arts-fest/article71777417.ece"
+   "ts": "2026-12-04T20:21:01+00:00",
+   "url": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece"
   },
   {
    "category": "AI",
-   "headline": "My AI shopping agent failed me on Black Friday",
-   "blurb": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
+   "headline": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "blurb": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
    "source": "The Verge",
-   "ts": "2026-12-03T17:50:09+00:00",
-   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+   "ts": "2026-12-03T21:08:06+00:00",
+   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
   },
   {
    "category": "Equities",
@@ -420,51 +420,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
-   "blurb": "His exit follows a $103 million SKY sale that repaid two loans owed by his company, including one to the foundation itself.",
+   "headline": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+   "blurb": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
    "source": "CoinDesk",
-   "ts": "2026-12-04T10:45:01+00:00",
-   "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay"
+   "ts": "2026-12-04T11:55:07+00:00",
+   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"
   },
   {
    "category": "Geopolitics",
-   "headline": "Remains of another 21 infants found at former mother-and-baby home",
-   "blurb": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+   "headline": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+   "blurb": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
    "source": "BBC",
-   "ts": "2026-12-04T13:37:02+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T20:03:12+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Who are the winners and losers from the Scottish Budget?",
-   "blurb": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+   "headline": "Designer Sir Paul Smith pledges estate to foundation",
+   "blurb": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
    "source": "BBC",
-   "ts": "2026-12-04T06:26:00+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-04T12:37:44+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Trump administration investigating dozens of colleges over 'affinity' housing",
-   "blurb": "The Trump administration is investigating 28 colleges and universities for allegedly violating the Fair Housing Act due to race-based housing policies and programs. The investigation includes a variety of institutions across the country including Cornell University, the University of Illinois Chicago, University of Montana and multiple University of California campuses. The Department of Housing and...",
+   "headline": "Kristi Noem seeks name change in divorce settlement: Reports",
+   "blurb": "Former Department of Homeland Security (DHS) Secretary Kristi Noem is seeking to go back to her maiden name following a divorce settlement with her husband, according to multiple reports. The settlement stipulation filed Wednesday showed the former secretary received $500,000 in the divorce and asked the court to revert to her maiden name, Kristi Lynn Arnold,...",
    "source": "The Hill",
-   "ts": "2026-12-04T15:27:27+00:00",
-   "url": "https://thehill.com/homenews/education/6259374-trump-investigating-colleges-race-housing/"
+   "ts": "2026-12-04T21:23:18+00:00",
+   "url": "https://thehill.com/homenews/administration/6260339-kristi-noem-divorce-settlement-maiden-name/"
   },
   {
    "category": "India Politics",
-   "headline": "SpiceJet announces ‘temporary pause’ in flight services",
-   "blurb": "In the interim, the airline will continue to operate charter flights every day",
+   "headline": "Train splits into two after coupling failure in U.P.'s Moradabad, passengers stranded for 90 minutes",
+   "blurb": "While the engine and the front portion of the train moved ahead, around 12 coaches got detached and remained behind; station superintendent said all passengers were safe and described the uncoupling of coaches as a normal occurrence",
    "source": "The Hindu",
-   "ts": "2026-12-04T16:46:27+00:00",
-   "url": "https://www.thehindu.com/news/national/spicejet-announces-temporary-pause-in-flight-services/article71778440.ece"
+   "ts": "2026-12-04T20:02:19+00:00",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/train-splits-into-two-after-coupling-failure-in-uttar-pradesh-moradabad/article71778796.ece"
   },
   {
    "category": "AI",
-   "headline": "LinkedIn still has a ton of AI posts",
-   "blurb": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]",
+   "headline": "My AI shopping agent failed me on Black Friday",
+   "blurb": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
    "source": "The Verge",
-   "ts": "2026-12-03T17:30:05+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+   "ts": "2026-12-03T17:50:09+00:00",
+   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
   }
  ]
 }
