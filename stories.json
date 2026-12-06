@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:12:49+00:00",
+ "updated": "2026-12-06T21:45:33+00:00",
  "count": 58,
  "stories": [
   {
@@ -7,16 +7,16 @@
    "headline": "AI is changing the labor market — even if it’s not killing jobs",
    "blurb": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
    "source": "CNBC",
-   "ts": "2026-12-05T13:00:01+00:00",
+   "ts": "2026-12-06T15:06:45+00:00",
    "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-   "blurb": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+   "headline": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+   "blurb": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How should that have been communicated?",
    "source": "CoinDesk",
-   "ts": "2026-12-05T17:56:00+00:00",
-   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+   "ts": "2026-12-06T19:30:00+00:00",
+   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto"
   },
   {
    "category": "Gold",
@@ -28,43 +28,43 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "One year on from Bondi Beach shooting, Australia remembers",
-   "blurb": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+   "headline": "Watch: Destruction as tornadoes hit southern US states",
+   "blurb": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
    "source": "BBC",
-   "ts": "2026-12-06T13:04:25+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T21:27:27+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
    "headline": "Business secretary warns against laws to slow AI development",
    "blurb": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
    "source": "BBC",
-   "ts": "2026-12-06T11:56:35+00:00",
+   "ts": "2026-12-06T14:43:37+00:00",
    "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Our bet for Time's 'Person of the Year'",
-   "blurb": "By naming Kalshi “Person of the Year,” Time can shine a bright light on practices that threaten our economy, our society and our politics.",
+   "headline": "Zelensky questions G20 exclusion: 'Who is the boss, Trump or Putin?'",
+   "blurb": "Ukrainian President Volodymyr Zelensky on Sunday questioned his country's exclusion from the Group of 20 (G20) summit in Florida, asking who \"is the boss,\" President Trump or Russian President Vladimir Putin. \"President Trump represents America at the G20,\" Zelensky wrote on the social platform X, referring to comments he made in an interview with Newsmax....",
    "source": "The Hill",
-   "ts": "2026-12-06T13:00:00+00:00",
-   "url": "https://thehill.com/opinion/technology/6259245-kalshi-time-person-year/"
+   "ts": "2026-12-06T21:23:32+00:00",
+   "url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/"
   },
   {
    "category": "India Politics",
-   "headline": "Congress ends BJP's two-term rule in Leh hill council, independents lead in LAHDC Kargil",
-   "blurb": "The twin victories in the hill council and municipal polls mark a significant shift in Leh's political landscape and underline the BJP's electoral setback in a key stronghold since Ladakh was carved out of the erstwhile Jammu and Kashmir State and made a Union Territory in 2019",
+   "headline": "Centre trying to ‘sensitise’ airlines on surging airfares: Civil Aviation Minister Naidu",
+   "blurb": "Kinjarapu Rammohan Naidu says Hyderabad and Chennai will be the next hubs for international operations after Delhi and Mumbai",
    "source": "The Hindu",
-   "ts": "2026-12-06T13:00:56+00:00",
-   "url": "https://www.thehindu.com/news/national/ladakh/congress-ends-bjps-two-term-rule-in-ladakh-hill-council/article71783214.ece"
+   "ts": "2026-12-06T20:26:22+00:00",
+   "url": "https://www.thehindu.com/news/national/centre-trying-to-sensitise-airlines-on-surging-airfares-civil-aviation-minister-naidu/article71783809.ece"
   },
   {
    "category": "AI",
-   "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "blurb": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+   "headline": "Apple could build an App Store for AI agents",
+   "blurb": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
    "source": "The Verge",
-   "ts": "2026-12-05T22:49:05+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+   "ts": "2026-12-06T19:11:59+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
   },
   {
    "category": "Equities",
@@ -76,11 +76,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-   "blurb": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+   "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+   "blurb": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "source": "CoinDesk",
-   "ts": "2026-12-05T16:10:48+00:00",
-   "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
+   "ts": "2026-12-06T16:31:23+00:00",
+   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
   },
   {
    "category": "Gold",
@@ -92,43 +92,43 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Hamas military chief killed in overnight Gaza strike",
-   "blurb": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "headline": "Runner hurt in Colombia crash improving, say team",
+   "blurb": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
    "source": "BBC",
-   "ts": "2026-12-06T12:17:02+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T19:42:03+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Two British men freed after 18 years in Dubai prison",
-   "blurb": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+   "headline": "Burnham's meetings with Man City to be published 'shortly', minister says",
+   "blurb": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
    "source": "BBC",
-   "ts": "2026-12-06T11:04:08+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T12:58:27+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Schumer to retire in 2028: 'It’s time to pass the torch'",
-   "blurb": "Sen. Chuck Schumer (D-N.Y.) will not seek reelection in 2028. He is set to make the announcement Sunday morning at 11 a.m. EST in Manhattan, his office confirmed to NewsNation, The Hill's partner. Schumer, a longtime lawmaker who has served in the Senate since 1999, first revealed his decision in an interview with the New...",
+   "headline": "Warner commends Schumer: 'I could no more want this job than a hole in the head'",
+   "blurb": "Sen. Mark Warner (D-Va.) on Sunday commended Senate Minority Leader Chuck Schumer (D-N.Y.) over his work leading Democrats in the upper chamber after the Empire State senator announced his upcoming retirement. “I think it was the right decision. He's been a very good majority leader. You know, what better way to go out than with...",
    "source": "The Hill",
-   "ts": "2026-12-06T12:25:27+00:00",
-   "url": "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/"
+   "ts": "2026-12-06T21:03:40+00:00",
+   "url": "https://thehill.com/homenews/senate/6262335-mark-warner-commends-schumer-retirement/"
   },
   {
    "category": "India Politics",
-   "headline": "Involving family in party affairs deliberate decision: Upendra Kushwaha",
-   "blurb": "The Rajya Sabha member’s post comes in the wake of three out of four RLM MLAs forming a separate group on December 3, calling themselves the ‘real’ RLM, and ‘removing’ Upendra Kushwaha as party president",
+   "headline": "Never about women; only delimitation",
+   "blurb": "The BJP showed the whole country how its majorities are made: with corporate money, captured agencies and broken parties",
    "source": "The Hindu",
-   "ts": "2026-12-06T12:59:50+00:00",
-   "url": "https://www.thehindu.com/news/national/bihar/involving-family-in-party-affairs-deliberate-decision-upendra-kushwaha/article71783599.ece"
+   "ts": "2026-12-06T19:43:23+00:00",
+   "url": "https://www.thehindu.com/opinion/op-ed/never-about-women-only-delimitation/article71784691.ece"
   },
   {
    "category": "AI",
-   "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "blurb": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+   "headline": "YouTube is demonetizing AI music",
+   "blurb": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
    "source": "The Verge",
-   "ts": "2026-12-05T19:52:40+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+   "ts": "2026-12-06T16:21:15+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
   },
   {
    "category": "Equities",
@@ -140,51 +140,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-   "blurb": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
+   "headline": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+   "blurb": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "source": "CoinDesk",
-   "ts": "2026-12-05T14:28:51+00:00",
-   "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
+   "ts": "2026-12-05T17:56:00+00:00",
+   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
   },
   {
    "category": "Geopolitics",
-   "headline": "Chicago Med star Marlyne Barrett dies aged 48",
-   "blurb": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+   "headline": "Gambian president wins third term in tight election",
+   "blurb": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
    "source": "BBC",
-   "ts": "2026-12-06T12:09:52+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T18:53:33+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
-   "blurb": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
+   "headline": "Two British men freed after 18 years in Dubai prison",
+   "blurb": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
    "source": "BBC",
-   "ts": "2026-12-06T07:30:21+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T11:04:08+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "RFK Jr. to face Democratic probes on measles, donors, vaccine policy",
-   "blurb": "Democrats in Congress are gearing up to probe Health and Human Services (HHS) Secretary Robert F. Kennedy Jr. to hold him accountable for what they view as a series of failures to lead the nation’s top health agency. The investigations are largely centered around Kennedy's past comments about vaccines and immunization policy, as well as...",
+   "headline": "Huckabee Sanders declares state of emergency in Arkansas after tornado",
+   "blurb": "Arkansas Gov. Sarah Huckabee Sanders (R) declared a state of emergency Sunday after a tornado tore through the Northwest section of her state, destroying homes and businesses in some towns. “I’ve just declared a State of Emergency in response to last night’s storms and tornadoes,” she wrote on social platform X. “This gives us additional...",
    "source": "The Hill",
-   "ts": "2026-12-06T11:00:00+00:00",
-   "url": "https://thehill.com/policy/healthcare/6260596-democrats-probe-rfk-hhs/"
+   "ts": "2026-12-06T20:55:44+00:00",
+   "url": "https://thehill.com/policy/energy-environment/6262295-sarah-huckabee-sanders-state-of-emergency-arkansas-tornado/"
   },
   {
    "category": "India Politics",
-   "headline": "Global Summit traffic curbs on Srisailam Highway from December 7 to 9",
+   "headline": "Cockroach Janta Party to draft charter seeking action on youth unemployment",
    "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-06T12:59:23+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/global-summit-traffic-curbs-on-srisailam-highway-from-december-7-to-9/article71781843.ece"
+   "ts": "2026-12-06T19:27:21+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/cockroach-janta-party-announces-plans-for-youth-unemployment-charter-at-kochi-event/article71784486.ece"
   },
   {
    "category": "AI",
-   "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "blurb": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+   "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "blurb": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
    "source": "The Verge",
-   "ts": "2026-12-05T14:09:12+00:00",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+   "ts": "2026-12-05T22:49:05+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
   },
   {
    "category": "Equities",
@@ -196,51 +196,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-   "blurb": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+   "headline": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+   "blurb": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
    "source": "CoinDesk",
-   "ts": "2026-12-05T13:00:00+00:00",
-   "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
+   "ts": "2026-12-05T16:10:48+00:00",
+   "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
   },
   {
    "category": "Geopolitics",
-   "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-   "blurb": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+   "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "blurb": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
    "source": "BBC",
-   "ts": "2026-12-06T10:51:18+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T18:02:44+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-   "blurb": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+   "headline": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+   "blurb": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
    "source": "BBC",
-   "ts": "2026-12-06T01:04:36+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T07:30:21+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "'Potentially revolutionary': New permitting reform law could reshape US energy landscape",
-   "blurb": "The permitting reform bill President Trump just signed into law is expected, over the next several years, to increase investment in the nation’s infrastructure, reduce electricity bills and lower U.S. emissions while also loosening environmental protections. The law, called the Bipartisan American Affordability and Jobs Act (BAAJA), seeks to help speed up the buildout of...",
+   "headline": "Hassett says low jobs numbers attributed to reductions in jobs of 'illegal immigrants,' federal employees",
+   "blurb": "National Economic Council director Kevin Hassett on Sunday attributed the low jobs numbers in November to a reduction in jobs worked by undocumented immigrants and federal employees. Data from the Bureau of Labor Statistics (BLS) released last Friday shows that the U.S. lost 6,000 jobs in November and added 3,000 jobs in September and 144,000...",
    "source": "The Hill",
-   "ts": "2026-12-06T11:00:00+00:00",
-   "url": "https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment/"
+   "ts": "2026-12-06T20:18:57+00:00",
+   "url": "https://thehill.com/business/6262199-kevin-hassett-employment-reduction-undocumented-immigrants/"
   },
   {
    "category": "India Politics",
-   "headline": "PM in Madurai LIVE: PM Modi participates in a public meeting; a four-foot-tall ‘vel’ is presented to him",
-   "blurb": "Prime Minister offered prayers at the deepathoon as the chopper had made sorties around Thirupparankundram hillock",
+   "headline": "Beyond Naxalism: winning the peace",
+   "blurb": "Continued investment in infrastructure, education, and industry will be essential to transform these former “red zones” into growth zones which generate employment and connect local communities to wider markets",
    "source": "The Hindu",
-   "ts": "2026-12-06T12:53:09+00:00",
-   "url": "https://www.thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece"
+   "ts": "2026-12-06T19:20:27+00:00",
+   "url": "https://www.thehindu.com/opinion/op-ed/beyond-naxalism-winning-the-peace/article71784696.ece"
   },
   {
    "category": "AI",
-   "headline": "Rumors of the encryption AI apocalypse keep coming",
-   "blurb": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+   "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "blurb": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
    "source": "The Verge",
-   "ts": "2026-12-04T22:09:09+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+   "ts": "2026-12-05T19:52:40+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
   },
   {
    "category": "Equities",
@@ -252,51 +252,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-   "blurb": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
+   "headline": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+   "blurb": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
    "source": "CoinDesk",
-   "ts": "2026-12-05T09:00:00+00:00",
-   "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto"
+   "ts": "2026-12-05T14:28:51+00:00",
+   "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
   },
   {
    "category": "Geopolitics",
-   "headline": "'Cutting contact with my family was devastating, but I found peace'",
-   "blurb": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+   "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+   "blurb": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
    "source": "BBC",
-   "ts": "2026-12-06T08:58:29+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T17:18:09+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Do you need a back-up bank account? Why millions of people already have one",
-   "blurb": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+   "headline": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+   "blurb": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
    "source": "BBC",
-   "ts": "2026-12-06T00:57:49+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T01:04:36+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "These 4 hangups could derail defense spending talks",
-   "blurb": "The annual, must-pass defense policy bill is facing unusually stiff headwinds, becoming entangled in an end-of-year spending fight. With just nine days until a Dec. 11 shutdown deadline, lawmakers are grappling over potential plans to add the National Defense Authorization Act (NDAA) to a stopgap spending measure to keep the government funded. “It's still a...",
+   "headline": "Democrats reflect on Schumer's leadership",
+   "blurb": "Democrats are reflecting on Senate Minority Leader Chuck Schumer’s (D-N.Y.) leadership in the wake of his announcement that he will retire at the end of his current term. “For nearly fifty years, Chuck Schumer has been a tireless force in Washington, but he’s never lost sight of the people who sent him there. And today,...",
    "source": "The Hill",
-   "ts": "2026-12-06T11:00:00+00:00",
-   "url": "https://thehill.com/policy/defense/6260282-these-4-hangups-could-derail-defense-spending-talks/"
+   "ts": "2026-12-06T20:00:44+00:00",
+   "url": "https://thehill.com/homenews/senate/6262228-obama-aoc-mamdani-react-schumer/"
   },
   {
    "category": "India Politics",
-   "headline": "Revanth to unveil 13 new policies at Invest Telangana Global Summit",
+   "headline": "Three persons arrested for possession of countrymade gun in Vellore",
    "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-06T12:49:43+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/revanth-to-unveil-13-new-policies-at-invest-telangana-global-summit/article71783528.ece"
+   "ts": "2026-12-06T19:12:22+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/three-persons-arrested-for-possession-ofcountrymade-gun-in-vellore/article71783666.ece"
   },
   {
    "category": "AI",
-   "headline": "Silicon Valley, is this your king?",
-   "blurb": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+   "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "blurb": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
    "source": "The Verge",
-   "ts": "2026-12-04T19:15:02+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+   "ts": "2026-12-05T14:09:12+00:00",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
   },
   {
    "category": "Equities",
@@ -308,51 +308,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-   "blurb": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+   "headline": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+   "blurb": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
    "source": "CoinDesk",
-   "ts": "2026-12-05T02:11:09+00:00",
-   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+   "ts": "2026-12-05T13:00:00+00:00",
+   "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
   },
   {
    "category": "Geopolitics",
-   "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "blurb": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "headline": "Dozens killed in attacks in Nigerian plateau, local group says",
+   "blurb": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
    "source": "BBC",
-   "ts": "2026-12-06T03:21:21+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T17:18:08+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "People going without heating due to 'diabolical' price of oil",
-   "blurb": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+   "headline": "Do you need a back-up bank account? Why millions of people already have one",
+   "blurb": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
    "source": "BBC",
-   "ts": "2026-12-06T00:04:01+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T00:57:49+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Democratic governors pick Hobbs to lead their campaign arm",
-   "blurb": "Gov. Katie Hobbs (D-Ariz.) will lead the Democratic Governors’ Association (DGA) next cycle, earning the support of her colleagues at the DGA meeting in North Carolina Saturday. Hobbs will chair the DGA with Gov. Maura Healey (Mass.) as her vice chair, the first time two women have led the Democrats’ gubernatorial campaign arm. “After winning...",
+   "headline": "Blanche says DOJ doesn't have evidence of Nvidia breaking laws",
+   "blurb": "Attorney General Todd Blanche said the Department of Justice (DOJ) doesn’t have any evidence that Nvidia broke U.S. export controls amid growing calls from lawmakers to issue a criminal referral for CEO Jensen Huang. During an appearance on NBC News’s “Meet the Press” Sunday, Blanche said his department had “multiple ongoing investigations” into how companies...",
    "source": "The Hill",
-   "ts": "2026-12-06T03:31:33+00:00",
-   "url": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/"
+   "ts": "2026-12-06T19:56:40+00:00",
+   "url": "https://thehill.com/homenews/administration/6262198-todd-blanche-no-evidence-nvidia-breaking-law/"
   },
   {
    "category": "India Politics",
-   "headline": "Apartment blast at Keralam’s Guruvayur: post-mortem examination reports point to burns as cause of deaths",
-   "blurb": "No signs of unnatural death, say police; Usha Nair also sustained a fatal head injury; emergency safety audit ordered at apartment complex",
+   "headline": "Devotees injured in road accident in Vellore",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-06T12:35:11+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/apartment-blast-at-keralams-guruvayur-post-mortem-examination-reports-point-to-burns-as-cause-of-deaths/article71783670.ece"
+   "ts": "2026-12-06T19:11:52+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/devotees-injured-in-road-accident-in-vellore/article71783663.ece"
   },
   {
    "category": "AI",
-   "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
-   "blurb": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+   "headline": "Rumors of the encryption AI apocalypse keep coming",
+   "blurb": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
    "source": "The Verge",
-   "ts": "2026-12-04T18:45:03+00:00",
-   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+   "ts": "2026-12-04T22:09:09+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
   },
   {
    "category": "Equities",
@@ -364,51 +364,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-   "blurb": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+   "headline": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+   "blurb": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
    "source": "CoinDesk",
-   "ts": "2026-12-05T01:33:03+00:00",
-   "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
+   "ts": "2026-12-05T09:00:00+00:00",
+   "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto"
   },
   {
    "category": "Geopolitics",
-   "headline": "Surfer dies in shark attack in eastern Australia",
-   "blurb": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+   "headline": "Iran says women can ride motorcycles - but only if they wear a hijab",
+   "blurb": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
    "source": "BBC",
-   "ts": "2026-12-06T03:04:45+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T16:45:42+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Community cafe tackles food poverty and isolation",
-   "blurb": "New community kitchen will help those struggling with the cost of living and loneliness.",
+   "headline": "People going without heating due to 'diabolical' price of oil",
+   "blurb": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
    "source": "BBC",
-   "ts": "2026-12-05T12:20:06+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T00:04:01+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Fort Hood shooter's attorney calls execution a 'barbaric and politicized spectacle'",
-   "blurb": "The attorney for Fort Hood shooter Nidal Hasan denounced the former Army major’s execution by firing squad Saturday, calling it unlawful after last-minute legal attempts to halt the execution failed. “I understand how easily we can misdirect our grief and fury over horrific crimes at the time-consuming work that courts and lawyers do to ensure...",
+   "headline": "5 New York Democrats that could run to succeed Schumer in 2028",
+   "blurb": "Senate Democratic Leader Chuck Schumer announced Sunday that he will not seek reelection in 2028, opening up a Senate seat he has held for nearly three decades and setting the state for a potentially crowded Democratic primary in New York for his successor. Schumer, 76, said “it’s time to pass the torch” when announcing his...",
    "source": "The Hill",
-   "ts": "2026-12-06T02:22:31+00:00",
-   "url": "https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric/"
+   "ts": "2026-12-06T19:42:07+00:00",
+   "url": "https://thehill.com/homenews/campaign/6262205-ny-democrats-potential-successors/"
   },
   {
    "category": "India Politics",
-   "headline": "JD(S) to hold women’s convention in Bengaluru on December 20",
-   "blurb": "Addressing presspersons, he said women’s reservation should translate into greater participation and influence for women in public life",
+   "headline": "Crime Branch seeks detailed probe into alleged fraud over proposed Messi visit",
+   "blurb": "The Crime Branch alleged that Anto Augustine, with the intention of securing undue pecuniary advantage for himself and others, had entered into a criminal conspiracy with the then Sports Minister Abdurahiman and others by fabricating a claim that football icon Lionel Messi would visit Keralam",
    "source": "The Hindu",
-   "ts": "2026-12-06T12:32:22+00:00",
-   "url": "https://www.thehindu.com/news/national/karnataka/jds-to-hold-womens-convention-in-bengaluru-on-december-20/article71783498.ece"
+   "ts": "2026-12-06T19:11:31+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/crime-branch-seeks-detailed-probe-into-alleged-fraud-over-proposed-messi-visit/article71784141.ece"
   },
   {
    "category": "AI",
-   "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "blurb": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+   "headline": "Silicon Valley, is this your king?",
+   "blurb": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
    "source": "The Verge",
-   "ts": "2026-12-04T17:44:43+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+   "ts": "2026-12-04T19:15:02+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
   },
   {
    "category": "Equities",
@@ -420,51 +420,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-   "blurb": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+   "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+   "blurb": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
    "source": "CoinDesk",
-   "ts": "2026-12-04T23:59:34+00:00",
-   "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
+   "ts": "2026-12-05T02:11:09+00:00",
+   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
   },
   {
    "category": "Geopolitics",
-   "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-   "blurb": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+   "headline": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "blurb": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
    "source": "BBC",
-   "ts": "2026-12-06T02:39:16+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-06T16:45:33+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "blurb": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+   "headline": "Community cafe tackles food poverty and isolation",
+   "blurb": "New community kitchen will help those struggling with the cost of living and loneliness.",
    "source": "BBC",
-   "ts": "2026-12-05T10:59:40+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-05T12:20:06+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "US military investigating if friendly fire downed F-16 near Iran",
-   "blurb": "U.S. military officials are investigating whether friendly fire downed the U.S. military F-16 fighter jet which went down into the Strait of Hormuz on Friday, a source familiar with the matter, who spoke on condition of anonymity, told The Hill on Saturday. A Pentagon official did not disclose the possibilities being probed, but confirmed to...",
+   "headline": "Pair of bipartisan veteran lawmakers expresses concern over Trump defense spending ask",
+   "blurb": "Sen. Joni Ernst (R-Iowa) and Rep. Jason Crow (D-Colo.), both veterans, expressed concerns with a defense spending request from the Trump administration. “The president hasn't made the case to the American people. And there are people who want more defense spending, but they want it spent on the right things, smart defense,” Crow told “Fox...",
    "source": "The Hill",
-   "ts": "2026-12-06T01:12:58+00:00",
-   "url": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/"
+   "ts": "2026-12-06T18:20:36+00:00",
+   "url": "https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending/"
   },
   {
    "category": "India Politics",
-   "headline": "Indian Oil approves projects worth ₹16,649 crore for green ammonia, petrochemicals",
-   "blurb": "The green ammonia project would be the first of its kind being built by an oil-marketing company.",
+   "headline": "BHEL observes Ambedkar anniversary in Ranipet",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-06T12:00:13+00:00",
-   "url": "https://www.thehindu.com/business/Industry/indian-oil-approves-projects-worth-16649-crore-for-green-ammonia-petrochemicals/article71783573.ece"
+   "ts": "2026-12-06T19:11:17+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/bhel-observes-ambedkar-anniversary-in-ranipet/article71783648.ece"
   },
   {
    "category": "AI",
-   "headline": "DoorDash systems were hacked using ‘automated AI tools’",
-   "blurb": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+   "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "blurb": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
    "source": "The Verge",
-   "ts": "2026-12-04T17:11:26+00:00",
-   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+   "ts": "2026-12-04T18:45:03+00:00",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
   }
  ]
 }
