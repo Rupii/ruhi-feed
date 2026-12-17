@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-17T00:51:23+00:00",
+ "updated": "2026-12-17T07:04:05+00:00",
  "count": 58,
  "stories": [
   {
    "category": "Equities",
-   "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "blurb": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "headline": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+   "blurb": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
    "source": "CNBC",
-   "ts": "2026-12-17T00:01:01+00:00",
-   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+   "ts": "2026-12-17T03:52:12+00:00",
+   "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
   },
   {
    "category": "Crypto",
-   "headline": "SEC staff says certain DeFi lending activities don’t require registration",
-   "blurb": "The decentralized lending market spans more than 600 protocols with nearly $37 billion in total value locked.",
+   "headline": "Here’s what happened in crypto today",
+   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "source": "Cointelegraph",
-   "ts": "2026-12-17T00:44:15+00:00",
-   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-17T06:00:00+00:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -28,35 +28,35 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-   "blurb": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+   "headline": "Trump vetoes Epstein files bill minutes before deadline",
+   "blurb": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
    "source": "BBC",
-   "ts": "2026-12-17T00:30:57+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T06:10:50+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "blurb": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "headline": "'Life saver' soft play centres close as costs rise",
+   "blurb": "The two centres in Taunton and Cheddar are facing \"really high\" bills, say their owners.",
    "source": "BBC",
-   "ts": "2026-12-17T00:18:13+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T06:31:34+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "A last-ditch attempt for the NDAA in the House",
-   "blurb": "{beacon} Defense &National Security Defense &National Security The Big Story A long-shot attempt for the NDAA in the House House lawmakers are planning a hail mary to pass the annual Defense policy bill Wednesday night, an attempt to make the most of the waning legislative time. © AP Photo/Allison Robbert Leaders will bring the House...",
+   "headline": "Trump vetoes Epstein files bill at the last minute",
+   "blurb": "President Trump vetoed the Epstein Files Transparency Act II on Wednesday, setting up a clash with Congress over the fate of the legislation. The bill passed the House with overwhelming bipartisan support, 419-4, and passed the Senate with unanimous consent earlier this month. It has been awaiting Trump’s signature since Dec. 2. The House is...",
    "source": "The Hill",
-   "ts": "2026-12-17T00:27:10+00:00",
-   "url": "https://thehill.com/homenews/6286530-house-plans-ndaa-vote/"
+   "ts": "2026-12-17T04:42:32+00:00",
+   "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/"
   },
   {
    "category": "India Politics",
-   "headline": "Expulsion of 2 inductees within 24 hours exposes discord in Haryana BJP",
-   "blurb": "Showing the door to leaders welcomed by the CM raises questions over who calls the shots in the party unit; State BJP president constitutes two panels in a bid to streamline the induction process",
+   "headline": "Dhanur Masam observances at Tirumala to run until January 14",
+   "blurb": "Priests recite one of the 30 verses of Tiruppavai each day in praise of Lord Venkateswara",
    "source": "The Hindu",
-   "ts": "2026-12-16T22:43:58+00:00",
-   "url": "https://www.thehindu.com/news/national/haryana/expulsion-of-2-inductees-within-24-hours-exposes-discord-in-haryana-bjp/article71823480.ece"
+   "ts": "2026-12-17T06:35:22+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/dhanur-masam-observances-at-tirumala-to-run-until-january-14/article71824163.ece"
   },
   {
    "category": "AI",
@@ -68,19 +68,19 @@
   },
   {
    "category": "Equities",
-   "headline": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "blurb": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+   "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "blurb": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
    "source": "CNBC",
-   "ts": "2026-12-16T01:30:39+00:00",
-   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
+   "ts": "2026-12-17T00:01:01+00:00",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
   },
   {
    "category": "Crypto",
-   "headline": "Robinhood joins crypto firms seeking US national bank charters",
-   "blurb": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+   "headline": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+   "blurb": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
    "source": "Cointelegraph",
-   "ts": "2026-12-16T23:54:23+00:00",
-   "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-17T05:14:29+00:00",
+   "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -92,35 +92,35 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Latvian security guard jailed for spying for Russia",
-   "blurb": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+   "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "blurb": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
    "source": "BBC",
-   "ts": "2026-12-16T22:15:30+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T04:43:02+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "blurb": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+   "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "blurb": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
    "source": "BBC",
-   "ts": "2026-12-17T00:10:30+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T06:22:05+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Meghan, Prince Harry weren't invited to King Charles’ pre-Christmas lunch",
-   "blurb": "Prince Harry stated he wants to reconcile with his family within the next decade but hopes it doesn’t take that long.",
+   "headline": "House passes veteran benefit bill that previously divided veterans groups",
+   "blurb": "The House on Wednesday passed a massive compromise bill designed to extend benefits and compensation for veterans, families and caregivers, legislation that divided veterans groups earlier this year. The package, renamed the Major Richard Star Take Care of America’s Veterans Act, was brought to the floor under a fast-track process known as suspension of the...",
    "source": "The Hill",
-   "ts": "2026-12-17T00:21:42+00:00",
-   "url": "https://thehill.com/homenews/6285849-meghan-prince-harry-king-charles-christmas-lunch/"
+   "ts": "2026-12-17T04:29:26+00:00",
+   "url": "https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package/"
   },
   {
    "category": "India Politics",
-   "headline": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
-   "blurb": "Union government plans to scale up addiction treatment facilities by more than five-fold over the next three years",
+   "headline": "India’s deadliest coal mine disasters: Major tragedies since 1936",
+   "blurb": "India’s long history of deadly coal mine disasters is further driven by aging infrastructure, weak safety enforcement, and limited training, with a 2026 government report showing deaths rising from 28 in 2022 to 54 in 2025 across the sector.",
    "source": "The Hindu",
-   "ts": "2026-12-16T22:42:42+00:00",
-   "url": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece"
+   "ts": "2026-12-17T06:34:56+00:00",
+   "url": "https://www.thehindu.com/news/national/india-deadliest-coal-mine-disasters-major-tragedies-since-1936-bengal-asansol-coal-mine-blast/article71818053.ece"
   },
   {
    "category": "AI",
@@ -132,51 +132,51 @@
   },
   {
    "category": "Equities",
-   "headline": "The economy isn't doing Main Street many favors",
-   "blurb": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+   "headline": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "blurb": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
    "source": "CNBC",
-   "ts": "2026-12-15T17:00:32+00:00",
-   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html"
+   "ts": "2026-12-16T01:30:39+00:00",
+   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
   },
   {
    "category": "Crypto",
-   "headline": "Here’s what happened in crypto today",
-   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "headline": "SEC staff says certain DeFi lending activities don’t require registration",
+   "blurb": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
    "source": "Cointelegraph",
-   "ts": "2026-12-16T22:18:37+00:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-17T00:44:15+00:00",
+   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "US Supreme Court to review E Jean Carroll judgement against Trump",
-   "blurb": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+   "headline": "Former Bachelor Australia star pleads guilty to strangling wife",
+   "blurb": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
    "source": "BBC",
-   "ts": "2026-12-16T21:50:42+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T02:00:49+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Interest rate vote on knife-edge ahead of decision",
-   "blurb": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+   "headline": "Rising food prices deepen pressure on families",
+   "blurb": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
    "source": "BBC",
-   "ts": "2026-12-17T00:07:29+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T06:15:52+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Kelly floats Sullivan, Ernst as potential replacements for Hegseth",
-   "blurb": "Sen. Mark Kelly (D-Ariz.) called on President Trump again to fire Defense Secretary Pete Hegseth and floated two of his Republican colleagues as potential replacements. Kelly, a vocal Hegseth foe, suggested to The Hill on Wednesday that the president could pick outgoing GOP Sens. Dan Sullivan (Alaska) or Joni Ernst (Iowa) as successors at the...",
+   "headline": "Kamala Harris ‘actively thinking’ about 2028 run",
+   "blurb": "Former Vice President Harris said she is weighing another bid for the White House but has yet to make a final decision, as Democrats look to take their midterm momentum into the presidential election. “I am actively thinking about it, but truthfully I have not made a decision,” Harris said Wednesday in an interview with...",
    "source": "The Hill",
-   "ts": "2026-12-17T00:19:00+00:00",
-   "url": "https://thehill.com/policy/defense/6286515-mark-kelly-proposes-gop-replacements-hegseth/"
+   "ts": "2026-12-17T03:51:31+00:00",
+   "url": "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/"
   },
   {
    "category": "India Politics",
-   "headline": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
-   "blurb": "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP",
+   "headline": "Nishad Party chief Sanjay Nishad, supporters stage protest in Lucknow",
+   "blurb": "Party workers attempted to break through police barricades as they marched towards the Assembly; Nishad Party president Sanjay Nishad was seen climbing a fire truck and mobilising supporters",
    "source": "The Hindu",
-   "ts": "2026-12-16T22:39:31+00:00",
-   "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece"
+   "ts": "2026-12-17T06:32:02+00:00",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-chief-sanjay-nishad-supporters-stage-protest-in-lucknow/article71825805.ece"
   },
   {
    "category": "AI",
@@ -185,6 +185,62 @@
    "source": "The Verge",
    "ts": "2026-12-16T18:00:15+00:00",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+  },
+  {
+   "category": "Equities",
+   "headline": "The economy isn't doing Main Street many favors",
+   "blurb": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+   "source": "CNBC",
+   "ts": "2026-12-15T17:00:32+00:00",
+   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html"
+  },
+  {
+   "category": "Crypto",
+   "headline": "Robinhood joins crypto firms seeking US national bank charters",
+   "blurb": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+   "source": "Cointelegraph",
+   "ts": "2026-12-16T23:54:23+00:00",
+   "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "category": "Geopolitics",
+   "headline": "Two catchy songs, one familiar tune and a $10m dispute",
+   "blurb": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+   "source": "BBC",
+   "ts": "2026-12-17T01:51:07+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "Macro",
+   "headline": "'The moment I realised I couldn't feed my family'",
+   "blurb": "Anti-poverty campaigners say food insecurity rates remain higher than pre-Covid 19 pandemic levels.",
+   "source": "BBC",
+   "ts": "2026-12-17T06:09:28+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "US Politics",
+   "headline": "House OKs aviation bill prompted by fatal D.C. midair crash, sending it to Trump",
+   "blurb": "The House Wednesday night approved a bipartisan aviation safety law introduced after the deadly 2025 midair collision between an American Airlines flight and an Army helicopter near Washington, D.C. The Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act was brought to the floor through a fast-track process known as suspension of the rules, which requires two-thirds...",
+   "source": "The Hill",
+   "ts": "2026-12-17T03:44:04+00:00",
+   "url": "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/"
+  },
+  {
+   "category": "India Politics",
+   "headline": "Messi visit row: ED raids nine locations in Keralam in money-laundering case",
+   "blurb": "Searches underway at office of Reporter Broadcasting Company Private Limited in Kalamassery, ancestral house of Augustine brothers in Wayanad, residences of former Sports Minister Abdurahiman and former State Sports Council president U. Sharaf Ali, among other places",
+   "source": "The Hindu",
+   "ts": "2026-12-17T06:29:36+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ed-raids-nine-locations-in-keralam-in-money-laundering-case/article71825648.ece"
+  },
+  {
+   "category": "AI",
+   "headline": "Photoshop and Lightroom will let you disable generative AI",
+   "blurb": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+   "source": "The Verge",
+   "ts": "2026-12-16T15:45:27+00:00",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
   },
   {
    "category": "Equities",
@@ -204,43 +260,43 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-   "blurb": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+   "headline": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+   "blurb": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
    "source": "BBC",
-   "ts": "2026-12-16T21:30:21+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T01:42:43+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-   "blurb": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+   "headline": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "blurb": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
    "source": "BBC",
-   "ts": "2026-12-16T22:31:12+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T03:28:01+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Bread sold in 12 states recalled over possible aluminum contamination",
-   "blurb": "Several popular bread products, including those sold under the Dave's Killer Bread or Great Value brands, are being recalled due to possible contamination with aluminum fragments.",
+   "headline": "House rejects $1.15 trillion annual defense policy bill for a third time",
+   "blurb": "The House on Wednesday rejected the massive $1.15 trillion National Defense Authorization Act (NDAA) for a third time, marking the bill’s near-certain death in the lower chamber. The bill failed in a vote of 205-216. Four Democrats voted \"yes,\" and 15 Republicans voted \"no.\" It was brought to the floor under a fast-track process known...",
    "source": "The Hill",
-   "ts": "2026-12-17T00:17:54+00:00",
-   "url": "https://thehill.com/homenews/6286189-bread-recalled-over-possible-aluminum-contamination/"
+   "ts": "2026-12-17T03:41:09+00:00",
+   "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/"
   },
   {
    "category": "India Politics",
-   "headline": "The Hindu Sustainability Dialogues ends with call to make education equitable and accessible",
+   "headline": "Draft policy on Telangana SSC-Intermediate merger released; suggestions to be accepted till December 31",
    "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-16T22:30:51+00:00",
-   "url": "https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-ends-with-call-to-make-education-equitable-and-accessible/article71822674.ece"
+   "ts": "2026-12-17T06:28:55+00:00",
+   "url": "https://www.thehindu.com/news/national/telangana/draft-policy-on-ssc-intermediate-merger-released-suggestions-to-be-accepted-till-dec-31/article71824033.ece"
   },
   {
    "category": "AI",
-   "headline": "Photoshop and Lightroom will let you disable generative AI",
-   "blurb": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+   "headline": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "blurb": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
    "source": "The Verge",
-   "ts": "2026-12-16T15:45:27+00:00",
-   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+   "ts": "2026-12-16T14:58:08+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
   },
   {
    "category": "Equities",
@@ -260,43 +316,43 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-   "blurb": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+   "headline": "Young Africans hired to play video games for Chinese players",
+   "blurb": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
    "source": "BBC",
-   "ts": "2026-12-16T21:19:43+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T01:28:36+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "New BBC licence fee plan for every household set out by culture secretary",
-   "blurb": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+   "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "blurb": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
    "source": "BBC",
-   "ts": "2026-12-16T21:27:42+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T02:23:09+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Tafoya claims she rejected Trump's offer to campaign with her during midterms",
-   "blurb": "Former Minnesota Senate candidate Michele Tafoya (R) said she turned down offers from President Trump and Vice President Vance to campaign alongside her ahead of the midterm elections, wanting to distance herself from the administration and Republicans’ messaging. The former sports reporter, who lost to Sen.-elect Peggy Flanagan last month by more than 10 percentage...",
+   "headline": "House votes to extend FISA 702 after Democrats strike deal",
+   "blurb": "The House voted to extend the nation’s warrantless spy powers after Democrats struck a deal with the White House to disclose how it's been using Justice Department funds to make settlement payments to allies. The bill passed in a 333-88 vote, extending Section 702 of the Foreign Intelligence Surveillance Act (FISA) until June 17, 2027....",
    "source": "The Hill",
-   "ts": "2026-12-17T00:00:52+00:00",
-   "url": "https://thehill.com/homenews/campaign/6286495-tafoya-declined-trump-vance-appearances/"
+   "ts": "2026-12-17T03:36:41+00:00",
+   "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/"
   },
   {
    "category": "India Politics",
-   "headline": "Panellists stress need for practical, hands-on contextual learning with a futuristic approach",
-   "blurb": "It’s high time the school education system in India is changed, they say at a The Hindu Sustainability Dialogues 2026 in Chennai",
+   "headline": "ASHA workers on ₹10,000 a month seek higher pay in Andhra Pradesh",
+   "blurb": "Workers who have served for 20 years are paid only ₹10,000 a month, the union says",
    "source": "The Hindu",
-   "ts": "2026-12-16T22:27:37+00:00",
-   "url": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece"
+   "ts": "2026-12-17T06:24:10+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/asha-workers-on-10000-a-month-seek-higher-pay-in-andhra-pradesh/article71823665.ece"
   },
   {
    "category": "AI",
-   "headline": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-   "blurb": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
+   "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "blurb": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
    "source": "The Verge",
-   "ts": "2026-12-16T14:58:08+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+   "ts": "2026-12-16T13:13:06+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
   },
   {
    "category": "Equities",
@@ -316,43 +372,43 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "blurb": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "headline": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+   "blurb": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
    "source": "BBC",
-   "ts": "2026-12-16T20:46:34+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T00:59:09+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "blurb": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+   "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "blurb": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
    "source": "BBC",
-   "ts": "2026-12-16T21:15:58+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T01:19:32+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Lutnick plays defense in preparation for Senate hearing",
-   "blurb": "{beacon} Technology Technology The Big Story Lutnick plays defense as he prepares to face Senate Commerce Secretary Howard Lutnick is striking a defiant tone, fiercely defending his agency’s — and his own — record on enforcing chip export controls before heading to Capitol Hill. © Julia Demaree Nikhinson, Associated Press From a series of...",
+   "headline": "House leadership strikes bipartisan deal on FISA 702 spy powers",
+   "blurb": "House leadership struck a deal to extend the nation’s warrantless spy powers for six months after securing a deal with Democrats for the White House to reveal more about its political payouts to allies though Justice Department settlement funds. The bill does little more than extend the current spy program until June 17, 2027, garnering...",
    "source": "The Hill",
-   "ts": "2026-12-16T23:34:15+00:00",
-   "url": "https://thehill.com/newsletters/technology/6286431-lutnick-plays-defense-in-preparation-for-senate-hearing/"
+   "ts": "2026-12-17T02:52:12+00:00",
+   "url": "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/"
   },
   {
    "category": "India Politics",
-   "headline": "Integration of direct instruction, review and movement needed while teaching inclusive classroom, says expert",
-   "blurb": "Vasudha Prakash was speaking at a fireside chat on ‘Beyond the classroom: empowering every child, enabling every dream’, at The Hindu Sustainability Dialogues 2026",
+   "headline": "Panellists stress need for practical, hands-on contextual learning with a futuristic approach",
+   "blurb": "It’s high time the school education system in India is changed, they say at a The Hindu Sustainability Dialogues 2026 in Chennai",
    "source": "The Hindu",
-   "ts": "2026-12-16T22:23:16+00:00",
-   "url": "https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece"
+   "ts": "2026-12-17T06:21:29+00:00",
+   "url": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece"
   },
   {
    "category": "AI",
-   "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-   "blurb": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+   "headline": "Gemini’s computer use is now free on Mac",
+   "blurb": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
    "source": "The Verge",
-   "ts": "2026-12-16T13:13:06+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+   "ts": "2026-12-15T23:20:39+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
   },
   {
    "category": "Equities",
@@ -372,91 +428,35 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-   "blurb": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+   "headline": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "blurb": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
    "source": "BBC",
-   "ts": "2026-12-16T19:26:16+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T00:30:57+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "blurb": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "blurb": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
    "source": "BBC",
-   "ts": "2026-12-16T19:05:16+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T00:18:13+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Top Oversight Democrat claims Trump 'is profiting' from G20 summit",
-   "blurb": "Rep. Robert Garcia (D‑Calif.) claimed President Trump is profiting from the Group of 20 (G20) summit, which was held at the president’s luxury resort in Florida. “The president is profiting off the summit: He is forcing folks to go to his private property and pay,” Garcia, the ranking member of the House Oversight and Government...",
+   "headline": "NRCC chair Hudson on his reelection loss: 'Didn't see it coming'",
+   "blurb": "Rep. Richard Hudson (R-N.C.), the head of the House Republicans’ campaign arm, said he was blindsided when he lost his reelection bid last month, blaming the GOP’s failure to communicate effectively with voters on the party’s poor performance in the midterms. “It was shocking, because again I didn’t see it coming,” Hudson told Spectrum News...",
    "source": "The Hill",
-   "ts": "2026-12-16T23:30:56+00:00",
-   "url": "https://thehill.com/homenews/administration/6286412-trump-profiting-g20-summit/"
+   "ts": "2026-12-17T02:32:33+00:00",
+   "url": "https://thehill.com/homenews/house/6286604-richard-hudson-nrcc-loss/"
   },
   {
    "category": "India Politics",
-   "headline": "SC says ‘air slightly better this time’, Delhi government affidavit shows 77.5% hospital admission surge in Deepavali month",
-   "blurb": "Field teams constituted by District Deputy Commissioners of the Delhi Police confiscated 8,391.279 kg of illegal crackers",
+   "headline": "‘A historic turning point’ in India-EU relations, says Modi as FTA is signed",
+   "blurb": "Deal will cover about two billion people and a quarter of global GDP; India joins €93.5 billion Horizon Europe programme; PM Modi says India and Europe working to bring world together",
    "source": "The Hindu",
-   "ts": "2026-12-16T22:19:01+00:00",
-   "url": "https://www.thehindu.com/news/cities/Delhi/sc-says-air-slightly-better-this-time-delhi-government-affidavit-shows-775-hospital-admission-surge-in-deepavali-month/article71822394.ece"
-  },
-  {
-   "category": "AI",
-   "headline": "Gemini’s computer use is now free on Mac",
-   "blurb": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-   "source": "The Verge",
-   "ts": "2026-12-15T23:20:39+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
-  },
-  {
-   "category": "Equities",
-   "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "blurb": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
-   "source": "CNBC",
-   "ts": "2026-12-14T11:07:32+00:00",
-   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html"
-  },
-  {
-   "category": "Crypto",
-   "headline": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
-   "blurb": "Investors holding cryptocurrencies directly will face taxes on unrealized gains in 2029, with a shift to taxing only realized gains subject to further legislation.",
-   "source": "Cointelegraph",
-   "ts": "2026-12-16T18:17:25+00:00",
-   "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "category": "Geopolitics",
-   "headline": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-   "blurb": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-   "source": "BBC",
-   "ts": "2026-12-16T18:10:29+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "Macro",
-   "headline": "Two arrested in fraud investigation at Evri",
-   "blurb": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
-   "source": "BBC",
-   "ts": "2026-12-16T16:53:13+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "US Politics",
-   "headline": "NPS lets guns into park service facilities",
-   "blurb": "{beacon} Energy & Environment Energy & Environment The Big Story NPS lets guns into park service facilities Visitors at national parks can now legally bring firearms inside visitor centers and other public park facilities, the National Park Service (NPS) announced Wednesday. © National Park Service The change, effective immediately, allows visitors who are lawfully...",
-   "source": "The Hill",
-   "ts": "2026-12-16T23:19:56+00:00",
-   "url": "https://thehill.com/newsletters/energy-environment/6286369-nps-lets-guns-into-park-service-facilities/"
-  },
-  {
-   "category": "India Politics",
-   "headline": "Mere enrollment doesn’t ensure true inclusion in education, systemic overhaul necessary: Panel",
-   "blurb": "Experts call for a systemic redesign of country’s education system, arguing that traditional one-size-fits-all models fail to accommodate diverse learning capabilities",
-   "source": "The Hindu",
-   "ts": "2026-12-16T22:14:35+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/mere-enrollment-doesnt-ensure-true-inclusion-in-education-systemic-overhaul-necessary-panel/article71823125.ece"
+   "ts": "2026-12-17T06:21:07+00:00",
+   "url": "https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece"
   },
   {
    "category": "AI",
