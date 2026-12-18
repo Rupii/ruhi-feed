@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-17T23:30:27+00:00",
+ "updated": "2026-12-18T05:01:10+00:00",
  "count": 58,
  "stories": [
   {
    "category": "Equities",
-   "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "blurb": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+   "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "blurb": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
    "source": "CNBC",
-   "ts": "2026-12-17T15:09:51+00:00",
-   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+   "ts": "2026-12-18T03:58:03+00:00",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
   },
   {
    "category": "Crypto",
-   "headline": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-   "blurb": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
+   "headline": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+   "blurb": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
    "source": "Cointelegraph",
-   "ts": "2026-12-17T22:02:28+00:00",
-   "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-18T04:43:46+00:00",
+   "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -28,59 +28,59 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "blurb": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "headline": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+   "blurb": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
    "source": "BBC",
-   "ts": "2026-12-17T23:22:33+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-18T02:38:57+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "blurb": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "headline": "Crypto thefts soar past $9bn to new high, researchers say",
+   "blurb": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
    "source": "BBC",
-   "ts": "2026-12-17T23:22:33+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-18T02:13:28+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Kelly, Ossoff introduce stock trading ban",
-   "blurb": "Democratic Sens. Mark Kelly (Ariz.) and Jon Ossoff (Ga.) on Thursday introduced legislation to ban government officials from trading stocks, as Democrats say they will prioritize the issue when they take over Congress in January. Kelly and Ossoff’s Restore Trust in Government Act would prohibit members of Congress, the president, the vice president, Supreme Court...",
+   "headline": "House Ethics panel refers Ogles to DOJ for 'misreporting' campaign finances",
+   "blurb": "The House Ethics Committee on Thursday said it has evidence of alleged campaign finance violations in connection with Rep. Andy Ogles (R-Tenn.) and will refer this evidence to the Department of Justice (DOJ). The committee alleged in its report that it received \"substantial evidence\" that a personal loan was improperly reported by Ogles's 2022 campaign...",
    "source": "The Hill",
-   "ts": "2026-12-17T23:11:05+00:00",
-   "url": "https://thehill.com/homenews/senate/6289545-kelly-ossoff-stock-trading-ban/"
+   "ts": "2026-12-18T04:27:32+00:00",
+   "url": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/"
   },
   {
    "category": "India Politics",
-   "headline": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
-   "blurb": "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur",
+   "headline": "Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memorial",
+   "blurb": "The Martyrs’ Memorial has been erected in the courtyard outside the temple’s boundary wall to commemorate the sacrifices made by sages, kings, and karsevaks over the past 500 years",
    "source": "The Hindu",
-   "ts": "2026-12-17T22:48:56+00:00",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networks/article71827998.ece"
+   "ts": "2026-12-18T04:49:19+00:00",
+   "url": "https://www.thehindu.com/news/national/amit-shah-to-visit-ayodhyas-ram-temple-on-december-23-inaugurate-martyrs-memorial/article71827801.ece"
   },
   {
    "category": "AI",
-   "headline": "Congress found a guy they’re madder at than Jensen Huang",
-   "blurb": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+   "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "blurb": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
    "source": "The Verge",
-   "ts": "2026-12-17T21:56:23+00:00",
-   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+   "ts": "2026-12-18T02:01:55+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
   },
   {
    "category": "Equities",
-   "headline": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-   "blurb": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+   "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "blurb": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
    "source": "CNBC",
-   "ts": "2026-12-17T08:56:23+00:00",
-   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+   "ts": "2026-12-17T15:09:51+00:00",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
   },
   {
    "category": "Crypto",
-   "headline": "Here’s what happened in crypto today",
-   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "headline": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "blurb": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
    "source": "Cointelegraph",
-   "ts": "2026-12-17T21:59:21+00:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-18T01:45:14+00:00",
+   "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -92,43 +92,99 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "blurb": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "blurb": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
    "source": "BBC",
-   "ts": "2026-12-17T22:21:37+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-18T02:02:10+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-   "blurb": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+   "headline": "Why some cyclists run red lights - and what could stop them",
+   "blurb": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
    "source": "BBC",
-   "ts": "2026-12-17T20:47:12+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-18T00:01:55+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Arkansas Supreme Court suspends chief justice amid bar exam scandal",
-   "blurb": "The Arkansas Supreme Court on Thursday announced the suspension of its chief justice, Karen Baker, amid the fallout of a yearslong scandal involving the manipulation of bar exam scores. The court wrote in an unsigned opinion that Baker has engaged in conduct that caused \"serious and irreparable harm to the administration of justice and eroded public...",
+   "headline": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
+   "blurb": "The Epstein Files Transparency Act II — which President Trump vetoed before Congress swiftly overrode the block — was modeled after the Laken Riley Act, a piece of legislation he signed after returning to the White House last year, Rep. Thomas Massie (R-Ky.) explained Thursday. The new law gives state attorneys general \"unfettered access\" to...",
    "source": "The Hill",
-   "ts": "2026-12-17T23:10:32+00:00",
-   "url": "https://thehill.com/regulation/court-battles/6289552-arkansas-supreme-court-chief-justice-suspended-bar-exam-scandal/"
+   "ts": "2026-12-18T02:13:12+00:00",
+   "url": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/"
   },
   {
    "category": "India Politics",
-   "headline": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
-   "blurb": "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said",
+   "headline": "Bengal mine explosion LIVE updates: PM Modi holds meeting with top officials",
+   "blurb": "Bodies of 18 miners located, toll goes up to 36 as search and rescue operations continue",
    "source": "The Hindu",
-   "ts": "2026-12-17T20:43:19+00:00",
-   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece"
+   "ts": "2026-12-18T04:48:32+00:00",
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece"
   },
   {
    "category": "AI",
    "headline": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
    "blurb": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
    "source": "The Verge",
-   "ts": "2026-12-17T20:01:21+00:00",
+   "ts": "2026-12-18T00:37:57+00:00",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+  },
+  {
+   "category": "Equities",
+   "headline": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "blurb": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+   "source": "CNBC",
+   "ts": "2026-12-17T08:56:23+00:00",
+   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+  },
+  {
+   "category": "Crypto",
+   "headline": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "blurb": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+   "source": "Cointelegraph",
+   "ts": "2026-12-18T00:18:02+00:00",
+   "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "category": "Geopolitics",
+   "headline": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "blurb": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+   "source": "BBC",
+   "ts": "2026-12-18T00:34:48+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "Macro",
+   "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "blurb": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "source": "BBC",
+   "ts": "2026-12-17T23:22:33+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "US Politics",
+   "headline": "Americans far more likely to turn to doctors for medical advice instead of AI, social media: Gallup",
+   "blurb": "Doctors remain the most widely used source of medical advice for Americans, even as nearly a third of adults say they prefer seeking medical information from AI chatbots, according to a new survey. A West Health-Gallup survey released Thursday found 31 percent of U.S. adults use AI tools such as ChatGPT to answer health-related questions....",
+   "source": "The Hill",
+   "ts": "2026-12-18T01:10:28+00:00",
+   "url": "https://thehill.com/policy/healthcare/6289746-ai-medical-advice-survey/"
+  },
+  {
+   "category": "India Politics",
+   "headline": "Bengal coal mine explosion: PM Modi holds review meeting with top officials",
+   "blurb": "Union Home Minister Amit Shah and other top officials also attended the meeting",
+   "source": "The Hindu",
+   "ts": "2026-12-18T04:47:58+00:00",
+   "url": "https://www.thehindu.com/news/national/bengal-coal-mine-explosion-pm-modi-review-meeting-asansol-on-december-18-2026/article71829706.ece"
+  },
+  {
+   "category": "AI",
+   "headline": "Congress found a guy they’re madder at than Jensen Huang",
+   "blurb": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+   "source": "The Verge",
+   "ts": "2026-12-17T21:56:23+00:00",
+   "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
   },
   {
    "category": "Equities",
@@ -140,43 +196,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-   "blurb": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+   "headline": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+   "blurb": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
    "source": "Cointelegraph",
-   "ts": "2026-12-17T21:44:08+00:00",
-   "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-17T22:02:28+00:00",
+   "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-   "blurb": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+   "headline": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "blurb": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
    "source": "BBC",
-   "ts": "2026-12-17T22:13:02+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-18T00:32:48+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Christmas joy for Poundland workers after jobs are saved",
-   "blurb": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
+   "headline": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+   "blurb": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
    "source": "BBC",
-   "ts": "2026-12-17T18:35:47+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T20:47:12+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Congress passes bipartisan parks bill",
-   "blurb": "{beacon} Energy & Environment Energy & Environment The Big Story Congress sends parks bill to Trump's desk Congress this week sent a bipartisan bill providing an additional $3.6 billion in funding for national parks and public lands to President Trump’s desk to sign. © AP Photo/Jae C. Hong,File The bill passed the Senate on...",
+   "headline": "Hemp businesses to pay the price for federal ban",
+   "blurb": "{beacon} Healthcare Healthcare The Big Story Hemp businesses to pay the price for ban The multi-billion-dollar hemp industry is searching for a path forward after Congress allowed a federal hemp ban to take effect Dec. 11. Overnight, intoxicating hemp products that had been legal since 2018 were suddenly considered controlled substances. © Steve Karnowski,...",
    "source": "The Hill",
-   "ts": "2026-12-17T23:05:53+00:00",
-   "url": "https://thehill.com/newsletters/energy-environment/6289532-congress-passes-bipartisan-parks-bill/"
+   "ts": "2026-12-18T00:46:14+00:00",
+   "url": "https://thehill.com/newsletters/healthcare/6289732-federal-hemp-ban-business-impacts/"
   },
   {
    "category": "India Politics",
-   "headline": "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films",
-   "blurb": "",
+   "headline": "Foetal death in Keralam’s Attappady puts maternal health concerns in tribal region in focus",
+   "blurb": "The mother, from Mele Kandiyoor tribal hamlet, had been receiving treatment for preeclampsia, a pregnancy-related condition marked by high blood pressure, until the 35th week of pregnancy",
    "source": "The Hindu",
-   "ts": "2026-12-17T20:17:47+00:00",
-   "url": "https://www.thehindu.com/news/cities/kolkata/faith-and-enlightenment-kiff-2026-introduces-a-new-category-to-screen-four-spiritual-films/article71827796.ece"
+   "ts": "2026-12-18T04:40:18+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/unborn-baby-dies-at-attappady-hospital-in-keralam/article71825865.ece"
   },
   {
    "category": "AI",
@@ -196,43 +252,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Japan’s megabanks near stablecoin trading approval: Report",
-   "blurb": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+   "headline": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+   "blurb": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
    "source": "Cointelegraph",
-   "ts": "2026-12-17T20:55:43+00:00",
-   "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-17T21:44:08+00:00",
+   "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "At least 13 killed by mudslide in Peruvian Andes",
-   "blurb": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+   "headline": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+   "blurb": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
    "source": "BBC",
-   "ts": "2026-12-17T20:51:07+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-18T00:17:57+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-   "blurb": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+   "headline": "Christmas joy for Poundland workers after jobs are saved",
+   "blurb": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
    "source": "BBC",
-   "ts": "2026-12-17T17:26:57+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T18:35:47+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "California Attorney General Bonta suing Trump over frozen Medicaid funds",
-   "blurb": "California Attorney General Rob Bonta (D) filed a lawsuit Thursday against the Trump administration over more than $2 billion in frozen Medicaid funds, claiming the White House has turned what is typically a temporary pause into an excuse to indefinitely withhold money. Bonta's lawsuit argued the Centers for Medicare and Medicaid Services (CMS) has engaged...",
+   "headline": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
+   "blurb": "Dan Bishop, a U.S. district attorney who oversaw investigations into President Trump's unsubstantiated 2020 election fraud claims, announced Thursday he is stepping down after more than a year in the role. \"Yesterday I stepped down as United States Attorney for the Middle District of North Carolina,\" Bishop wrote in a social platform X post Thursday....",
    "source": "The Hill",
-   "ts": "2026-12-17T22:53:19+00:00",
-   "url": "https://thehill.com/policy/healthcare/6289037-bonta-trump-medicaid-lawsuit/"
+   "ts": "2026-12-18T00:35:11+00:00",
+   "url": "https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/"
   },
   {
    "category": "India Politics",
-   "headline": "Amit Shah to visit Ayodhya’s Ram Temple on December 23, inaugurate martyrs’ memorial",
-   "blurb": "The Martyrs’ Memorial has been erected in the courtyard outside the temple’s boundary wall to commemorate the sacrifices made by sages, kings, and karsevaks over the past 500 years",
+   "headline": "Woman murdered, body set on fire at her flat in Bengaluru; toddler rescued",
+   "blurb": "The child had been crying for nearly half-an-hour, prompting neighbours to check the flat",
    "source": "The Hindu",
-   "ts": "2026-12-17T20:11:49+00:00",
-   "url": "https://www.thehindu.com/news/national/amit-shah-to-visit-ayodhyas-ram-temple-on-december-23-inaugurate-martyrs-memorial/article71827801.ece"
+   "ts": "2026-12-18T04:37:42+00:00",
+   "url": "https://www.thehindu.com/news/cities/bangalore/woman-murdered-body-set-on-fire-at-her-flat-toddler-rescued/article71828466.ece"
   },
   {
    "category": "AI",
@@ -252,43 +308,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-   "blurb": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+   "headline": "Japan’s megabanks near stablecoin trading approval: Report",
+   "blurb": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
    "source": "Cointelegraph",
-   "ts": "2026-12-17T20:05:06+00:00",
-   "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-17T20:55:43+00:00",
+   "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-   "blurb": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+   "headline": "Amazon versus Walmart – the race for faster delivery",
+   "blurb": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
    "source": "BBC",
-   "ts": "2026-12-17T18:26:09+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-18T00:02:50+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-   "blurb": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+   "headline": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+   "blurb": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
    "source": "BBC",
-   "ts": "2026-12-17T16:30:26+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T17:26:57+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Lutnick spars with Senate panel",
-   "blurb": "{beacon} Technology Technology The Big Story Lutnick clashes with senators in heated hearing Commerce Secretary Howard Lutnick confronted a Senate panel on Thursday, mounting a fiery defense of his agency’s enforcement of chip export controls. © Greg Nash In the face of rebuke over the government's chip export policies, a blame game has unfolded...",
+   "headline": "Texas Republican calls for firing of Pentagon's No. 3 official",
+   "blurb": "{beacon} Defense &National Security Defense &National Security The Big Story Texas Republican calls for firing of Pentagon's No. 3 official Texas GOP Rep. Jake Ellzey called for the Pentagon’s No. 3 official, Elbridge Colby, to be fired, arguing the department’s policy chief has inflicted more harm on the prospect of world peace than anyone...",
    "source": "The Hill",
-   "ts": "2026-12-17T22:34:39+00:00",
-   "url": "https://thehill.com/newsletters/technology/6289464-lutnick-spars-with-senate-panel/"
+   "ts": "2026-12-18T00:30:42+00:00",
+   "url": "https://thehill.com/newsletters/defense-national-security/6289639-texas-republican-firing-pentagon-elbridge-colby/"
   },
   {
    "category": "India Politics",
-   "headline": "Congress spars with Kargil seminary as BJP councillors attend ‘united hill council’ meet",
-   "blurb": "The JUIAK, which holds sway among the Shia population in Kargil, held a meeting of the elected councillors in the district. It has proposed the idea of forming what it called United Kargil Council",
+   "headline": "Dhaka-Delhi in talks for Tarique Rahman’s India visit says Acting Foreign Minister Kobir",
+   "blurb": "Humayun Kobir’s remarks came on a day when New Delhi hosted Bangladesh’s Health and Family Welfare Minister Sardar Md. Sakhawat Husain who chaired the Candidates’ Forum organised as part of the election of the World Health Organisation (WHO) Regional Director for South-East Asia",
    "source": "The Hindu",
-   "ts": "2026-12-17T20:09:55+00:00",
-   "url": "https://www.thehindu.com/news/national/ladakh/congress-spars-with-kargil-seminary-as-bjp-councillors-attend-united-hill-council-meet/article71827887.ece"
+   "ts": "2026-12-18T04:35:40+00:00",
+   "url": "https://www.thehindu.com/news/international/dhaka-delhi-in-talks-for-tarique-rahmans-india-visit-says-acting-foreign-minister-kobir/article71828445.ece"
   },
   {
    "category": "AI",
@@ -308,43 +364,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Russia, Brazil move to close gaps in crypto regulation",
-   "blurb": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
+   "headline": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+   "blurb": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
    "source": "Cointelegraph",
-   "ts": "2026-12-17T18:45:33+00:00",
-   "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-17T20:05:06+00:00",
+   "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Nigeria hit by nationwide blackouts after power grid collapse",
-   "blurb": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+   "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "blurb": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
    "source": "BBC",
-   "ts": "2026-12-17T17:46:04+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T23:57:19+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "blurb": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+   "headline": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+   "blurb": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
    "source": "BBC",
-   "ts": "2026-12-17T15:34:08+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T16:30:26+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "'Unanswered questions' from Lutnick's testimony",
-   "blurb": "{beacon} Business & Economy Business & Economy The Big Story Senators react to Lutnick's testimony Republicans' reviews of Commerce Secretary Howard Lutnick's Thursday testimony before the Senate Banking Committee were mixed, after the Cabinet official clashed with lawmakers on both sides of the aisle. © Greg Nash \"I'll tell you what, Secretary Lutnick is...",
+   "headline": "State Department takes systems offline over potential data breach: Report",
+   "blurb": "The State Department took some of its systems offline to investigate a potential security breach — the latest in a wave of cyberattacks targeting federal agencies. An internal memo reviewed by Reuters on Thursday said the department’s Cyber Incident Response Team was investigating a “potential security incident” and that the affected systems would remain offline...",
    "source": "The Hill",
-   "ts": "2026-12-17T22:33:23+00:00",
-   "url": "https://thehill.com/newsletters/business-economy/6289444-unanswered-questions-from-lutnicks-testimony/"
+   "ts": "2026-12-18T00:01:21+00:00",
+   "url": "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach/"
   },
   {
    "category": "India Politics",
-   "headline": "Rahul Gandhi slams Madhya Pradesh government over women being made to sit-ups",
-   "blurb": "A video, reportedly about two months old, has gone viral on on the internet showing five women being made to do uthak-baithak (sit-ups while holding their ears) as punishment for collecting green wood",
+   "headline": "Inflation reaching ‘monstrous levels’, ‘event-jeevi’ PM serving U.S. interests: Congress",
+   "blurb": "The Congress leader said the inflation created by the Modi government will ensure the New Year will be anything but happy",
    "source": "The Hindu",
-   "ts": "2026-12-17T20:00:34+00:00",
-   "url": "https://www.thehindu.com/news/national/madhya-pradesh/rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-to-sit-ups/article71827900.ece"
+   "ts": "2026-12-18T04:35:09+00:00",
+   "url": "https://www.thehindu.com/news/national/inflation-reaching-monstrous-levels-event-jeevi-pm-serving-us-interests-congress/article71829807.ece"
   },
   {
    "category": "AI",
@@ -364,43 +420,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-   "blurb": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+   "headline": "Russia, Brazil move to close gaps in crypto regulation",
+   "blurb": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
    "source": "Cointelegraph",
-   "ts": "2026-12-17T17:35:38+00:00",
-   "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-17T18:45:33+00:00",
+   "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Five countries first to receive cash from UN loss and damage climate fund",
-   "blurb": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+   "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "blurb": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
    "source": "BBC",
-   "ts": "2026-12-17T16:38:34+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T23:22:33+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "blurb": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+   "headline": "Interest rates held at 4% in knife-edge vote but February rise possible",
+   "blurb": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
    "source": "BBC",
-   "ts": "2026-12-17T14:04:59+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-17T15:34:08+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Key Senate Republican pledges to hold Trump administration to promises on wind projects",
-   "blurb": "Sen. Shelley Moore Capito (R-W.Va.) says she will hold the Trump administration to its pledges to Democrats on wind energy projects made during negotiations for a major infrastructure bill. In a recent interview with The Hill, Capito said she would continue to “remind” the administration of assurances made to Democrats. She said the Democratic negotiator...",
+   "headline": "Lutnick deflected blame for Nvidia’s chip scandal. Here is who he said was responsible",
+   "blurb": "Commerce Secretary Howard Lutnick emerged from a Senate Banking Committee hearing Thursday facing criticism from senators that he was deflecting responsibility for his department’s role in the Nvidia chip smuggling scandal, often placing blame on several others for why the advanced chips may have ended up in China. At the center of the scandal is...",
    "source": "The Hill",
-   "ts": "2026-12-17T22:31:08+00:00",
-   "url": "https://thehill.com/policy/energy-environment/6289424-baaja-capito-permitting-reform-wind-energy/"
+   "ts": "2026-12-17T23:57:23+00:00",
+   "url": "https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling/"
   },
   {
    "category": "India Politics",
-   "headline": "Delhi SIR: Excluded electors get more time to seek inclusion; no door-to-door visits by BLOs in the extended window",
-   "blurb": "Over concerns of restoration of old EPIC numbers for ASDD electors who had applied for re-inclusion through Form 6, Delhi officials said proposal was sent but not accepted by ECI.",
+   "headline": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
+   "blurb": "‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said",
    "source": "The Hindu",
-   "ts": "2026-12-17T19:45:02+00:00",
-   "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-excluded-electors-get-more-time-to-seek-inclusion-no-door-to-door-visits-by-blos-in-the-extended-window/article71828064.ece"
+   "ts": "2026-12-18T04:32:53+00:00",
+   "url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece"
   },
   {
    "category": "AI",
@@ -409,62 +465,6 @@
    "source": "The Verge",
    "ts": "2026-12-16T18:36:51+00:00",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
-  },
-  {
-   "category": "Equities",
-   "headline": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "blurb": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-   "source": "CNBC",
-   "ts": "2026-12-15T03:30:00+00:00",
-   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
-  },
-  {
-   "category": "Crypto",
-   "headline": "Crypto lobby resets Washington strategy as Democrats take Congress",
-   "blurb": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
-   "source": "Cointelegraph",
-   "ts": "2026-12-17T17:12:06+00:00",
-   "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "category": "Geopolitics",
-   "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-   "blurb": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-   "source": "BBC",
-   "ts": "2026-12-17T15:55:52+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "Macro",
-   "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "blurb": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-   "source": "BBC",
-   "ts": "2026-12-17T14:03:48+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "US Politics",
-   "headline": "Senate scrambles to save NDAA after House's triple flop",
-   "blurb": "The Senate is scrambling to save the massive $1.15 trillion National Defense Authorization Act (NDAA) after the House rejected the annual Defense policy bill for the third time this week. Defense hawks are pushing to get the bill on the Senate floor for a vote in an effort to salvage the legislation’s 65-year streak of...",
-   "source": "The Hill",
-   "ts": "2026-12-17T22:29:49+00:00",
-   "url": "https://thehill.com/policy/defense/6289469-house-rejects-ndaa-three-times/"
-  },
-  {
-   "category": "India Politics",
-   "headline": "Seven arrested in Odisha-to-Hyderabad marijuana supply network",
-   "blurb": "Police seize 21 kg of marijuana, ₹2.95 lakh, two cars, a two-wheeler and seven mobile phones",
-   "source": "The Hindu",
-   "ts": "2026-12-17T19:38:29+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/seven-arrested-in-odisha-to-hyderabad-marijuana-supply-network/article71828085.ece"
-  },
-  {
-   "category": "AI",
-   "headline": "You can talk to Muse on Meta’s AI smart glasses now",
-   "blurb": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
-   "source": "The Verge",
-   "ts": "2026-12-16T18:00:15+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
   }
  ]
 }
