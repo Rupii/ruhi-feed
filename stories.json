@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-22T00:22:35+00:00",
+ "updated": "2026-12-22T07:28:30+00:00",
  "count": 58,
  "stories": [
   {
    "category": "Equities",
-   "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "blurb": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+   "headline": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "blurb": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
    "source": "CNBC",
-   "ts": "2026-12-18T03:58:03+00:00",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+   "ts": "2026-12-22T02:48:32+00:00",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
   },
   {
    "category": "Crypto",
-   "headline": "Bangladesh banks begin restoring online services after cyberattack fears",
-   "blurb": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+   "headline": "Here’s what happened in crypto today",
+   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "source": "Cointelegraph",
-   "ts": "2026-12-21T23:56:36+00:00",
-   "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-22T06:00:00+00:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -28,35 +28,35 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "blurb": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+   "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "blurb": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
    "source": "BBC",
-   "ts": "2026-12-21T23:06:49+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-22T06:54:51+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "blurb": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+   "headline": "Families to miss out on free Christmas holiday clubs",
+   "blurb": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
    "source": "BBC",
-   "ts": "2026-12-22T00:01:13+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-22T06:16:27+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "US revokes the visas of nine individuals over alleged Chinese influence",
-   "blurb": "Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbean and Central America over alleged Chinese influence. In a Monday statement, Rubio said that the “the Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chinese Communist Party...",
+   "headline": "Appeals court tosses Trump administration lawsuit challenging Peltola victory",
+   "blurb": "A federal appeals court has tossed out a lawsuit from the Trump administration challenging Alaska Sen.-elect Mary Peltola’s (D) victory. In a Monday court filing, a three-judge panel on the 9th U.S. Circuit Court of Appeals dismissed the case. The judges ruled that they would not overrule a district court dismissal of the Trump administration’s...",
    "source": "The Hill",
-   "ts": "2026-12-22T00:16:02+00:00",
-   "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/"
+   "ts": "2026-12-22T04:03:14+00:00",
+   "url": "https://thehill.com/regulation/court-battles/6296241-appeals-court-tosses-peltola-lawsuit/"
   },
   {
    "category": "India Politics",
-   "headline": "Congress flays attempts to diminish Mahatma Gandhi’s stature in Rajasthan school textbooks",
-   "blurb": "The new history textbook of class XI, published by the Rajasthan Board of Secondary Education, has confined Mahatma Gandhi to a few references in different sections",
+   "headline": "153 militants of KCP factions surrender with 122 firearms in Manipur",
+   "blurb": "The State’s Director General of Police says that about 90% of the arms looted during the ethnic conflict in 2023 have been recovered so far",
    "source": "The Hindu",
-   "ts": "2026-12-21T23:27:24+00:00",
-   "url": "https://www.thehindu.com/news/national/rajasthan/congress-flays-attempts-to-diminish-mahatma-gandhis-stature-in-rajasthan-school-textbooks/article71841884.ece"
+   "ts": "2026-12-22T07:24:44+00:00",
+   "url": "https://www.thehindu.com/news/national/manipur/153-militants-of-kcp-factions-surrender-with-122-firearms-in-manipur/article71843959.ece"
   },
   {
    "category": "AI",
@@ -68,19 +68,19 @@
   },
   {
    "category": "Equities",
-   "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "blurb": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+   "headline": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "blurb": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
    "source": "CNBC",
-   "ts": "2026-12-17T15:09:51+00:00",
-   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+   "ts": "2026-12-18T03:58:03+00:00",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
   },
   {
    "category": "Crypto",
-   "headline": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-   "blurb": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+   "headline": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "blurb": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
    "source": "Cointelegraph",
-   "ts": "2026-12-21T23:08:15+00:00",
-   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-22T03:36:21+00:00",
+   "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -92,11 +92,179 @@
   },
   {
    "category": "Geopolitics",
+   "headline": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+   "blurb": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+   "source": "BBC",
+   "ts": "2026-12-22T03:36:05+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "Macro",
+   "headline": "US passes bill to ban prediction market bets on death and war",
+   "blurb": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "source": "BBC",
+   "ts": "2026-12-22T02:55:57+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "US Politics",
+   "headline": "Trump shares photo of White House ballroom column construction",
+   "blurb": "President Trump on Monday posted a photo of column construction for his controversial White House ballroom. The photo, which was shared to his Truth Social platform, showed a crane lifting the top of a column with the Washington Monument in the distance. “The Corinthian Column top being hoisted into position at the new White House...",
+   "source": "The Hill",
+   "ts": "2026-12-22T03:33:36+00:00",
+   "url": "https://thehill.com/homenews/administration/6296218-trump-white-house-ballroom-construction/"
+  },
+  {
+   "category": "India Politics",
+   "headline": "NHRC Full Commission sets aside order on children’s participation in Christmas celebrations",
+   "blurb": "The Full Commission Bench overturns the December 11 order directing States and Union Territories to ensure that non-Christian children are not compelled to participate in Christmas celebrations without parental consent",
+   "source": "The Hindu",
+   "ts": "2026-12-22T07:20:57+00:00",
+   "url": "https://www.thehindu.com/news/national/nhrc-full-commission-sets-aside-order-on-childrens-participation-in-christmas-celebrations/article71844183.ece"
+  },
+  {
+   "category": "AI",
+   "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+   "blurb": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+   "source": "The Verge",
+   "ts": "2026-12-21T20:35:21+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+  },
+  {
+   "category": "Equities",
+   "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "blurb": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+   "source": "CNBC",
+   "ts": "2026-12-17T15:09:51+00:00",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+  },
+  {
+   "category": "Crypto",
+   "headline": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "blurb": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+   "source": "Cointelegraph",
+   "ts": "2026-12-22T00:25:54+00:00",
+   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "category": "Geopolitics",
+   "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "blurb": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+   "source": "BBC",
+   "ts": "2026-12-21T23:06:49+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "Macro",
+   "headline": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "blurb": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+   "source": "BBC",
+   "ts": "2026-12-22T00:41:08+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "US Politics",
+   "headline": "Trump administration moves to sell Red Cross headquarters to president's library foundation: Report",
+   "blurb": "The Trump administration consented to a $25 million purchase of a Washington, D.C., city block — that includes the American Red Cross headquarters — by President Trump's library foundation, according to a new report. The Washington Post reported on Monday that the purchase agreement follows behind-the-scenes General Services Administration (GSA) and library foundation discussions, with...",
+   "source": "The Hill",
+   "ts": "2026-12-22T02:48:35+00:00",
+   "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/"
+  },
+  {
+   "category": "India Politics",
+   "headline": "What do Karnataka’s bills on the State flag, symbol, and cultural icons contain? | Explained",
+   "blurb": "",
+   "source": "The Hindu",
+   "ts": "2026-12-22T07:20:04+00:00",
+   "url": "https://www.thehindu.com/news/national/karnataka/the-special-session-of-the-karnataka-legislature-held-in-bengaluru-on-december-21-and-22-saw-the-passage-of-two-bills-that-complement-each-other-and-are-broadly-aimed-at-protecting-karnatakas-linguist/article71840190.ece"
+  },
+  {
+   "category": "AI",
+   "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "blurb": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+   "source": "The Verge",
+   "ts": "2026-12-21T19:51:07+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+  },
+  {
+   "category": "Equities",
+   "headline": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+   "blurb": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+   "source": "CNBC",
+   "ts": "2026-12-17T08:56:23+00:00",
+   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+  },
+  {
+   "category": "Crypto",
+   "headline": "Bangladesh banks begin restoring online services after cyberattack fears",
+   "blurb": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+   "source": "Cointelegraph",
+   "ts": "2026-12-21T23:56:36+00:00",
+   "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "category": "Geopolitics",
    "headline": "Why Canada is asking citizens to keep cash on hand",
    "blurb": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
    "source": "BBC",
    "ts": "2026-12-21T23:02:47+00:00",
    "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "Macro",
+   "headline": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "blurb": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+   "source": "BBC",
+   "ts": "2026-12-22T00:01:13+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "US Politics",
+   "headline": "US revokes the visas of 9 individuals over alleged Chinese influence",
+   "blurb": "Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbean and Central America over alleged Chinese influence. In a Monday statement, Rubio said that the “the Trump Administration has taken steps to impose visa restrictions on individuals acting on behalf of the Chinese Communist Party...",
+   "source": "The Hill",
+   "ts": "2026-12-22T00:16:02+00:00",
+   "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/"
+  },
+  {
+   "category": "India Politics",
+   "headline": "Kharge, Rahul write to Modi seeking debate on tribal rights, SIR in Winter Session",
+   "blurb": "The Winter Session of Parliament will start on December 21 and is expected to end on December 30",
+   "source": "The Hindu",
+   "ts": "2026-12-22T07:19:35+00:00",
+   "url": "https://www.thehindu.com/news/national/kharge-rahul-write-to-modi-seek-debate-in-parliament-on-tribal-unrest-sir/article71834378.ece"
+  },
+  {
+   "category": "AI",
+   "headline": "Of course AI can’t make GTA VI",
+   "blurb": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "source": "The Verge",
+   "ts": "2026-12-21T15:54:57+00:00",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+  },
+  {
+   "category": "Equities",
+   "headline": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+   "blurb": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+   "source": "CNBC",
+   "ts": "2026-12-17T03:52:12+00:00",
+   "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+  },
+  {
+   "category": "Crypto",
+   "headline": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "blurb": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+   "source": "Cointelegraph",
+   "ts": "2026-12-21T23:08:15+00:00",
+   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "category": "Geopolitics",
+   "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "blurb": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "source": "BBC",
+   "ts": "2026-12-21T22:46:57+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -116,43 +284,43 @@
   },
   {
    "category": "India Politics",
-   "headline": "NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand",
-   "blurb": "Three personnel of the Jharkhand Jaguar were killed and three others, including one Assistant Sub-Inspector/Radio Operator of the CRPF, were grievously injured.",
+   "headline": "Parliament Winter Session LIVE: Rijiju says Opposition 'trying to run away from discussion', as members protest over tribal rights issues",
+   "blurb": "Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha; Lok Sabha Speaker chairs meeting between Govt, Oppn to break deadlock",
    "source": "The Hindu",
-   "ts": "2026-12-21T22:47:30+00:00",
-   "url": "https://www.thehindu.com/news/national/bihar/nia-recovers-ammunition-in-2021-lanjhi-ied-blast-case-of-jharkhand/article71842982.ece"
+   "ts": "2026-12-22T07:17:35+00:00",
+   "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece"
   },
   {
    "category": "AI",
-   "headline": "Anthropic debuts new models with controversial restrictions on AI research",
-   "blurb": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+   "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "blurb": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
    "source": "The Verge",
-   "ts": "2026-12-21T20:35:21+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+   "ts": "2026-12-21T15:19:38+00:00",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
   },
   {
    "category": "Equities",
-   "headline": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-   "blurb": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+   "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "blurb": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
    "source": "CNBC",
-   "ts": "2026-12-17T08:56:23+00:00",
-   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+   "ts": "2026-12-17T00:01:01+00:00",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
   },
   {
    "category": "Crypto",
-   "headline": "Here’s what happened in crypto today",
-   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "headline": "US Congress passes bill to ban prediction market bets on war, death",
+   "blurb": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
    "source": "Cointelegraph",
-   "ts": "2026-12-21T22:20:25+00:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-21T21:40:33+00:00",
+   "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "blurb": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "blurb": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
    "source": "BBC",
-   "ts": "2026-12-21T22:52:24+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-21T22:44:35+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -172,43 +340,43 @@
   },
   {
    "category": "India Politics",
-   "headline": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
-   "blurb": "The assets include 20 flats across Mumbai, Virar and Gujarat, bank deposits and seized cash; the two accused have 30 previous cases registered against them",
+   "headline": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
+   "blurb": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
    "source": "The Hindu",
-   "ts": "2026-12-21T22:40:39+00:00",
-   "url": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece"
+   "ts": "2026-12-22T07:17:27+00:00",
+   "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece"
   },
   {
    "category": "AI",
-   "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "blurb": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+   "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "blurb": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
    "source": "The Verge",
-   "ts": "2026-12-21T19:51:07+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+   "ts": "2026-12-21T13:39:36+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
   },
   {
    "category": "Equities",
-   "headline": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-   "blurb": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+   "headline": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+   "blurb": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
    "source": "CNBC",
-   "ts": "2026-12-17T03:52:12+00:00",
-   "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+   "ts": "2026-12-16T01:30:39+00:00",
+   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
   },
   {
    "category": "Crypto",
-   "headline": "US Congress passes bill to ban prediction market bets on war, death",
-   "blurb": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
+   "headline": "AI models cast doubt on agentic payments gaining traction in 2027",
+   "blurb": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
    "source": "Cointelegraph",
-   "ts": "2026-12-21T21:40:33+00:00",
-   "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-21T21:00:29+00:00",
+   "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "blurb": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "headline": "Two polar bears killed in Iceland after rare sighting in country",
+   "blurb": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
    "source": "BBC",
-   "ts": "2026-12-21T22:46:57+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-21T18:58:37+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -228,43 +396,43 @@
   },
   {
    "category": "India Politics",
-   "headline": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
-   "blurb": "Odisha and Chhattisgarh have been asked to submit affidavit through their Chief Secretaries by Dec 28",
+   "headline": "Chandrababu Naidu to lay foundation for Steel Exchange India project in Vizianagaram",
+   "blurb": "Minister Kondapalli Srinivas says North Andhra has become a major hub for industrial activity",
    "source": "The Hindu",
-   "ts": "2026-12-21T21:15:39+00:00",
-   "url": "https://www.thehindu.com/news/national/union-home-secretary-to-take-meeting-of-five-states-on-mahanadi-river-water-dispute/article71842045.ece"
+   "ts": "2026-12-22T07:16:18+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/chandrababu-naidu-to-lay-foundation-for-steel-exchange-india-project-in-vizianagaram/article71843632.ece"
   },
   {
    "category": "AI",
-   "headline": "Of course AI can’t make GTA VI",
-   "blurb": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+   "headline": "When we look at AI all we see is ourselves",
+   "blurb": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
    "source": "The Verge",
-   "ts": "2026-12-21T15:54:57+00:00",
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+   "ts": "2026-12-21T13:39:12+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
   },
   {
    "category": "Equities",
-   "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "blurb": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "headline": "The economy isn't doing Main Street many favors",
+   "blurb": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
    "source": "CNBC",
-   "ts": "2026-12-17T00:01:01+00:00",
-   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+   "ts": "2026-12-15T17:00:32+00:00",
+   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html"
   },
   {
    "category": "Crypto",
-   "headline": "AI models cast doubt on agentic payments gaining traction in 2027",
-   "blurb": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
+   "headline": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+   "blurb": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
    "source": "Cointelegraph",
-   "ts": "2026-12-21T21:00:29+00:00",
-   "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-21T20:38:35+00:00",
+   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "blurb": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+   "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "blurb": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
    "source": "BBC",
-   "ts": "2026-12-21T22:44:35+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-21T18:35:49+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -284,179 +452,11 @@
   },
   {
    "category": "India Politics",
-   "headline": "Assam initiates fresh review of 28 COVID compensation cases",
-   "blurb": "The move follows a social media appeal by the daughter of a deceased government employee",
+   "headline": "Stalin seeks action against those who ‘pressured’ IAS officer to settle harassment complaint against TVK MLA",
+   "blurb": "The DMK president said the TVK MLA Arul Vignesh was arrested as the authorities had no other option after the intervention of the Madras High Court and the National Commission for Women.",
    "source": "The Hindu",
-   "ts": "2026-12-21T21:01:38+00:00",
-   "url": "https://www.thehindu.com/news/national/assam/assam-initiates-fresh-review-of-28-covid-compensation-cases/article71841767.ece"
-  },
-  {
-   "category": "AI",
-   "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "blurb": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
-   "source": "The Verge",
-   "ts": "2026-12-21T15:19:38+00:00",
-   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
-  },
-  {
-   "category": "Equities",
-   "headline": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "blurb": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
-   "source": "CNBC",
-   "ts": "2026-12-16T01:30:39+00:00",
-   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html"
-  },
-  {
-   "category": "Crypto",
-   "headline": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-   "blurb": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
-   "source": "Cointelegraph",
-   "ts": "2026-12-21T20:38:35+00:00",
-   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "category": "Geopolitics",
-   "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-   "blurb": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-   "source": "BBC",
-   "ts": "2026-12-21T19:12:03+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "Macro",
-   "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "blurb": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "source": "BBC",
-   "ts": "2026-12-21T00:43:14+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "US Politics",
-   "headline": "Mamdani compliments 2028 contenders, avoids endorsements",
-   "blurb": "New York City Mayor Zohran Mamdani (D), one of his party’s fastest-rising stars, has offered his commentary on possible 2028 presidential contenders. New York City-based news outlet Hell Gate asked the mayor his thoughts on numerous Democrats seen as likely to enter the next race for the White House. When asked about California Gov. Gavin...",
-   "source": "The Hill",
-   "ts": "2026-12-21T22:56:28+00:00",
-   "url": "https://thehill.com/homenews/campaign/6295856-mamdani-comments-2028-presidential-contenders/"
-  },
-  {
-   "category": "India Politics",
-   "headline": "Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR",
-   "blurb": "Several citizens alleged that their names had been removed even before the SIR exercise began, without notice or due process. Others described being wrongly categorised under the ASDD (Absent, Shifted, Dead and Duplicate) list or being asked to submit Form 6, meant for first-time voters, despite being registered in the roll before.",
-   "source": "The Hindu",
-   "ts": "2026-12-21T20:30:05+00:00",
-   "url": "https://www.thehindu.com/news/cities/Delhi/jan-adalat-in-delhi-publicly-impeaches-cec-gyanesh-kumar-adopts-10-resolutions-against-sir/article71842518.ece"
-  },
-  {
-   "category": "AI",
-   "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "blurb": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
-   "source": "The Verge",
-   "ts": "2026-12-21T13:39:36+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
-  },
-  {
-   "category": "Equities",
-   "headline": "The economy isn't doing Main Street many favors",
-   "blurb": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
-   "source": "CNBC",
-   "ts": "2026-12-15T17:00:32+00:00",
-   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html"
-  },
-  {
-   "category": "Crypto",
-   "headline": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-   "blurb": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-   "source": "Cointelegraph",
-   "ts": "2026-12-21T19:25:26+00:00",
-   "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "category": "Geopolitics",
-   "headline": "Two polar bears killed in Iceland after rare sighting in country",
-   "blurb": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-   "source": "BBC",
-   "ts": "2026-12-21T18:58:37+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "Macro",
-   "headline": "We're optimistic about the new Spanish government",
-   "blurb": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-   "source": "BBC",
-   "ts": "2026-12-21T00:27:51+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "US Politics",
-   "headline": "Boebert resigns immediately from Congress",
-   "blurb": "Rep. Lauren Boebert (R-Colo.), who lost her reelection bid last month, announced on Monday that she’s resigning immediately from Congress so she could pivot to the private sector. “The purpose of my resignation is to prove what I’ve always said. I’m not here to siphon money from the taxpayers, and I’m going to return...",
-   "source": "The Hill",
-   "ts": "2026-12-21T22:52:04+00:00",
-   "url": "https://thehill.com/homenews/house/6295891-boebert-resigns-congress/"
-  },
-  {
-   "category": "India Politics",
-   "headline": "Young legal minds disheartened as CLAT counselling suspended",
-   "blurb": "",
-   "source": "The Hindu",
-   "ts": "2026-12-21T19:42:24+00:00",
-   "url": "https://www.thehindu.com/news/cities/Hyderabad/young-legal-minds-disheartened-as-clat-counselling-suspended/article71842730.ece"
-  },
-  {
-   "category": "AI",
-   "headline": "When we look at AI all we see is ourselves",
-   "blurb": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
-   "source": "The Verge",
-   "ts": "2026-12-21T13:39:12+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
-  },
-  {
-   "category": "Equities",
-   "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "blurb": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
-   "source": "CNBC",
-   "ts": "2026-12-15T15:45:12+00:00",
-   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
-  },
-  {
-   "category": "Crypto",
-   "headline": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-   "blurb": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-   "source": "Cointelegraph",
-   "ts": "2026-12-21T18:26:41+00:00",
-   "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "category": "Geopolitics",
-   "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "blurb": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-   "source": "BBC",
-   "ts": "2026-12-21T18:35:49+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "Macro",
-   "headline": "'Dunesday' helps smash US box office record with $465m weekend",
-   "blurb": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-   "source": "BBC",
-   "ts": "2026-12-20T20:05:13+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "US Politics",
-   "headline": "Bipartisan health package goes to Trump",
-   "blurb": "{beacon} Healthcare Healthcare The Big Story Sweeping year-end health package heads to Trump The Senate in the early hours of Sunday morning sent a bipartisan package of health reforms and program extensions to President Trump’s desk, as lawmakers wrapped up work for the 119th Congress. © AP Photo/J. Scott Applewhite It was among...",
-   "source": "The Hill",
-   "ts": "2026-12-21T22:45:26+00:00",
-   "url": "https://thehill.com/newsletters/healthcare/6295846-bipartisan-health-package-goes-to-trump/"
-  },
-  {
-   "category": "India Politics",
-   "headline": "‘The bus just wouldn’t stop’: Eyewitnesses recount horror as DTC bus ploughs into vehicles, pedestrians in Delhi",
-   "blurb": "An advocate who witnessed the crash from his scooter joined locals in rescuing victims, while schoolchildren travelling in the bus were thrown against one another as it rammed into a wall near Hamdard red light.",
-   "source": "The Hindu",
-   "ts": "2026-12-21T19:21:42+00:00",
-   "url": "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece"
+   "ts": "2026-12-22T07:16:09+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/stalin-seeks-action-against-those-who-pressured-ias-officer-to-settle-harassment-complaint-against-tvk-mla/article71750977.ece"
   },
   {
    "category": "AI",
