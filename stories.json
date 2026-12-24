@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:53:03+00:00",
+ "updated": "2026-12-24T02:23:29+00:00",
  "count": 58,
  "stories": [
   {
@@ -12,11 +12,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Here’s what happened in crypto today",
-   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "headline": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "blurb": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
    "source": "Cointelegraph",
-   "ts": "2026-12-23T21:19:00+00:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-24T01:28:26+00:00",
+   "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -28,11 +28,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "blurb": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "blurb": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
    "source": "BBC",
-   "ts": "2026-12-23T18:43:15+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-24T01:46:12+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -44,26 +44,26 @@
   },
   {
    "category": "US Politics",
-   "headline": "Live updates: Trump courts farmers as he signs farm bill; judge pauses Somali refugee deportation plan",
-   "blurb": "President Trump held a ceremony Wednesday afternoon at Mar-a-Lago to the $1.4 trillion farm bill, touting the benefits to farmers and ranchers. The farm bill, a five-year reauthorization of farm programs, passed the Senate last week and will delay the implementation of cuts to the Supplemental Nutrition Assistance Program until 2030. The planned cuts had...",
+   "headline": "DOJ to request Texas voter rolls, citing state's 'severely expedited' registrations",
+   "blurb": "The Department of Justice (DOJ) is going to request an unredacted copy of Texas’s voter rolls from the November midterm elections before New Year’s Eve over alleged concerns about registrations being “improperly processed.” The department said the request is “based on recent reports of a statewide backlog of voter registration applications that were processed on...",
    "source": "The Hill",
-   "ts": "2026-12-23T21:32:41+00:00",
-   "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross/"
+   "ts": "2026-12-24T00:39:11+00:00",
+   "url": "https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls/"
   },
   {
    "category": "India Politics",
-   "headline": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach",
-   "blurb": "Additionally, one demerit point has been added to Dhir’s disciplinary record for the Level 1 offence. It was his first offence in a 24-month period.",
+   "headline": "‘External forces’ behind December 15 storming of the Assembly, says Netam",
+   "blurb": "Chhattisgarh Agriculture Minister says Sarva Adivasi Samaj, which organised the protest that led to vandalism, could not be considered representative of the entire tribal community in the State",
    "source": "The Hindu",
-   "ts": "2026-12-23T21:31:49+00:00",
-   "url": "https://www.thehindu.com/sport/cricket/naman-dhir-fined-15-of-match-fee-for-icc-code-of-conduct-breach/article71850380.ece"
+   "ts": "2026-12-24T02:14:27+00:00",
+   "url": "https://www.thehindu.com/news/national/chhattisgarh/external-forces-behind-december-15-storming-of-the-assembly-says-netam/article71849448.ece"
   },
   {
    "category": "AI",
    "headline": "No human in the loop",
    "blurb": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
    "source": "The Verge",
-   "ts": "2026-12-23T18:02:00+00:00",
+   "ts": "2026-12-23T23:13:56+00:00",
    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
   },
   {
@@ -76,11 +76,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-   "blurb": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
+   "headline": "5 unsettling ways AI could change privacy forever",
+   "blurb": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
    "source": "Cointelegraph",
-   "ts": "2026-12-23T19:00:13+00:00",
-   "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-24T00:20:48+00:00",
+   "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -92,11 +92,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "blurb": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+   "headline": "US and China agree to extend trade truce by six months",
+   "blurb": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "source": "BBC",
-   "ts": "2026-12-23T16:56:28+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-24T00:39:29+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -108,19 +108,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "Jeffries taps O’Neil to serve as general counsel of the House",
-   "blurb": "Speaker-designate Hakeem Jeffries (D-N.Y.) announced Wednesday that David O’Neil will serve as the general counsel of the U.S. House. O’Neil previously served in the Department of Justice under both the George W. Bush and Obama administrations, taking on the roles of chief of staff to the deputy attorney general and assistant to the solicitor general,...",
+   "headline": "Moskowitz says Trump 'trying to draw' Democrats into early impeachment to unite GOP",
+   "blurb": "Democratic Rep. Jared Moskowitz (Fla.) said President Trump is trying to draw Congress into impeaching him, which the Florida lawmaker said is an attempt to unite the Republican Party. “I think he’s going to try to do everything he can to invite an impeachment,\" Moskowitz said in an interview with MeidasTouch. The Florida Democrat said...",
    "source": "The Hill",
-   "ts": "2026-12-23T21:25:46+00:00",
-   "url": "https://thehill.com/homenews/house/6300345-jeffries-names-david-oneil/"
+   "ts": "2026-12-23T23:35:18+00:00",
+   "url": "https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-strategy/"
   },
   {
    "category": "India Politics",
-   "headline": "Chandigarh Municipal Corporation polls record 75.3% turnout, up sharply from 2021",
-   "blurb": "It added that the provisional turnout of 75.3% represents an increase of 15.5 % points as compared to the voter turnout of 60.8% recorded during the 2021 Municipal Corporation Election.",
+   "headline": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
+   "blurb": "When Sheikh Hasina returned to Dhaka on May 17, 1981, after six years in exile, she took charge of a faction-ridden Awami League; within days, a mutiny had killed President Ziaur Rahman, paving the way for Ershad, whose rule ended in 1990 under a movement she led jointly with his widow Khaleda Zia",
    "source": "The Hindu",
-   "ts": "2026-12-23T20:45:00+00:00",
-   "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece"
+   "ts": "2026-12-24T02:10:44+00:00",
+   "url": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece"
   },
   {
    "category": "AI",
@@ -140,43 +140,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-   "blurb": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
+   "headline": "Here’s what happened in crypto today",
+   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "source": "Cointelegraph",
-   "ts": "2026-12-23T18:08:28+00:00",
-   "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-23T21:19:00+00:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "blurb": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+   "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "blurb": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "source": "BBC",
-   "ts": "2026-12-23T16:54:36+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T23:54:02+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Why new US chip controls will be all but impossible to enforce",
-   "blurb": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "blurb": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
    "source": "BBC",
-   "ts": "2026-12-23T09:57:01+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T12:36:17+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
-   "blurb": "An Illinois family is suing automaker Tesla, alleging its driver-assistance technology is responsible for a fatal crash last year involving a tractor trailer on the highway. The family of Dr. Syed Imam added Tesla to an existing wrongful death lawsuit against the truck driver. A court filing shows Imam was using his Tesla in its...",
+   "headline": "Pentagon deliberates Cuba military options as signs of action multiply",
+   "blurb": "The Pentagon is deliberating several military options against Cuba as the Trump administration ramps up its pressure campaign against the communist regime on the island. The Joint Staff is working with U.S. Southern Command (Southcom), which oversees U.S. forces in Central and South America, to plan for different Cuba military options, according to two sources...",
    "source": "The Hill",
-   "ts": "2026-12-23T21:25:20+00:00",
-   "url": "https://thehill.com/policy/technology/6300354-tesla-autopilot-wrongful-death-suit/"
+   "ts": "2026-12-23T23:21:05+00:00",
+   "url": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/"
   },
   {
    "category": "India Politics",
-   "headline": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
-   "blurb": "The Nubra Valley, around 160 km away from Leh, is known for mesmerising sand dunes, exotic vegetables and breathtaking Nubra river and attracted 4.91 lakh tourists between January and October this year.",
+   "headline": "Alleged sexual assault of student: Kerala High Court denies pre-arrest bail to teacher",
+   "blurb": "Granting bail could lead to witness tampering, says court",
    "source": "The Hindu",
-   "ts": "2026-12-23T20:39:09+00:00",
-   "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece"
+   "ts": "2026-12-24T02:01:32+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/alleged-sexual-assault-of-student-kerala-high-court-denies-pre-arrest-bail-to-teacher/article71850064.ece"
   },
   {
    "category": "AI",
@@ -196,43 +196,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "blurb": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
+   "headline": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+   "blurb": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
    "source": "Cointelegraph",
-   "ts": "2026-12-23T17:40:18+00:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-23T19:00:13+00:00",
+   "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-   "blurb": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+   "headline": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+   "blurb": "Japan has its version of Christmas - with lights, cake and, often, a date",
    "source": "BBC",
-   "ts": "2026-12-23T16:02:19+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T23:00:52+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Cost of living squeeze hitting foodbank donations",
-   "blurb": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+   "headline": "Why new US chip controls will be all but impossible to enforce",
+   "blurb": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
    "source": "BBC",
-   "ts": "2026-12-23T06:09:08+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T09:57:01+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Trump administration appeals ruling blocking strict Medicaid work rules for 'medically frail'",
-   "blurb": "The Trump administration is appealing a ruling from a federal judge that blocked the federal government from requiring states to force chronically ill Medicaid recipients to prove they are too sick to work. The administration’s Tuesday notice of appeal comes in a lawsuit brought by a coalition of Democratic-led states challenging a Centers for Medicare...",
+   "headline": "Trump signs farm bill into law",
+   "blurb": "{beacon} Energy & Environment Energy & Environment The Big Story Trump signs farm bill President Trump signed the $1.4 trillion farm bill into law at Mar-a-Lago on Wednesday, reauthorizing farm programs for the next five years. © Jacquelyn Martin, Associated Press The law also delays the implementation of cuts to the Supplemental Nutrition Assistance...",
    "source": "The Hill",
-   "ts": "2026-12-23T21:22:53+00:00",
-   "url": "https://thehill.com/policy/healthcare/6300332-trump-appeals-medicaid-work-rule/"
+   "ts": "2026-12-23T23:09:19+00:00",
+   "url": "https://thehill.com/newsletters/energy-environment/6300677-trump-signs-farm-bill-into-law/"
   },
   {
    "category": "India Politics",
-   "headline": "BJP chief, Madhya Pradesh CM inaugurate diversion irrigation project to bring Narmada water to Vindhya region",
-   "blurb": "At a ceremony in Satna to launch the project, Mr. Nabin said that the project had first been envisioned by former Prime Minister Atal Bihari Vajpayee.",
+   "headline": "Congress leader Kamal Kishore murder case: key shooter held",
+   "blurb": "Earlier, six people, including two juvenile shooters, were apprehended in connection with the murder",
    "source": "The Hindu",
-   "ts": "2026-12-23T20:14:48+00:00",
-   "url": "https://www.thehindu.com/news/national/madhya-pradesh/bjp-chief-madhya-pradesh-cm-inaugurate-diversion-irrigation-project-to-bring-narmada-water-to-vindhya-region/article71849469.ece"
+   "ts": "2026-12-24T01:52:53+00:00",
+   "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leaders-murder-main-accused-held-after-encounter-police-claim-son-was-real-target/article71849186.ece"
   },
   {
    "category": "AI",
@@ -252,43 +252,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-   "blurb": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
+   "headline": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+   "blurb": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
    "source": "Cointelegraph",
-   "ts": "2026-12-23T17:14:51+00:00",
-   "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-23T18:08:28+00:00",
+   "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "blurb": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "blurb": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
    "source": "BBC",
-   "ts": "2026-12-23T15:26:37+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T23:00:48+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "blurb": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "headline": "Cost of living squeeze hitting foodbank donations",
+   "blurb": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
    "source": "BBC",
-   "ts": "2026-12-23T03:03:02+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T06:09:08+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Missouri House members mistakenly certified for 4-year terms, state lawmaker says",
-   "blurb": "Missouri Secretary of State Denny Hoskins (R) mistakenly certified state representatives-elect to four-year terms instead of two, a recently reelected lawmaker first alleged. In a weekend Facebook post, Missouri state Rep. Wick Thomas (D) published an image of an election certificate appearing to bear Hoskins’s signature, along with the caption, “The good news: SOS [secretary...",
+   "headline": "Democrats ask CMS: Who's signed up for ACA coverage?",
+   "blurb": "{beacon} Healthcare Healthcare The Big Story Democrats ask CMS: Who's signed up for ACA coverage? A group of Democratic senators are calling on the Trump administration to release ObamaCare open enrollment data, citing concerns with cuts to the law last year under the GOP's \"One Big Beautiful Bill Act.\" © Joe Raedle, Getty Images...",
    "source": "The Hill",
-   "ts": "2026-12-23T21:03:18+00:00",
-   "url": "https://thehill.com/homenews/state-watch/6300065-missouri-official-state-house-term-error/"
+   "ts": "2026-12-23T22:55:33+00:00",
+   "url": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/"
   },
   {
    "category": "India Politics",
-   "headline": "Development should not come at the expense of tribals’ rights: Kharge",
-   "blurb": "Congress leader Rahul Gandhi claims Adivasis are facing the most “intense onslaught” from the government",
+   "headline": "Flydubai Captain 'HERO' Smit Machchhar meets PM Modi along with family",
+   "blurb": "Soon after the incident at the end of September, PM Modi had spoken to Smit Machchhar over the phone on October 2, when he was still in a hospital undergoing treatment",
    "source": "The Hindu",
-   "ts": "2026-12-23T19:32:49+00:00",
-   "url": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece"
+   "ts": "2026-12-24T01:48:03+00:00",
+   "url": "https://www.thehindu.com/news/national/flydubai-captain-hero-smit-machchhar-meets-pm-modi-along-with-family/article71851281.ece"
   },
   {
    "category": "AI",
@@ -308,43 +308,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-   "blurb": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
+   "headline": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "blurb": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
    "source": "Cointelegraph",
-   "ts": "2026-12-23T12:54:54+00:00",
-   "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-23T17:40:18+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-   "blurb": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+   "headline": "The doctor taking on India's healthcare giants to save children",
+   "blurb": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
    "source": "BBC",
-   "ts": "2026-12-23T14:08:12+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T22:54:43+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Why TV prices are beating inflation",
-   "blurb": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "blurb": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
    "source": "BBC",
-   "ts": "2026-12-23T00:01:37+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T03:03:02+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "CDC warns of rise of new mpox strain",
-   "blurb": "The Centers for Disease Control and Prevention (CDC) warned this week that a new strain of mpox is on the rise in several states. The CDC issued a health advisory on Monday to announce that clade Ib was overtaking clade IIb as the predominant strain of the viral infection in the U.S. The strains are...",
+   "headline": "Elevated inflation persists amid holiday season",
+   "blurb": "{beacon} Business & Economy Business & Economy The Big Story Elevated inflation persists amid holiday season Inflation stayed at 3.8 percent in November, new federal data showed Wednesday, dampening the economic mood this holiday season. © Joe Raedle/Getty Images Prices last month were up 3.8 percent from November 2025, according to the personal consumption expenditures...",
    "source": "The Hill",
-   "ts": "2026-12-23T20:47:27+00:00",
-   "url": "https://thehill.com/policy/healthcare/6300239-cdc-warns-mpox-clade-ib-rise/"
+   "ts": "2026-12-23T22:53:04+00:00",
+   "url": "https://thehill.com/newsletters/business-economy/6300650-elevated-inflation-persists-amid-holiday-season/"
   },
   {
    "category": "India Politics",
-   "headline": "‘Margazhi Matram’ begins in city",
-   "blurb": "",
+   "headline": "Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety",
+   "blurb": "Considering it a \"serious issue\" of human rights violation, the National Human Rights Commission (NHRC) sought detailed reports from the authorities within one week, the rights body said",
    "source": "The Hindu",
-   "ts": "2026-12-23T19:25:18+00:00",
-   "url": "https://www.thehindu.com/news/cities/chennai/margazhi-matram-begins-in-city/article71850153.ece"
+   "ts": "2026-12-24T01:34:14+00:00",
+   "url": "https://www.thehindu.com/news/national/coal-mine-tragedy-nhrc-issues-notices-to-coal-ministry-west-bengal-government-ecl-cmd-dg-mines-safety/article71850259.ece"
   },
   {
    "category": "AI",
@@ -364,43 +364,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-   "blurb": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
+   "headline": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+   "blurb": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
    "source": "Cointelegraph",
-   "ts": "2026-12-23T12:30:44+00:00",
-   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-23T17:14:51+00:00",
+   "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "blurb": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "headline": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+   "blurb": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
    "source": "BBC",
-   "ts": "2026-12-23T12:36:17+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T19:55:03+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Share Energy set to increase electricity prices by 21%",
-   "blurb": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+   "headline": "Why TV prices are beating inflation",
+   "blurb": "When most things are getting more expensive, televisions have become better value. Why is that?",
    "source": "BBC",
-   "ts": "2026-12-22T21:37:36+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T00:01:37+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Corey Lewandowski draws attention for using DHS credentials after leaving govt: NYT",
-   "blurb": "Surveillance video appears to show Corey Lewandowski, a former special government employee at the Department of Homeland Security (DHS), using his old federal government credentials at a hotel months after his exit from the agency, according to a new report. Video obtained by The New York Times appeared to show Lewandowski, who has been accused...",
+   "headline": "SpaceX responsible for Ukraine Starlink restrictions",
+   "blurb": "{beacon} Defense &National Security Defense &National Security The Big Story SpaceX admits it limited Ukraine's Starlink Elon Musk's company SpaceX has made a stunning admission that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. © Matt Rourke, Associated Press file In a statement...",
    "source": "The Hill",
-   "ts": "2026-12-23T20:45:11+00:00",
-   "url": "https://thehill.com/homenews/administration/6300237-corey-lewandowski-dhs-credentials/"
+   "ts": "2026-12-23T22:49:15+00:00",
+   "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/"
   },
   {
    "category": "India Politics",
-   "headline": "IIMB, a place where start-ups can dream big and take off: SEBI chairman",
-   "blurb": "Addressing young entrepreneurs and start-ups, Mr. Panday urged researchers and students to engage actively with SEBI, in terms of rigorous research, constructive criticism and informed debates, all leading to better regulations.",
+   "headline": "Rahul Gandhi stopped from visiting Chinakuri mine site, meets family members of victims",
+   "blurb": "The Congress leader met the families of the deceased and missing workers in Asansol and urged the government to provide all promised compensation and aid",
    "source": "The Hindu",
-   "ts": "2026-12-23T19:24:55+00:00",
-   "url": "https://www.thehindu.com/news/national/karnataka/iimb-a-place-where-start-ups-can-dream-big-and-take-off-sebi-chairman/article71849975.ece"
+   "ts": "2026-12-24T01:22:48+00:00",
+   "url": "https://www.thehindu.com/news/national/west-bengal/rahul-gandhi-west-bengal-visit-blast-hit-chinakuri-mine/article71848149.ece"
   },
   {
    "category": "AI",
@@ -420,43 +420,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-   "blurb": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
+   "headline": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+   "blurb": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
    "source": "Cointelegraph",
-   "ts": "2026-12-23T11:46:08+00:00",
-   "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-23T12:54:54+00:00",
+   "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "blurb": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+   "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "blurb": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
    "source": "BBC",
-   "ts": "2026-12-23T11:09:01+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-23T18:43:15+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Festive 1p supermarket veg sale causes farmer fury",
-   "blurb": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+   "headline": "Share Energy set to increase electricity prices by 21%",
+   "blurb": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
    "source": "BBC",
-   "ts": "2026-12-22T15:02:11+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-22T21:37:36+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "SpaceX acknowledges it limited Starlink, drone warfare in Ukraine for first time",
-   "blurb": "Elon Musk’s company SpaceX made a stunning admission Wednesday that it was behind restrictions on Ukraine’s access to the satellite-based Starlink network in mid-October, hindering the country’s military operations against Russia. In a statement posted to the company’s website, SpaceX said it placed “speed limits” on Starlink communications for Ukraine after it learned that the...",
+   "headline": "American detained by Taliban in Afghanistan declared dead",
+   "blurb": "The State Department confirmed the death of Mahmood Habibi, an American who was detained by the Taliban in Afghanistan for more than four years. “The Taliban detained Mahmood over four years ago and earlier this week we confirmed he is deceased,” State Department spokesperson Tommy Pigott said in a statement Wednesday. “Our hearts go out...",
    "source": "The Hill",
-   "ts": "2026-12-23T20:35:48+00:00",
-   "url": "https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restrictions/"
+   "ts": "2026-12-23T22:46:04+00:00",
+   "url": "https://thehill.com/policy/international/6300599-mahmood-habibi-detained-taliban-afghanistan-declared-dead/"
   },
   {
    "category": "India Politics",
-   "headline": "Chennai is no stranger to water scarcity and harsh summer",
-   "blurb": "At least on five occasions in the last 20-odd years, the situation was precarious around the New Year Day. A case in point is 2005, when the city was covered under the system of supply on alternate days, as is being done",
+   "headline": "Noida workers’ protest cases: Allahabad HC grants bail to activists incarcerated for eight months",
+   "blurb": "Seven activists have been granted bail in their 24 pending applications. Another activist had been granted bail in all cases earlier this month. The U.P. Police has charged them all with ‘Pakistan links’ and conspiracy for violence after incidents of violence during the April 13 protests for better wages",
    "source": "The Hindu",
-   "ts": "2026-12-23T19:22:54+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-is-no-stranger-to-water-scarcity-and-harsh-summer/article71848957.ece"
+   "ts": "2026-12-24T01:19:22+00:00",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-high-court-grants-bail-to-activists-incarcerated-for-eight-months-in-noida-workers-protest-cases/article71849949.ece"
   },
   {
    "category": "AI",
