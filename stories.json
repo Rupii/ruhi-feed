@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:12:27+00:00",
+ "updated": "2026-12-25T17:36:59+00:00",
  "count": 58,
  "stories": [
   {
@@ -12,27 +12,27 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "blurb": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+   "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "blurb": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T09:42:25+00:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T16:04:58+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
-   "headline": "Wall Street Is Betting on Cheaper Oil in 2027 - Somebody Had Better Tell Tehran",
+   "headline": "Gold Faces a Challenging Start to 2027 as Inflation and Rate Risks Build",
    "blurb": "",
    "source": "Investing.com",
-   "ts": "2026-12-25T08:50:00+00:00",
-   "url": "https://www.investing.com/analysis/wall-street-is-betting-on-cheaper-oil-in-2027--somebody-had-better-tell-tehran-200694245"
+   "ts": "2026-12-25T16:13:00+00:00",
+   "url": "https://www.investing.com/analysis/gold-price-forecast-could-uschina-trade-tensions-deepen-bullions-downtrend-200694260"
   },
   {
    "category": "Geopolitics",
-   "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "blurb": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+   "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "blurb": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
    "source": "BBC",
-   "ts": "2026-12-25T09:57:25+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T17:30:13+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -44,27 +44,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Epstein survivor calls DOJ exposure of victims' information a 'secondary crime'",
-   "blurb": "Dani Bensky, a victim of convicted sex offender Jeffrey Epstein, slammed the Department of Justice (DOJ) and its head, Attorney General Todd Blanche, for selective redactions that leaked the names of other victims of Epstein, calling it a “secondary crime.” “I think you know we've been saying this, but I think it's really, really important...",
+   "headline": "Washington needs a simple rule: Pay for your policy priorities",
+   "blurb": "New mandatory spending or tax cuts should not add to the deficit.",
    "source": "The Hill",
-   "ts": "2026-12-25T03:52:10+00:00",
-   "url": "https://thehill.com/homenews/administration/6302069-epstein-victim-slams-doj/"
+   "ts": "2026-12-25T17:00:00+00:00",
+   "url": "https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/"
   },
   {
    "category": "India Politics",
-   "headline": "Why are foreigners now under tighter protest restrictions in India? | Explained",
-   "blurb": "What do the Centre’s new rules mean for foreigners/OCI’s trying to attend a protest in India? What penalties could they face for violating visa conditions?",
+   "headline": "Add three new votes daily in poll-bound States, PM Modi tells BJP workers",
+   "blurb": "The Prime Minister also advised the BJP workers to practice “positive politics” to deepen engagement with the people",
    "source": "The Hindu",
-   "ts": "2026-12-25T10:06:42+00:00",
-   "url": "https://www.thehindu.com/news/national/why-are-foreigners-now-under-tighter-protest-restrictions-in-india-explained/article71856069.ece"
+   "ts": "2026-12-25T17:27:44+00:00",
+   "url": "https://www.thehindu.com/news/national/pm-modi-bjp-seva-doot-abhiyan-december-25-2026/article71856980.ece"
   },
   {
    "category": "AI",
-   "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "blurb": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+   "headline": "Jensen Huang and the dark side of the founder myth",
+   "blurb": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
    "source": "The Verge",
-   "ts": "2026-12-24T16:13:17+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+   "ts": "2026-12-25T13:19:01+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
   },
   {
    "category": "Equities",
@@ -76,27 +76,27 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-   "blurb": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+   "headline": "Here’s what happened in crypto today",
+   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T08:44:07+00:00",
-   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T13:33:38+00:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
-   "headline": "Brent Holds Above $90 as Traders Weigh Iran Risks and Oversupply Fears",
+   "headline": "Gold Price Forecast: Could Bearish Doji Signal a Gap-Down Opening?",
    "blurb": "",
    "source": "Investing.com",
-   "ts": "2026-12-24T21:47:00+00:00",
-   "url": "https://www.investing.com/analysis/brent-holds-above-90-as-traders-weigh-iran-risks-and-oversupply-fears-200694244"
+   "ts": "2026-12-25T10:17:00+00:00",
+   "url": "https://www.investing.com/analysis/1-gold-price-forecast-could-bearish-doji-signal-a-gapdown-opening-200694252"
   },
   {
    "category": "Geopolitics",
-   "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "blurb": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "blurb": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
    "source": "BBC",
-   "ts": "2026-12-25T01:21:15+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T17:00:53+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -108,27 +108,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Trump directs administration to explore ways to curb white-collar job offshoring",
-   "blurb": "President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo. The Thursday memo directed various White House officials, including Commerce Secretary Howard Lutnick and Labor Secretary Keith Sonderling, to submit a report concerning the causes and economic consequences of offshoring white-collar...",
+   "headline": "Gen Z's love affair with AI is hitting a wall",
+   "blurb": "New research suggests that artificial intelligence is alienating some of the youngest members of the workforce, despite Gen Z’s reputation as technologically savvy. A global survey from UKG and Workplace Intelligence found that 58 percent of Gen Z frontline workers at companies using AI plan to quit because the technology has made their jobs worse,...",
    "source": "The Hill",
-   "ts": "2026-12-25T03:02:17+00:00",
-   "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/"
+   "ts": "2026-12-25T16:43:36+00:00",
+   "url": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/"
   },
   {
    "category": "India Politics",
-   "headline": "Decapitated body of young woman found near graveyard in Coimbatore; city police launch a search for estranged boyfriend",
-   "blurb": "A partially cut cake, two knives, and a helmet were found close to the spot of crime. The police suspect that the accused had brought the woman to the secluded spot with the intent of committing the crime",
+   "headline": "Lok Sabha to take up JPC extensions motion on simultaneous elections, higher education Bills on December 28",
+   "blurb": "While the last day of the Budget Session is the upper limit, the JPCs can also submit their reports before the deadline; In this scenario, the Bills might be taken up during the session as well",
    "source": "The Hindu",
-   "ts": "2026-12-25T10:02:15+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/decapitated-body-of-woman-found-by-the-roadside-in-coimbatore/article71851698.ece"
+   "ts": "2026-12-25T17:26:53+00:00",
+   "url": "https://www.thehindu.com/news/national/lok-sabha-to-take-up-jpc-extensions-motion-on-simultaneous-elections-higher-education-bills-on-december-28/article71856885.ece"
   },
   {
    "category": "AI",
-   "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "blurb": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+   "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "blurb": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
    "source": "The Verge",
-   "ts": "2026-12-24T13:08:03+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+   "ts": "2026-12-24T16:13:17+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
   },
   {
    "category": "Equities",
@@ -140,19 +140,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "Here’s what happened in crypto today",
-   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "headline": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "blurb": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T06:00:00+00:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T13:31:41+00:00",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "blurb": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+   "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "blurb": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
    "source": "BBC",
-   "ts": "2026-12-25T00:22:28+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T16:09:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -164,27 +164,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
-   "blurb": "President Trump issued a warning Thursday to Cuba and its leaders, telling reporters that if they didn’t “behave, they’re not going to be around too long,” amid reports that the Pentagon is weighing multiple avenues for military action against the island nation. “We'll see what happens and they better behave. If they don't behave, they're...",
+   "headline": "GLP-1s could lower risk of obstructive sleep apnea: Study",
+   "blurb": "In obstructive sleep apnea, the throat muscles relax and block the airway",
    "source": "The Hill",
-   "ts": "2026-12-25T02:05:23+00:00",
-   "url": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/"
+   "ts": "2026-12-25T16:40:00+00:00",
+   "url": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/"
   },
   {
    "category": "India Politics",
-   "headline": "Revanth Reddy urges Centre to fast-track high-speed rail corridors",
-   "blurb": "Seeks early approval for Vikarabad–Krishna and Dornakal–Gadwal lines, and Hyderabad–Bandar Port freight corridor",
+   "headline": "NRC should not be rushed, says BJP ally in Manipur",
+   "blurb": "Manipur Deputy CM and NPF leader Losii Dikho calls for consensus on cut-off year, in the wake of BJP leader Sambit Patra’s announcement that NRC will be compiled and infiltrators deported",
    "source": "The Hindu",
-   "ts": "2026-12-25T09:55:25+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/revanth-reddy-urges-centre-to-fast-track-high-speed-rail-corridors/article71855995.ece"
+   "ts": "2026-12-25T17:25:24+00:00",
+   "url": "https://www.thehindu.com/news/national/nrc-should-not-be-rushed-says-bjp-ally-in-manipur/article71857110.ece"
   },
   {
    "category": "AI",
-   "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "blurb": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+   "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "blurb": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
    "source": "The Verge",
-   "ts": "2026-12-24T10:50:37+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+   "ts": "2026-12-24T13:08:03+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
   },
   {
    "category": "Equities",
@@ -196,19 +196,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "6 of the biggest crypto security questions this year",
-   "blurb": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+   "headline": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "blurb": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T01:49:00+00:00",
-   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T09:42:25+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Australian mainland set for first white Christmas in 20 years",
-   "blurb": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+   "headline": "Why are tensions high between the US and Cuba right now?",
+   "blurb": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
    "source": "BBC",
-   "ts": "2026-12-24T23:45:25+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T14:55:53+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -220,27 +220,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Trump signs documents imposing 100 percent tariff on anthracite coal",
-   "blurb": "President Trump announced Thursday night that he has signed the documents to approve a 100 percent tariff on the imports of a type of coal used in steelmaking. Trump initially announced the decision to impose the tariffs on anthracite coal imports Monday, with Commerce Secretary Howard Lutnick stating that imports of the coal from nations...",
+   "headline": "Holiday spending to cross $1 trillion this season",
+   "blurb": "The staggering figure comes despite surveys finding roughly half of Americans plan to buy fewer gifts this holiday season.",
    "source": "The Hill",
-   "ts": "2026-12-25T00:38:42+00:00",
-   "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/"
+   "ts": "2026-12-25T16:36:31+00:00",
+   "url": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/"
   },
   {
    "category": "India Politics",
-   "headline": "Gujarat gained more Lok Sabha seats, U.P. got raw deal in delimitation: Akhilesh Yadav",
-   "blurb": "Earlier this month, both Houses of Parliament passed the Constitution (132nd Amendment) Bill, which provides for a uniform 50% increase in Lok Sabha seats for each state and Union territory and a corresponding expansion of their assemblies",
+   "headline": "Interpol issues Silver Notice against wanted drug trafficker",
+   "blurb": "Described by law enforcement agencies as a ‘mephedrone kingpin’, Sandip Dhunay operates under various aliases and holds a United Kingdom passport",
    "source": "The Hindu",
-   "ts": "2026-12-25T09:54:16+00:00",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/gujarat-gained-more-lok-sabha-seats-up-got-raw-deal-in-delimitation-akhilesh-yadav/article71855997.ece"
+   "ts": "2026-12-25T17:17:08+00:00",
+   "url": "https://www.thehindu.com/news/national/interpol-issues-silver-notice-against-wanted-drug-trafficker/article71856832.ece"
   },
   {
    "category": "AI",
-   "headline": "No human in the loop",
-   "blurb": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+   "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "blurb": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
    "source": "The Verge",
-   "ts": "2026-12-23T23:13:56+00:00",
-   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+   "ts": "2026-12-24T10:50:37+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
   },
   {
    "category": "Equities",
@@ -252,19 +252,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-   "blurb": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+   "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "blurb": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
-   "ts": "2026-12-24T18:00:00+00:00",
-   "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T08:44:07+00:00",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Where's Santa? Trump answers kids' calls to Norad tracker",
-   "blurb": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+   "headline": "China warns of global economic chaos over US chip law",
+   "blurb": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "source": "BBC",
-   "ts": "2026-12-24T22:55:49+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T14:01:20+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -276,27 +276,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Musk blasts House Democrat as 'traitor to the United States' over Starlink probe",
-   "blurb": "Tech billionaire Elon Musk took aim at Rep. Jimmy Panetta (D-Calif.) on Thursday over a letter the lawmaker sent calling for an investigation into SpaceX's admission to throttling the Ukrainian military’s access to Starlink. “First of all, you are a traitor to the United States, by the simple definition of someone who puts the interests...",
+   "headline": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
+   "blurb": "Pope Leo XIV highlighted the suffering of children in Ukraine, Gaza and Sudan amid war and humanitarian crises in his Christmas Day address, calling for the “awakening” of conscience. “Let us wake up, let us rise and let us recover our awareness of what it means to be human and to act with humanity,” the pope...",
    "source": "The Hill",
-   "ts": "2026-12-25T00:16:06+00:00",
-   "url": "https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"
+   "ts": "2026-12-25T16:10:02+00:00",
+   "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/"
   },
   {
    "category": "India Politics",
-   "headline": "Consumers complain of non-availability of Aavin milk in city",
-   "blurb": "",
+   "headline": "After High Court stay on women assistance scheme, Punjab CM Mann says he would pursue legal, constitutional route to restore it",
+   "blurb": "Assuring beneficiaries that they need not worry, the Chief Minister said he would pursue every possible legal and constitutional route",
    "source": "The Hindu",
-   "ts": "2026-12-25T09:42:55+00:00",
-   "url": "https://www.thehindu.com/news/cities/chennai/consumers-complain-of-non-availability-of-aavin-milk-in-city/article71854200.ece"
+   "ts": "2026-12-25T17:07:27+00:00",
+   "url": "https://www.thehindu.com/news/national/punjab/after-high-court-stay-on-women-assistance-scheme-punjab-cm-mann-says-he-would-pursue-legal-constitutional-route-to-restore-it/article71856572.ece"
   },
   {
    "category": "AI",
-   "headline": "This $99 phone has a vibe-codable OS",
-   "blurb": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
+   "headline": "No human in the loop",
+   "blurb": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
    "source": "The Verge",
-   "ts": "2026-12-23T16:42:13+00:00",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+   "ts": "2026-12-23T23:13:56+00:00",
+   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
   },
   {
    "category": "Equities",
@@ -308,19 +308,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-   "blurb": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+   "headline": "6 of the biggest crypto security questions this year",
+   "blurb": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
    "source": "Cointelegraph",
-   "ts": "2026-12-24T17:31:54+00:00",
-   "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T01:49:00+00:00",
+   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "blurb": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "blurb": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
    "source": "BBC",
-   "ts": "2026-12-24T20:56:02+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T13:03:48+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -332,19 +332,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "Trump says he'll sign chip export bill, but 'details' are up to him",
-   "blurb": "President Trump confirmed Thursday he plans to sign the chip export control bills into law but suggested their implementation would be up to him. “I've seen it. It was just delivered, but I'll be reading it tonight,” Trump told reporters after answering some \"NORAD Tracks Santa\" hotline calls. “I’ll be reading it … shortly before...",
+   "headline": "Washington eased its arms rules and left out the engine Germany wants to replace",
+   "blurb": "Berlin has allocated funds to study alternatives to the American-engineered engine used in the Taurus Neo cruise missile to avoid U.S. export control restrictions.",
    "source": "The Hill",
-   "ts": "2026-12-24T23:41:23+00:00",
-   "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
+   "ts": "2026-12-25T16:00:00+00:00",
+   "url": "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/"
   },
   {
    "category": "India Politics",
-   "headline": "17-year-old boy found shot dead inside rented Thar in east Delhi's Madhu Vihar",
-   "blurb": "The deceased, identified as Saksham, was a resident of Madhu Vihar and had recently returned to Delhi from Dehradun",
+   "headline": "Eight Assam workers killed in explosion at illegal Meghalaya coal mine",
+   "blurb": "Many workers trapped are from Assam; the incident happened in the same area where 33 miners were killed in a similar incident on February 5",
    "source": "The Hindu",
-   "ts": "2026-12-25T09:42:18+00:00",
-   "url": "https://www.thehindu.com/news/cities/Delhi/17-year-old-boy-found-shot-dead-inside-rented-thar-in-east-delhis-madhu-vihar/article71856009.ece"
+   "ts": "2026-12-25T17:06:08+00:00",
+   "url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece"
   },
   {
    "category": "AI",
@@ -364,19 +364,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "blurb": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+   "headline": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "blurb": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
    "source": "Cointelegraph",
-   "ts": "2026-12-24T16:26:00+00:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-24T18:00:00+00:00",
+   "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-   "blurb": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+   "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "blurb": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
    "source": "BBC",
-   "ts": "2026-12-24T20:54:43+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T00:22:28+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -388,19 +388,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "OpenAI resuming internal use of AI model that planned wedding",
-   "blurb": "OpenAI announced it would resume its internal use of an AI model that unexpectedly pursued its own goals during an experiment last week, including planning a virtual group wedding, the company reported. “Based on our analyses, we believe that the security incident and the model behaviors examined in this report are independent,” the company wrote...",
+   "headline": "Netanyahu's outrageous behavior continues to incite riots",
+   "blurb": "Many of the most radical West Bank settlers known as “the hilltop youth” were bussed in to Tel Aviv to join the protests.",
    "source": "The Hill",
-   "ts": "2026-12-24T23:08:08+00:00",
-   "url": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/"
+   "ts": "2026-12-25T15:00:00+00:00",
+   "url": "https://thehill.com/opinion/international/6297995-fake-blue-white-iran-strike-claims/"
   },
   {
    "category": "India Politics",
-   "headline": "Bank of Maharashtra cyber fraud: Pune police question 30 people, examine around 60,000 accounts",
-   "blurb": "No arrests have been made in the case as yet, with more than 10 of those interrogated hailing from Pune, official said, adding that police teams have also travelled to Bihar to probe into IP addresses involved in the scam",
+   "headline": "Coimbatore techie murder: Suspect nabbed in Goa",
+   "blurb": "Based on the suspect’s statement, the police have intensified the search for the victim’s severed head at a specific location in the Valankulam Lake area",
    "source": "The Hindu",
-   "ts": "2026-12-25T09:36:21+00:00",
-   "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-pune-police-question-30-people-examine-around-60000-accounts/article71855975.ece"
+   "ts": "2026-12-25T17:03:03+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-woman-it-professionals-murder-goa-police-arrest-accused-from-colva-beach/article71857005.ece"
   },
   {
    "category": "AI",
@@ -420,19 +420,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "Russia’s largest bank Sberbank rolls out crypto trading",
-   "blurb": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+   "headline": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+   "blurb": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
    "source": "Cointelegraph",
-   "ts": "2026-12-24T12:24:16+00:00",
-   "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-24T17:31:54+00:00",
+   "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-   "blurb": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+   "headline": "The Nairobi roundabout home to 50 churches",
+   "blurb": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
    "source": "BBC",
-   "ts": "2026-12-24T19:53:56+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T00:09:13+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -444,19 +444,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "Energy Department proposes rule on Trump's foreign-made grid equipment restrictions",
-   "blurb": "The Energy Department this week outlined how it could implement President Trump's late August executive order barring some foreign-made equipment from use on the U.S. electric grid. Trump's mandate restricted the installation of foreign-made components on the grid if doing so poses a risk to national security or electricity supply. He said Energy Secretary Chris Wright...",
+   "headline": "Virginia’s former governor struck deal to have Confederate statues displayed again: Report",
+   "blurb": "Former Virginia Gov. Glenn Youngkin (R) struck a deal on his last day in office to preserve two confederate statues which were previously removed so that they can be displayed again. On Jan. 16, Youngkin signed a 100-year loan agreement to hand over the statue of Confederate Gen. Robert E. Lee, which was removed in...",
    "source": "The Hill",
-   "ts": "2026-12-24T23:07:26+00:00",
-   "url": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule/"
+   "ts": "2026-12-25T14:14:25+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6302170-youngkin-preserves-confederate-statues/"
   },
   {
    "category": "India Politics",
-   "headline": "Annual report 2026: Yadadri Bhuvanagiri records 14% drop in crime",
-   "blurb": "Crimes against women increased 9%, POCSO cases rise 46%; cybercrime complaints fall, but reported financial losses surge to ₹9.30 crore",
+   "headline": "Senior advocate alleges ₹50 lakh settlement attempt by Upparpet police personnel; Home Minister orders inquiry",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-25T09:24:49+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/annual-report-2026-yadadri-bhuvanagiri-records-14-drop-in-crime/article71852934.ece"
+   "ts": "2026-12-25T16:59:28+00:00",
+   "url": "https://www.thehindu.com/news/national/karnataka/senior-advocate-alleges-50-lakh-settlement-attempt-by-upparpet-police-personnel-home-minister-orders-inquiry/article71856041.ece"
   },
   {
    "category": "AI",
