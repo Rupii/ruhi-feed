@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:42:15+00:00",
+ "updated": "2026-12-26T16:13:15+00:00",
  "count": 58,
  "stories": [
   {
@@ -12,11 +12,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "blurb": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+   "headline": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "blurb": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T21:50:46+00:00",
-   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-26T12:00:00+00:00",
+   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -28,35 +28,35 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "blurb": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+   "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "blurb": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
    "source": "BBC",
-   "ts": "2026-12-26T09:35:19+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T15:19:58+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Are influencers changing the way we see car boot sales?",
-   "blurb": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+   "headline": "Boxing Day sales off to steady start, early data suggests",
+   "blurb": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
    "source": "BBC",
-   "ts": "2026-12-26T07:11:56+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T13:45:48+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "US Navy warship spotted off the coast of Cuba",
-   "blurb": "A U.S. Navy warship was spotted off the coast of Cuba Thursday, a social media video showed, raising concerns that an American military operation could commence against the country in the coming days. A social video verified by Reuters was captured by passengers on a cruise ship, showing the USS Hershel “Woody” Williams — a...",
+   "headline": "The taxman cometh: Democrats move to ensure free speech is not free",
+   "blurb": "These members are seeking to guarantee that free speech is not free for many in our country.",
    "source": "The Hill",
-   "ts": "2026-12-26T04:09:33+00:00",
-   "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+   "ts": "2026-12-26T15:00:00+00:00",
+   "url": "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/"
   },
   {
    "category": "India Politics",
-   "headline": "Naveen Patnaik accuses BJP of compromising Odisha’s interests, says BJD will return to power in 2029",
-   "blurb": "At the party’s 30th foundation day celebrations, the former Chief Minister alleges a lack of accountability in the State government and vows to lead the BJD back to office",
+   "headline": "Ten families of Chinakuri mine victims receive first compensation instalment from Eastern Coalfields Ltd.",
+   "blurb": "The families of around 20 missing miners are still waiting for answers from the rescue authorities, 13 days after the accident",
    "source": "The Hindu",
-   "ts": "2026-12-26T09:39:06+00:00",
-   "url": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-accuses-bjp-of-compromising-odishas-interests-says-bjd-will-return-to-power-in-2029/article71858737.ece"
+   "ts": "2026-12-26T16:07:58+00:00",
+   "url": "https://www.thehindu.com/news/national/west-bengal/ten-families-of-chinakuri-mine-victims-receive-first-compensation-instalment-from-eastern-coalfields-ltd/article71859584.ece"
   },
   {
    "category": "AI",
@@ -76,11 +76,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
-   "blurb": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+   "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "blurb": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T18:00:00+00:00",
-   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T21:50:46+00:00",
+   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -92,35 +92,35 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "blurb": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "headline": "US storm continues to disrupt holiday travel",
+   "blurb": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
    "source": "BBC",
-   "ts": "2026-12-26T08:34:20+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T15:12:08+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "China warns of global economic chaos over US chip law",
-   "blurb": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "blurb": "From keeping labels intact to avoiding online scammers, experts share their tips.",
    "source": "BBC",
-   "ts": "2026-12-25T14:01:20+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T09:50:53+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
-   "blurb": "Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be “completely treacherous” for Republicans as candidates weigh whether to keep President Trump close or create distance from some of his unpopular policies. Speaking with conservative podcast host Owen Shroyer, Greene predicted Trump would be “toxic” to prospective GOP candidates in 2028....",
+   "headline": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+   "blurb": "Iraq’s interior ministry issued a heavy security force response in the country’s capital city after an Iran-backed militia threatened the U.S. Embassy in Baghdad on Saturday. Interior Minister Yasser al-Maliki directed the ministry’s security forces to deploy in large numbers across Baghdad after the heavily armed militia, Kataib Hezbollah, warned residents to “stay at least...",
    "source": "The Hill",
-   "ts": "2026-12-26T01:50:22+00:00",
-   "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/"
+   "ts": "2026-12-26T14:58:04+00:00",
+   "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/"
   },
   {
    "category": "India Politics",
-   "headline": "Andaman and Nicobar Police seize nearly 214 kg of methamphetamine in a week",
-   "blurb": "160 packets of the contraband were seized from the seashore opposite Dugong Creek Jetty in Little Andaman",
+   "headline": "Fishermen seek CM‘s help to rebuild communities that have lost lives, lands and homes over the years",
+   "blurb": "They urge the government to keep its promise by building houses on two lands identified at Foreshore Estate, and press for resettlement near the coast for those displaced by erosion and infrastructure projects",
    "source": "The Hindu",
-   "ts": "2026-12-26T09:32:52+00:00",
-   "url": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/andaman-and-nicobar-police-seize-nearly-214-kg-of-methamphetamine-in-a-week/article71858666.ece"
+   "ts": "2026-12-26T16:07:35+00:00",
+   "url": "https://www.thehindu.com/news/cities/chennai/fishermen-seek-cms-help-to-rebuild-communities-that-have-lost-lives-lands-and-homes-over-the-years/article71859898.ece"
   },
   {
    "category": "AI",
@@ -140,43 +140,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "blurb": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+   "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "blurb": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T16:04:58+00:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T18:00:00+00:00",
+   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Al Jazeera network banned from operating in Pakistan",
-   "blurb": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "blurb": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
    "source": "BBC",
-   "ts": "2026-12-26T07:05:51+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T13:50:26+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-   "blurb": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+   "headline": "Are influencers changing the way we see car boot sales?",
+   "blurb": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
    "source": "BBC",
-   "ts": "2026-12-25T08:19:46+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T07:11:56+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
-   "blurb": "Director of National Intelligence Jay Clayton said Friday the federal government would step in to address crime in New York if the city does not bring it under control, a threat of federal intervention after the fatal beating of a man in a subway station sparked national outrage. “I think it's great that the federal...",
+   "headline": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
+   "blurb": "Iran vowed to destroy U.S. AI infrastructure if strikes resume against the Islamic Republic, something President Trump said he is considering doing as the war prepares to reach the 10-month mark. The Islamic Revolutionary Guard Corps (IRGC), the regime’s influential military force, made the threat at a press conference Friday to target U.S. AI assets...",
    "source": "The Hill",
-   "ts": "2026-12-26T00:42:49+00:00",
-   "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/"
+   "ts": "2026-12-26T14:24:21+00:00",
+   "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/"
   },
   {
    "category": "India Politics",
-   "headline": "Two dead, 19 rescued following avalanche in Ladakh",
-   "blurb": "Lieutenant Governor Vinai Kumar Saxena said heavy snow on the Leh-Kargil Highway, too, has restricted the movement of rescue teams and heavy machinery to assist the rescue and relief operations",
+   "headline": "Heated protests erupt in Bengal’s Murshidabad after truck driver is killed in a police ‘encounter’",
+   "blurb": "Truck, bus drivers protest in solidarity and block highways across State, demanding safety measures; family members ask why driver was shot before enquiry; seventh ‘encounter killing’ since BJP came to power in State",
    "source": "The Hindu",
-   "ts": "2026-12-26T09:31:12+00:00",
-   "url": "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece"
+   "ts": "2026-12-26T16:04:59+00:00",
+   "url": "https://www.thehindu.com/news/national/west-bengal/truck-bus-drivers-protest-in-bengal-over-encounter-death-of-accused-lorry-driver/article71858526.ece"
   },
   {
    "category": "AI",
@@ -196,43 +196,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Here’s what happened in crypto today",
-   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "blurb": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T13:33:38+00:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T16:04:58+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "At least 14 elderly killed in retirement home fire in southern Brazil",
-   "blurb": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "blurb": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "source": "BBC",
-   "ts": "2026-12-26T05:23:39+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T13:05:14+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Christmas shows 'our fears can be met with hope beyond measure'",
-   "blurb": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+   "headline": "China warns of global economic chaos over US chip law",
+   "blurb": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
    "source": "BBC",
-   "ts": "2026-12-25T07:52:16+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T14:01:20+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
-   "blurb": "Cuba’s ambassador to the United Nations Ernesto Soberón Guzman on Friday warned the U.S. against a potential invasion of the island, pushing for diplomatic negotiations between the two countries instead. “You know how a military operation starts, but you don’t know how a military operation ends,” Guzman told WABC radio’s John Catsimandis. “We are ready...",
+   "headline": "Higher energy prices hinge on a Supreme Court case",
+   "blurb": "Blue state officials hope, through state-sanctioned litigation in productive states, to throttle fossil fuel usage globally.",
    "source": "The Hill",
-   "ts": "2026-12-25T23:20:35+00:00",
-   "url": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/"
+   "ts": "2026-12-26T14:00:00+00:00",
+   "url": "https://thehill.com/opinion/energy-environment/6297759-higher-energy-prices-hinge-on-supreme-court-case/"
   },
   {
    "category": "India Politics",
-   "headline": "West Bengal government issues closure notices to 221 more unrecognised madrasas, total rises to 464",
-   "blurb": "The development follows an exercise initiated by the BJP-led government after it assumed office in May, when CM Suvendu Adhikari directed the verification of 4,523 madrasas across the state, a department official said",
+   "headline": "Margi Madhu’s 60th birthday celebrated with day-long cultural extravaganza",
+   "blurb": "Filmmaker Adoor Gopalakrishnan inaugurated the day-long celebrations named ‘Madhuparvam’",
    "source": "The Hindu",
-   "ts": "2026-12-26T09:26:00+00:00",
-   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-government-issues-closure-notices-to-221-more-unrecognised-madrasas-total-rises-to-464/article71858721.ece"
+   "ts": "2026-12-26T16:02:53+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/margi-madhus-60th-birthday-celebrated-with-day-long-cultural-extravaganza/article71859571.ece"
   },
   {
    "category": "AI",
@@ -252,43 +252,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Coinbase confirms exploit on Christmas, says user funds safe",
-   "blurb": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+   "headline": "Here’s what happened in crypto today",
+   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T13:31:41+00:00",
-   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T13:33:38+00:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Japan's defence minister admits communication failures over soldier's death",
-   "blurb": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
+   "blurb": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
    "source": "BBC",
-   "ts": "2026-12-26T05:10:00+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T12:10:29+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Demand for cash jumps in Canada after cyber-attack warning",
-   "blurb": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "headline": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+   "blurb": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
    "source": "BBC",
-   "ts": "2026-12-24T19:16:27+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T08:19:46+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
-   "blurb": "LinkedIn founder Reid Hoffman warned of a potential “cybersecurity apocalypse” in the next year as federal agencies urge businesses to update their cyber infrastructure to meet the threat of growing AI-enabled digital attacks. “We're going to have a cybersecurity apocalypse slash hurricane, which has already started,” Hoffman said during an appearance at a Council on...",
+   "headline": "Live updates: Tension builds up in Congress over potential military action in Cuba",
+   "blurb": "While both chambers of Congress may be out of session, leaders from both sides of the aisle have weighed in throughout the holiday weekend on the U.S.'s potential military involvement in Cuba. After reports surfaced that a U.S. Navy warship — the USS Hershel “Woody” Williams — was spotted by the coast of Cuba near...",
    "source": "The Hill",
-   "ts": "2026-12-25T22:54:39+00:00",
-   "url": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/"
+   "ts": "2026-12-26T14:00:00+00:00",
+   "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/"
   },
   {
    "category": "India Politics",
-   "headline": "Annual report 2026: Yadadri Bhuvanagiri records 14% drop in crime",
-   "blurb": "Crimes against women increased 9%, POCSO cases rise 46%; cybercrime complaints fall, but reported financial losses surge to ₹9.30 crore",
+   "headline": "Fire crew rescues cat stranded on building ledge in Yousufguda",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-26T09:21:17+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/annual-report-2026-yadadri-bhuvanagiri-records-14-drop-in-crime/article71852934.ece"
+   "ts": "2026-12-26T16:01:33+00:00",
+   "url": "https://www.thehindu.com/news/national/telangana/fire-crew-rescues-cat-stranded-on-building-ledge-in-yousufguda/article71859630.ece"
   },
   {
    "category": "AI",
@@ -308,43 +308,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "blurb": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+   "headline": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "blurb": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T09:42:25+00:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T13:31:41+00:00",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Rescuers search for survivors after deadly Ecuador landslides",
-   "blurb": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+   "headline": "Al Jazeera network banned from operating in Pakistan",
+   "blurb": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
    "source": "BBC",
-   "ts": "2026-12-26T03:50:18+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T07:05:51+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Sale of Meta smart glasses banned in Netherlands",
-   "blurb": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "headline": "Christmas shows 'our fears can be met with hope beyond measure'",
+   "blurb": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
    "source": "BBC",
-   "ts": "2026-12-24T16:40:54+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-25T07:52:16+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Top House Democrat clashes with Justice Department over Epstein files",
-   "blurb": "Rep. Robert Garcia (D-Calif.), incoming chair of the House Oversight Committee, is clashing with the Department of Justice (DOJ) over the release of records tied to convicted sex offender Jeffrey Epstein, including his communications with President Trump. “This Christmas, Trump’s Department of Justice has signaled a clear intent to double down on its illegal White...",
+   "headline": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+   "blurb": "Russia attacked Ukraine’s capital shortly after a Christmas truce brokered by the Trump administration concluded early Saturday, according to Ukrainian officials. Fourteen people were injured — with seven in serious condition — and one person died on Saturday, according to Kyiv Mayor Vitali Klitschko. He reported the attack on Telegram a little over an hour...",
    "source": "The Hill",
-   "ts": "2026-12-25T22:06:25+00:00",
-   "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
+   "ts": "2026-12-26T13:58:34+00:00",
+   "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/"
   },
   {
    "category": "India Politics",
-   "headline": "TMC demands Coal Minister answer questions in Parliament on Asansol, Meghalaya mine blasts",
-   "blurb": "Derek O'Brien, the party's joint national secretary and Rajya Sabha leader, said he and Lok Sabha MP Sougata Roy had filed 'Calling Attention' notices nine days ago",
+   "headline": "British woman allegedly assaulted at Kollam station; two booked",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-26T09:18:15+00:00",
-   "url": "https://www.thehindu.com/news/national/tmc-demands-coal-minister-answer-questions-in-parliament-on-asansol-meghalaya-mine-blasts/article71858722.ece"
+   "ts": "2026-12-26T15:59:36+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/british-woman-allegedly-assaulted-at-kollam-station-two-booked/article71859871.ece"
   },
   {
    "category": "AI",
@@ -364,43 +364,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-   "blurb": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+   "headline": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "blurb": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T08:44:07+00:00",
-   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T09:42:25+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Cockroaches, memes and cricket: What got India talking in 2026",
-   "blurb": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+   "headline": "Japan's defence minister admits failures over soldier's death",
+   "blurb": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
    "source": "BBC",
-   "ts": "2026-12-26T02:46:24+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T05:10:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Council seeks to reassure people over bank details request",
-   "blurb": "Colchester City Council has been contacting about 15,000 households about banking details.",
+   "headline": "Demand for cash jumps in Canada after cyber-attack warning",
+   "blurb": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
    "source": "BBC",
-   "ts": "2026-12-24T15:44:29+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-24T19:16:27+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Diesel below $5 for first time in months",
-   "blurb": "Average national prices of a gallon of diesel fell below $5 on Thursday for the first time in months, according to the AAA. Diesel prices spiked in September to AAA’s highest recorded average price at $6.52. Since then, the price has steadily declined with Friday’s current average being $4.9726, nearly 80 cents down from last...",
+   "headline": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+   "blurb": "A bipartisan group of lawmakers came forward opposing military action against Cuba Friday as the Trump administration discusses plans for a potential operation against the island’s communist government. As President Trump has already drawn criticism from Democrats for not seeking congressional authorization before launching the war in Iran, though some top Democrats were notified before...",
    "source": "The Hill",
-   "ts": "2026-12-25T20:00:25+00:00",
-   "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
+   "ts": "2026-12-26T13:08:10+00:00",
+   "url": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/"
   },
   {
    "category": "India Politics",
-   "headline": "Racing horses, galloping migration | From Jodhpur to Japan",
-   "blurb": "Hundreds of young men from Jodhpur and its surrounding villages in Rajasthan are turning horse-training into a global economic opportunity and a passport to a better life. Pop-up communities of these legendary horse-whisperers can be spotted in Japan, New Zealand, England, Germany, and West Asian countries. Serish Nanisetti tracks the trend.",
+   "headline": "CM lays foundation stone for ₹200 crore four-lane Kondagattu ghat road",
+   "blurb": "Revanth offers special prayers to Lord Anjaneya Swamy and has ‘Nijaroopa Darshan’ of the presiding deity; Minister Sridhar Babu says a comprehensive master plan has been prepared for the development of the Kondagattu temple and that funds will be allocated shortly",
    "source": "The Hindu",
-   "ts": "2026-12-26T09:17:42+00:00",
-   "url": "https://www.thehindu.com/news/national/racing-horses-galloping-migration-from-jodhpur-to-japan/article71857220.ece"
+   "ts": "2026-12-26T15:59:31+00:00",
+   "url": "https://www.thehindu.com/news/national/telangana/cm-lays-foundation-stone-for-200-crore-four-lane-kondagattu-ghat-road/article71859463.ece"
   },
   {
    "category": "AI",
@@ -420,43 +420,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "6 of the biggest crypto security questions this year",
-   "blurb": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+   "headline": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "blurb": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T01:49:00+00:00",
-   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-25T08:44:07+00:00",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "blurb": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+   "headline": "Rescuers search for survivors after deadly Ecuador landslides",
+   "blurb": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
    "source": "BBC",
-   "ts": "2026-12-25T21:15:05+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T03:50:18+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "blurb": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "headline": "Sale of Meta smart glasses banned in Netherlands",
+   "blurb": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
    "source": "BBC",
-   "ts": "2026-12-24T15:28:06+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-24T16:40:54+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
-   "blurb": "President Trump cast doubt on recent reporting that Russia was behind recent deadly explosions at a Serbian explosives factory. “No, that I wouldn't know. Why would it be Russia? Why would it be anybody that we'd know? Was it a blast that maybe was an accident? Nobody knows,” Trump told reporters Thursday. “From what I...",
+   "headline": "The best gifts for the world's poorest children",
+   "blurb": "Encouraging news: The biggest dangers they face are also among the cheapest to fix.",
    "source": "The Hill",
-   "ts": "2026-12-25T19:04:35+00:00",
-   "url": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/"
+   "ts": "2026-12-26T13:00:00+00:00",
+   "url": "https://thehill.com/opinion/finance/6300560-copenhagen-consensus-best-buys/"
   },
   {
    "category": "India Politics",
-   "headline": "CJP to initiate four-days outreach programme in Maharashtra for farmers from December 27",
-   "blurb": "The campaign titled ‘Kya Bolt Public’ will be led by CJP leader Ajinkya Shinde and the CJP founder Abhijeet Dipke",
+   "headline": "Thematic illuminations greet visitors at Mananchira Grounds in Kozhikode",
+   "blurb": "The display was launched on December 24, and it will continue till January 3, 2027.",
    "source": "The Hindu",
-   "ts": "2026-12-26T09:04:50+00:00",
-   "url": "https://www.thehindu.com/news/national/maharashtra/cjp-to-initiate-four-days-outreach-programme-in-maharashtra-for-farmers-from-december-27/article71858698.ece"
+   "ts": "2026-12-26T15:55:34+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/thematic-illuminations-greet-visitors-at-mananchira-grounds-in-kozhikode/article71859746.ece"
   },
   {
    "category": "AI",
