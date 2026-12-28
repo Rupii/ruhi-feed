@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-27T23:41:11+00:00",
+ "updated": "2026-12-28T05:57:36+00:00",
  "count": 58,
  "stories": [
   {
    "category": "Equities",
-   "headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "headline": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
    "blurb": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
    "source": "CNBC",
-   "ts": "2026-12-24T06:41:17+00:00",
+   "ts": "2026-12-28T03:51:54+00:00",
    "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
   },
   {
    "category": "Crypto",
-   "headline": "The $10B question: Where is crypto safe after 2026?",
-   "blurb": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+   "headline": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+   "blurb": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
    "source": "Cointelegraph",
-   "ts": "2026-12-27T18:00:00+00:00",
-   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-28T04:50:19+00:00",
+   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -28,35 +28,35 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "blurb": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "source": "BBC",
-   "ts": "2026-12-27T22:37:54+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "category": "Macro",
    "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "blurb": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "blurb": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "source": "BBC",
-   "ts": "2026-12-27T22:57:46+00:00",
+   "ts": "2026-12-28T04:52:41+00:00",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
   },
   {
+   "category": "Macro",
+   "headline": "You don't need a receipt - your rights to return Christmas presents",
+   "blurb": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "source": "BBC",
+   "ts": "2026-12-28T00:45:30+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "category": "US Politics",
-   "headline": "Trump says he will not sign chip export bill because it's 'not necessary'",
-   "blurb": "President Trump announced he would not be signing an export control package that was passed by Congress to combat computer chip smuggling, but he would let it become law, arguing that “it is not necessary.” “I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does...",
+   "headline": "Leavitt says Trump is ‘very mindful’ Americans don’t want prolonged military campaign",
+   "blurb": "Former White House press secretary Karoline Leavitt stated she believed President Trump is aware of the fact that Americans don't want to see a prolonged military campaign amid growing concern the U.S. military is preparing an attack against Cuba’s communist government. “I guess I will just have to wait and see, like the rest of...",
    "source": "The Hill",
-   "ts": "2026-12-27T22:55:46+00:00",
-   "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
+   "ts": "2026-12-28T03:56:40+00:00",
+   "url": "https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/"
   },
   {
    "category": "India Politics",
-   "headline": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
-   "blurb": "Kavitha criticised Chief Minister A. Revanth Reddy for not announcing any funds for the temple’s development during his visit",
+   "headline": "Supreme Court in 2026: On finding finality in questions of urgency",
+   "blurb": "Disputes evoking the right to vote, be heard, transparency, and peaceful protest remain to be answered authoritatively, though the court briskly handled matters involving compliance with its orders and institutional authority",
    "source": "The Hindu",
-   "ts": "2026-12-27T21:39:28+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece"
+   "ts": "2026-12-28T05:36:12+00:00",
+   "url": "https://www.thehindu.com/news/national/supreme-court-in-2026-on-finding-finality-in-questions-of-urgency/article71864003.ece"
   },
   {
    "category": "AI",
@@ -68,19 +68,19 @@
   },
   {
    "category": "Equities",
-   "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "blurb": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "headline": "Japan’s megabanks are betting billions on India’s credit boom",
+   "blurb": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
    "source": "CNBC",
-   "ts": "2026-12-23T15:16:06+00:00",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   "ts": "2026-12-28T02:01:54+00:00",
+   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
   },
   {
    "category": "Crypto",
-   "headline": "The West is building walls. Build your plan B first",
-   "blurb": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+   "headline": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "blurb": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
    "source": "Cointelegraph",
-   "ts": "2026-12-27T14:00:00+00:00",
-   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-28T03:28:24+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -92,11 +92,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "blurb": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "blurb": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
    "source": "BBC",
-   "ts": "2026-12-27T21:55:31+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-28T03:37:58+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -108,19 +108,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "Democrats lay groundwork for investigating Trump from every angle",
-   "blurb": "Democrats are gearing up for a series of investigations of President Trump’s second term in office, probing everything from his business dealings, plans for monuments – including those to himself – and have pledged to forge ahead on the Epstein files. In the minority, Democrats have fired off request after request that have largely gone...",
+   "headline": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
+   "blurb": "Sen. Bernie Sanders (I-Vt.) renewed his calls for Congress to pass an immediate AI guardrail regulation, stressing that lawmakers needed to meet the “urgency of the moment.” “Now, what I got to tell you, the good news is, in the House and the Senate, all over this country, people are aware that we're facing a...",
    "source": "The Hill",
-   "ts": "2026-12-27T22:00:00+00:00",
-   "url": "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/"
+   "ts": "2026-12-28T02:43:24+00:00",
+   "url": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/"
   },
   {
    "category": "India Politics",
-   "headline": "BJP says it will defy Minister’s directive on Vande Mataram",
-   "blurb": "“We will sing Vande Mataram in its entirety. Let’s see how many people will Mr. Tangadagi be able to arrest for violation,” Chief Whip of the Opposition in Legislative Council N. Ravi Kumar said",
+   "headline": "Veteran Malayalam film producer Siyad Koker dies",
+   "blurb": "Koker produced several popular family entertainers and blockbusters and also served as president of Kerala Film Chamber of Commerce and Kerala Film Producers Association",
    "source": "The Hindu",
-   "ts": "2026-12-27T21:35:38+00:00",
-   "url": "https://www.thehindu.com/news/national/karnataka/bjp-says-it-will-defy-ministers-directive-on-vande-mataram/article71862550.ece"
+   "ts": "2026-12-28T05:30:34+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/veteran-malayalam-film-producer-siyad-koker-dies/article71863837.ece"
   },
   {
    "category": "AI",
@@ -132,51 +132,51 @@
   },
   {
    "category": "Equities",
-   "headline": "Japan’s megabanks are betting billions on India’s credit boom",
-   "blurb": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+   "headline": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "blurb": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
    "source": "CNBC",
-   "ts": "2026-12-23T05:07:39+00:00",
-   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+   "ts": "2026-12-23T15:16:06+00:00",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "blurb": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+   "headline": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "blurb": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
    "source": "Cointelegraph",
-   "ts": "2026-12-27T12:00:00+00:00",
-   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-28T01:41:23+00:00",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
    "headline": "Serbia's student-led movement declares victory in presidential election",
    "blurb": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
    "source": "BBC",
-   "ts": "2026-12-27T21:08:48+00:00",
+   "ts": "2026-12-28T03:10:33+00:00",
    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Record rush to court before no-fault evictions ended",
-   "blurb": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "headline": "Historic Paris BHV department store closes after 170 years",
+   "blurb": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
    "source": "BBC",
-   "ts": "2026-12-27T08:03:38+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-27T16:09:39+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "This week on The Hill: Democrats plot investigations as they take power",
-   "blurb": "Democrats are ready to hit the ground running next year when they take control of Congress, but first, they’ll have to get through the Speaker’s vote. The vote itself, which will occur on Jan. 3, is expected to go pretty smoothly. House Minority Leader Hakeem Jeffries (D-N.Y.) is poised to make history as the first...",
+   "headline": "Cuban President Díaz-Canel says a US attack would be 'unjustifiable'",
+   "blurb": "Cuban President Miguel Díaz-Canel stated on Sunday that he believes a possible attack from the U.S. military against his island nation would be “unjustifiable.” “A U.S. military attack on Cuba would be unjustifiable and would lack legitimacy and legality. Cuba is not a threat to the U.S. and never will be, just as it has...",
    "source": "The Hill",
-   "ts": "2026-12-27T22:00:00+00:00",
-   "url": "https://thehill.com/homenews/6301958-democrats-plan-trump-investigations/"
+   "ts": "2026-12-28T00:26:05+00:00",
+   "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/"
   },
   {
    "category": "India Politics",
-   "headline": "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
-   "blurb": "AAP candidate Lalit Mohan defeated Congress nominee Sonia Chanderwal by a margin of 277 votes",
+   "headline": "Six young cricketers killed in a road accident in Kurnool district",
+   "blurb": "The Toofan Multi-Utility Vehicle (MUV) carrying the 16 youngsters rammed into a lorry parked on the roadside near Nalakadoddi Cross in Aspari mandal on the Kurnool-Bellary highway",
    "source": "The Hindu",
-   "ts": "2026-12-27T21:13:08+00:00",
-   "url": "https://www.thehindu.com/news/national/chandigarh-mc-poll-aap-wins-another-ward-after-repolling-at-booth-tally-rises-to-3/article71862926.ece"
+   "ts": "2026-12-28T05:12:12+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/many-killed-scores-injured-in-road-accident-in-kurnool-district/article71863843.ece"
   },
   {
    "category": "AI",
@@ -196,43 +196,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "US crypto regulation: The year in review and what’s at stake in 2027",
-   "blurb": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+   "headline": "The $10B question: Where is crypto safe after 2026?",
+   "blurb": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
    "source": "Cointelegraph",
-   "ts": "2026-12-26T18:00:00+00:00",
-   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-27T18:00:00+00:00",
+   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-   "blurb": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+   "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "blurb": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
    "source": "BBC",
-   "ts": "2026-12-27T19:07:14+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-28T01:13:42+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "The woman who went from bankruptcy to helping others with money woes",
-   "blurb": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+   "headline": "Record rush to court before no-fault evictions ended",
+   "blurb": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
    "source": "BBC",
-   "ts": "2026-12-27T07:22:19+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-27T08:03:38+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Ocasio-Cortez warns military intervention in Cuba would result in 'more suffering’",
-   "blurb": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) issued a warning opposing U.S. military intervention against Cuba’s communist government, arguing that a conflict with the island nation would achieve “nothing but more suffering.” “I am alarmed by President Trump's escalating military threats against Cuba. War with Cuba—like the one in Iran—would be illegal and unwarranted. And it would achieve...",
+   "headline": "Pompeo: Overthrowing Cuban regime would 'benefit' US and Cuba",
+   "blurb": "Former Secretary of State Mike Pompeo said Sunday that he believes overthrowing Cuba’s communist government would be an “enormous benefit” to Americans and Cubans alike amid reports that the U.S. military is planning an attack against the island nation. “Overthrowing the regime in Cuba is something that would be an enormous benefit to the American...",
    "source": "The Hill",
-   "ts": "2026-12-27T21:59:15+00:00",
-   "url": "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/"
+   "ts": "2026-12-28T00:03:11+00:00",
+   "url": "https://thehill.com/policy/international/6303287-mike-pompeo-overthrowing-cuban-regime-enormous-benefit/"
   },
   {
    "category": "India Politics",
-   "headline": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
-   "blurb": "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units",
+   "headline": "Parliamentary panel calls for shorter sentences for Tamil Nadu fishermen in Sri Lankan courts",
+   "blurb": "The Standing Committee on External Affairs urged the MEA to negotiate with Sri Lanka to keep sentences to a minimum and avoid confiscating fishing vessels, calling it a humanitarian and livelihood issue",
    "source": "The Hindu",
-   "ts": "2026-12-27T21:09:29+00:00",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece"
+   "ts": "2026-12-28T05:11:43+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/parliamentary-panel-calls-for-shorter-sentences-for-tamil-nadu-fishermen-in-sri-lankan-courts/article71863795.ece"
   },
   {
    "category": "AI",
@@ -252,43 +252,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-   "blurb": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+   "headline": "The West is building walls. Build your plan B first",
+   "blurb": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
    "source": "Cointelegraph",
-   "ts": "2026-12-26T12:00:00+00:00",
-   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-27T14:00:00+00:00",
+   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "blurb": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "blurb": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
    "source": "BBC",
-   "ts": "2026-12-27T17:51:10+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-27T23:05:52+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "The parkour coach helping children find their courage",
-   "blurb": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
+   "headline": "The woman who went from bankruptcy to helping others with money woes",
+   "blurb": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
    "source": "BBC",
-   "ts": "2026-12-27T07:20:53+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-27T07:22:19+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Schmitt says US likely to stick with economic sanctions on Cuba",
-   "blurb": "Sen. Eric Schmitt (R-Mo.) said Sunday that the U.S. was likely to stick with its strict economic sanctions against Cuba amid worry that the military’s increased presence in the island nation is teeing up potential conflict. “I think we have a keen interest in what happens in the Western Hemisphere, but I think the economic...",
+   "headline": "Trump says he will not sign chip export bill because it's 'not necessary'",
+   "blurb": "President Trump announced he would not be signing an export control package that was passed by Congress to combat computer chip smuggling, but he would let it become law, arguing that “it is not necessary.” “I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does...",
    "source": "The Hill",
-   "ts": "2026-12-27T21:21:32+00:00",
-   "url": "https://thehill.com/homenews/senate/6303159-eric-schmitt-us-economic-sanctions-cuba/"
+   "ts": "2026-12-27T22:55:46+00:00",
+   "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
   },
   {
    "category": "India Politics",
-   "headline": "K. Jayakumar wore many hats with elan",
-   "blurb": "Jayakumar was familiar to the people of Keralam not just as a senior bureaucrat, but also as a gifted writer, lyricist and artist and an able institution builder",
+   "headline": "Winter Session of Parliament Day 5 LIVE: Lok Sabha expected to discuss on tribal developments",
+   "blurb": "The government agreed to the discussion last week after Opposition members repeatedly disrupted proceedings",
    "source": "The Hindu",
-   "ts": "2026-12-27T20:53:26+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece"
+   "ts": "2026-12-28T05:06:24+00:00",
+   "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
   },
   {
    "category": "AI",
@@ -308,43 +308,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "blurb": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+   "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+   "blurb": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T21:50:46+00:00",
-   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-27T12:00:00+00:00",
+   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-   "blurb": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+   "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "blurb": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
    "source": "BBC",
-   "ts": "2026-12-27T16:40:24+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-27T22:37:54+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Boxing Day sales footfall down 11% year on year",
-   "blurb": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "headline": "The parkour coach helping children find their courage",
+   "blurb": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
    "source": "BBC",
-   "ts": "2026-12-26T18:08:04+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-27T07:20:53+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
-   "blurb": "President Trump on Sunday announced a plan to bar transfers of money from the United States to Somalia, citing alleged welfare fraud by the Somali community in the U.S. “[Former President] Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American...",
+   "headline": "Democrats lay groundwork for investigating Trump from every angle",
+   "blurb": "Democrats are gearing up for a series of investigations into President Trump’s second term in office, probing everything from his business dealings to his plans for monuments — including those to himself — and pledging to forge ahead on the Epstein files. In the minority, Democrats have fired off request after request that have largely...",
    "source": "The Hill",
-   "ts": "2026-12-27T21:11:21+00:00",
-   "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/"
+   "ts": "2026-12-27T22:00:00+00:00",
+   "url": "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/"
   },
   {
    "category": "India Politics",
-   "headline": "Police, child protection unit told to step up vigil against children seeking alms in Kozhikode",
-   "blurb": "",
+   "headline": "Two arrested for allegedly sexually harassing UK tourist in Keralam",
+   "blurb": "The alleged incident occurred on the evening of December 23 when the UK national was waiting on a platform at Kollam railway station to board a train to Kochi, said police",
    "source": "The Hindu",
-   "ts": "2026-12-27T20:12:31+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/police-child-protection-unit-told-to-step-up-vigil-against-children-seeking-alms-in-kozhikode/article71862303.ece"
+   "ts": "2026-12-28T04:58:09+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/two-arrested-for-allegedly-sexually-harassing-uk-tourist-in-keralam/article71863984.ece"
   },
   {
    "category": "AI",
@@ -364,43 +364,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin went mainstream, but can it stay revolutionary?",
-   "blurb": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+   "headline": "US crypto regulation: The year in review and what’s at stake in 2027",
+   "blurb": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T18:00:00+00:00",
-   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-26T18:00:00+00:00",
+   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Historic Paris BHV department store closes after 170 years",
-   "blurb": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+   "blurb": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
    "source": "BBC",
-   "ts": "2026-12-27T16:09:39+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-27T19:07:14+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Watch: Are Boxing Day sales as popular as they used to be?",
-   "blurb": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+   "headline": "Boxing Day sales footfall down 11% year on year",
+   "blurb": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
    "source": "BBC",
-   "ts": "2026-12-26T16:45:35+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T18:08:04+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
-   "blurb": "The White House is reportedly warning some congressional Republicans about a recently passed chip export control package, arguing in messages that it would spark a Chinese attack against Taiwan, according to a new report. \"There was no way they [were] ever going to consider, as long as I am President, an attack on Taiwan—Now that...",
+   "headline": "This week on The Hill: Democrats plot investigations as they take power",
+   "blurb": "Democrats are ready to hit the ground running next year when they take control of Congress, but first, they’ll have to get through the Speaker’s vote. The vote itself, which will occur on Jan. 3, is expected to go pretty smoothly. House Minority Leader Hakeem Jeffries (D-N.Y.) is poised to make history as the first...",
    "source": "The Hill",
-   "ts": "2026-12-27T20:14:41+00:00",
-   "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/"
+   "ts": "2026-12-27T22:00:00+00:00",
+   "url": "https://thehill.com/homenews/6301958-democrats-plan-trump-investigations/"
   },
   {
    "category": "India Politics",
-   "headline": "Worsening traffic woes revive demand for four-lane road linking NH Bypass with Infopark",
-   "blurb": "RACO to organise an agitation in coordination with landowners and others to apprise the agencies concerned of the need to take the two east-west road projects forward; ₹412-crore project cost likely to be revised",
+   "headline": "Delhi wakes up to light rain, air quality ‘very poor’",
+   "blurb": "The IMD has placed parts of the city under a Yellow alert, forecasting light to moderate rain accompanied by thunderstorms and lightning",
    "source": "The Hindu",
-   "ts": "2026-12-27T20:09:43+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece"
+   "ts": "2026-12-28T04:54:27+00:00",
+   "url": "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-light-rain-air-quality-very-poor/article71863969.ece"
   },
   {
    "category": "AI",
@@ -420,43 +420,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-   "blurb": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+   "headline": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "blurb": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
    "source": "Cointelegraph",
-   "ts": "2026-12-25T16:04:58+00:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-26T12:00:00+00:00",
+   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "El Niño-linked heatwave in Bolivia kills 13, president says",
-   "blurb": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+   "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "blurb": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "source": "BBC",
-   "ts": "2026-12-27T13:34:38+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-27T17:51:10+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "blurb": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "headline": "Watch: Are Boxing Day sales as popular as they used to be?",
+   "blurb": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
    "source": "BBC",
-   "ts": "2026-12-26T09:50:53+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-26T16:45:35+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
-   "blurb": "A secret Air Force study found that the Iran war exposed American military vulnerabilities against China, according to a New York Times report released Sunday. The New York Times reported that the Air Force commissioned a study that discovered faults in planning, targeting and communications during the beginning of the war against Iran, findings the...",
+   "headline": "Ocasio-Cortez warns military intervention in Cuba would result in 'more suffering’",
+   "blurb": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) issued a warning opposing U.S. military intervention against Cuba’s communist government, arguing that a conflict with the island nation would achieve “nothing but more suffering.” “I am alarmed by President Trump's escalating military threats against Cuba. War with Cuba—like the one in Iran—would be illegal and unwarranted. And it would achieve...",
    "source": "The Hill",
-   "ts": "2026-12-27T20:04:57+00:00",
-   "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/"
+   "ts": "2026-12-27T21:59:15+00:00",
+   "url": "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/"
   },
   {
    "category": "India Politics",
-   "headline": "K. Jayakumar, a devotee until the last breath and a lyricist of soul-stirring melodies",
-   "blurb": "K. Jayakumar was handpicked to salvage the Travancore Devaswom Board’s reputation at a time when the administration of the Sabarimala temple had come under a cloud; for most Keralites, he remains the lyricist who penned the evocative melodies of ‘Oru Vadakkan Veeragadha’",
+   "headline": "Security beefed up in Puri for pilgrim rush at Jagannath Temple on New Year's day",
+   "blurb": "According to police, personnel have been deployed at key locations across Puri, including Shree Jagannath Temple and its surrounding areas, Puri Sea Beach, major tourist destinations",
    "source": "The Hindu",
-   "ts": "2026-12-27T20:02:11+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece"
+   "ts": "2026-12-28T04:43:32+00:00",
+   "url": "https://www.thehindu.com/news/national/odisha/security-beefed-up-in-puri-for-pilgrim-rush-at-jagannath-temple-on-new-years-day/article71863937.ece"
   },
   {
    "category": "AI",
