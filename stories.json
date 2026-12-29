@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:16:01+00:00",
+ "updated": "2026-12-29T00:57:01+00:00",
  "count": 58,
  "stories": [
   {
@@ -12,11 +12,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-   "blurb": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
+   "headline": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+   "blurb": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
    "source": "Cointelegraph",
-   "ts": "2026-12-28T14:17:03+00:00",
-   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-29T00:20:45+00:00",
+   "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -28,11 +28,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-   "blurb": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+   "headline": "How Canada is turning its cultural hits into a soft power play",
+   "blurb": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
    "source": "BBC",
-   "ts": "2026-12-28T14:47:15+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-29T00:08:40+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -44,27 +44,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Cuba orders US diplomats out of the country",
-   "blurb": "Cuba’s foreign minister on Monday declared that U.S. diplomats will be ordered out of Havana, severing its remaining diplomatic ties with Washington in response to President Trump’s early morning airstrike on the island. The U.S. military earlier had destroyed a military facility and naval shipyard in Havana after weeks of signaling intent to carry out...",
+   "headline": "Experts divided on Trump claims about Cuban drones",
+   "blurb": "Weapons experts who spoke to The Hill were divided over President Trump’s claims that Cuban drones targeted by the U.S. military early Monday morning were an immediate threat to U.S. national security. Two drone experts told The Hill on Monday that they doubt the drones in Cuba, as shown by the Trump administration, could reach...",
    "source": "The Hill",
-   "ts": "2026-12-28T15:48:24+00:00",
-   "url": "https://thehill.com/policy/international/6304188-cuba-expels-us-diplomats-strike/"
+   "ts": "2026-12-28T23:54:42+00:00",
+   "url": "https://thehill.com/policy/defense/6305152-trump-claims-cuban-drones-threaten-us/"
   },
   {
    "category": "India Politics",
-   "headline": "Rift in RJD-Congress alliance in Bihar deepens, State Congress chief says ‘a betrayal has been committed’",
-   "blurb": "The INDIA bloc belongs to every political party that is a part of it, and not to ‘anyone’s father’, RJD MLA Bhai Virendra says",
+   "headline": "Year of layoffs, stagnant pay for Keralam’s salaried class",
+   "blurb": "Retaining job was the biggest challenge in the IT sector; 2027 is unlikely to be any different, say techies",
    "source": "The Hindu",
-   "ts": "2026-12-28T16:07:28+00:00",
-   "url": "https://www.thehindu.com/news/national/bihar/rift-in-rjd-congress-alliance-in-bihar-deepens-state-congress-chief-says-a-betrayal-has-been-committed/article71865241.ece"
+   "ts": "2026-12-29T00:30:53+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece"
   },
   {
    "category": "AI",
-   "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "blurb": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+   "headline": "I’m ready to hand my inbox over to AI",
+   "blurb": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
    "source": "The Verge",
-   "ts": "2026-12-28T15:13:10+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+   "ts": "2026-12-28T16:33:04+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
   },
   {
    "category": "Equities",
@@ -76,11 +76,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Vietnam grants first crypto exchange license to SCEX",
-   "blurb": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
+   "headline": "Here’s what happened in crypto today",
+   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "source": "Cointelegraph",
-   "ts": "2026-12-28T13:48:41+00:00",
-   "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-28T21:59:07+00:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -92,11 +92,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Why has the US struck Cuba and what do we know so far?",
-   "blurb": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "headline": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "blurb": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
    "source": "BBC",
-   "ts": "2026-12-28T14:23:43+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-29T00:02:30+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -108,27 +108,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Democrats vow action against Trump over Cuba strike, say Congress not informed",
-   "blurb": "Democrats in both chambers blasted President Trump over his decision to launch a military strike against Cuba, vowing to use their incoming congressional majority to hold the administration accountable. Trump early Monday morning said that the U.S. struck drone and missle sites in the port of Havana, Cuba, following months of escalating rhetoric and despite...",
+   "headline": "Haley Stevens calls on Cuba to ‘disarm and stand down,' takes aim at socialism in America",
+   "blurb": "Rep. Haley Stevens (D-Mich.) said Monday that Cuba should “disarm and stand down” in the wake of U.S. strikes against the country. “The U.S cannot tolerate our detractors building, storing, and multiplying military related equipment including drones meant to threaten our shores 90 miles away,” Stevens said in a post on the social platform X...",
    "source": "The Hill",
-   "ts": "2026-12-28T15:36:43+00:00",
-   "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/"
+   "ts": "2026-12-28T23:54:35+00:00",
+   "url": "https://thehill.com/homenews/house/6305141-stevens-demands-cuba-disarm/"
   },
   {
    "category": "India Politics",
-   "headline": "Winter Session of Parliament Day 5 LIVE: Rajya Sabha passes Railways (Amendment) Bill; Ashwini Vaishnaw says, 'there is no question of privatisation of railways'",
-   "blurb": "Speaking during the Lok Sabha discussion on tribal rights, Rahul Gandhi said the term 'Adivasi' recognised them as the original inhabitants of the country, while the use of 'Vanvasi' diminished that identity",
+   "headline": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
+   "blurb": "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals",
    "source": "The Hindu",
-   "ts": "2026-12-28T16:07:09+00:00",
-   "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
+   "ts": "2026-12-28T23:17:11+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece"
   },
   {
    "category": "AI",
-   "headline": "Jensen Huang and the dark side of the founder myth",
-   "blurb": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+   "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "blurb": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
    "source": "The Verge",
-   "ts": "2026-12-26T02:00:37+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+   "ts": "2026-12-28T15:13:10+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
   },
   {
    "category": "Equities",
@@ -140,19 +140,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "Here’s what happened in crypto today",
-   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "headline": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+   "blurb": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
    "source": "Cointelegraph",
-   "ts": "2026-12-28T13:30:05+00:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-28T21:14:45+00:00",
+   "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Why has the US launched an attack on Cuba?",
-   "blurb": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+   "headline": "Why has the US struck Cuba and what do we know so far?",
+   "blurb": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
    "source": "BBC",
-   "ts": "2026-12-28T14:19:07+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-28T20:28:25+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -164,27 +164,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Live updates: Trump says 'we're not finished' in Cuba, Rubio leading talks with Havana",
-   "blurb": "The U.S. military struck Cuba overnight following months of tensions between the two countries. President Trump, who announced the strike on a military facility and naval shipyard in the Port of Havana, held a news conference from his Mar-a-Lago resort on the entry. He warned in a post on Truth Social that Cuba had been...",
+   "headline": "Judge deals blow to Medicaid work requirements",
+   "blurb": "{beacon} Healthcare Healthcare The Big Story Judge blocks some Medicaid work rules for ‘medically frail’ A federal district court on Monday dealt another blow to the Trump administration’s efforts to impose Medicaid work requirements, striking down provisions that threatened health coverage for people with disabilities, chronic health conditions, and substance use disorders. © Greg...",
    "source": "The Hill",
-   "ts": "2026-12-28T15:35:00+00:00",
-   "url": "https://thehill.com/homenews/administration/6303569-live-updates-trump-us-military-strikes-cuba/"
+   "ts": "2026-12-28T23:18:38+00:00",
+   "url": "https://thehill.com/newsletters/healthcare/6305117-judge-blocks-medicaid-work-rules/"
   },
   {
    "category": "India Politics",
-   "headline": "Ready to talk to Tamil Nadu leaders on Mekedatu: Karnataka CM D.K. Shivakumar",
-   "blurb": "The Karnataka CM’s statement came ahead of the all-party meeting convened on December 28 by Tamil Nadu Chief Minister C. Joseph Vijay.",
+   "headline": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
+   "blurb": "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend him from the party’s primary membership. Leaders across the political aisle, including BJP’s Kummanam Rajasekharan, condemn the post",
    "source": "The Hindu",
-   "ts": "2026-12-28T16:06:30+00:00",
-   "url": "https://www.thehindu.com/news/national/karnataka/ready-to-talk-to-tamil-nadu-leaders-on-mekedatu-karnataka-cm-dk-shivakumar/article71864355.ece"
+   "ts": "2026-12-28T22:59:00+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece"
   },
   {
    "category": "AI",
-   "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "blurb": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+   "headline": "Jensen Huang and the dark side of the founder myth",
+   "blurb": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
    "source": "The Verge",
-   "ts": "2026-12-24T16:13:17+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+   "ts": "2026-12-26T02:00:37+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
   },
   {
    "category": "Equities",
@@ -196,19 +196,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-   "blurb": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography.",
+   "headline": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+   "blurb": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
    "source": "Cointelegraph",
-   "ts": "2026-12-28T13:02:24+00:00",
-   "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-28T20:56:12+00:00",
+   "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-   "blurb": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+   "headline": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+   "blurb": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
    "source": "BBC",
-   "ts": "2026-12-28T12:07:00+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-28T14:47:15+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -220,27 +220,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "China, Russia condemn 'unlawful' Cuba strike, pledge support",
-   "blurb": "China and Russia on Monday condemned the overnight U.S. military strikes on Cuba, accusing the Trump administration of violating international law and calling for it to end the military operation against the communist regime. “The U.S. again used force against a sovereign state. This is a serious violation of the international law, the sovereignty of...",
+   "headline": "Cuban president says US attacks constitute attempted ‘genocide’",
+   "blurb": "Cuban President Miguel Díaz-Canel said Monday that the recent U.S. strikes against his country constitute attempted “genocide.” “We have been enduring all these years the coercive measures, the tightening of the blockade, the current energy siege and intense media intoxication constantly lacerating all prospects of social justice, the will for sovereignty, our people's self-determination and...",
    "source": "The Hill",
-   "ts": "2026-12-28T15:31:57+00:00",
-   "url": "https://thehill.com/policy/international/6304148-trump-claims-havana-military-facility-destroyed/"
+   "ts": "2026-12-28T22:44:01+00:00",
+   "url": "https://thehill.com/policy/international/6305077-cuban-president-us-attacks-attempted-genocide/"
   },
   {
    "category": "India Politics",
-   "headline": "NABARD pegs credit potential for Cuddalore district at ₹38,686.06 crore for 2027-28",
-   "blurb": "",
+   "headline": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
+   "blurb": "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying”",
    "source": "The Hindu",
-   "ts": "2026-12-28T16:04:25+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/nabard-pegs-credit-potential-for-cuddalore-district-at-3868606-crore-for-2027-28/article71864421.ece"
+   "ts": "2026-12-28T22:02:55+00:00",
+   "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece"
   },
   {
    "category": "AI",
-   "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "blurb": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+   "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "blurb": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
    "source": "The Verge",
-   "ts": "2026-12-24T13:08:03+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+   "ts": "2026-12-24T16:13:17+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
   },
   {
    "category": "Equities",
@@ -252,19 +252,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-   "blurb": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets.",
+   "headline": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+   "blurb": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
    "source": "Cointelegraph",
-   "ts": "2026-12-28T12:16:09+00:00",
-   "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-28T19:40:06+00:00",
+   "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "blurb": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+   "headline": "Why has the US launched an attack on Cuba?",
+   "blurb": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
    "source": "BBC",
-   "ts": "2026-12-28T10:58:53+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-28T14:19:07+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -276,27 +276,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Schumer warns Trump: Presidency not a license to wage war",
-   "blurb": "Senate Minority Leader Chuck Schumer (D-N.Y.) warned President Trump against continuing strikes against Cuba, arguing the presidency isn't a “license to wage war.” “Donald Trump’s reckless military adventurism has now brought us to the point of attacking a neighboring country without presenting a shred of evidence ahead of time to justify it,” Schumer wrote on...",
+   "headline": "Trump's surprise strike on Cuba, what to know",
+   "blurb": "{beacon} Defense &National Security Defense &National Security The Big Story Trump's surprise strike on Cuba, what to know President Trump announced early Monday morning that the U.S. military struck targets in Havana, Cuba, after weeks of signaling intent to carry out an attack against the communist regime. © AP Photo/Alex Brandon Speaking to reporters...",
    "source": "The Hill",
-   "ts": "2026-12-28T15:15:26+00:00",
-   "url": "https://thehill.com/homenews/senate/6303999-schumer-warns-trump-cuba-strikes/"
+   "ts": "2026-12-28T22:33:33+00:00",
+   "url": "https://thehill.com/newsletters/defense-national-security/6305071-trumps-surprise-strike-cuba-what-to-know/"
   },
   {
    "category": "India Politics",
-   "headline": "Sheikh Hasina cleared Indian immigration on her own passport",
-   "blurb": "Senior official says she was allowed to clear Indian immigration at Petrapole as Indian authorities did not get any written notice of Dhaka’s decisions to revoke her diplomatic passport in 2024 and cancel her regular passport in 2025",
+   "headline": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
+   "blurb": "Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such as displacement, land rights",
    "source": "The Hindu",
-   "ts": "2026-12-28T16:02:57+00:00",
-   "url": "https://www.thehindu.com/news/national/sheikh-hasina-cleared-indian-immigration-on-her-own-passport/article71865656.ece"
+   "ts": "2026-12-28T21:46:39+00:00",
+   "url": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece"
   },
   {
    "category": "AI",
-   "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "blurb": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+   "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "blurb": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
    "source": "The Verge",
-   "ts": "2026-12-24T10:50:37+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+   "ts": "2026-12-24T13:08:03+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
   },
   {
    "category": "Equities",
@@ -308,19 +308,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "Can crypto self-custody survive the next decade?",
-   "blurb": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases.",
+   "headline": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "blurb": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
    "source": "Cointelegraph",
-   "ts": "2026-12-28T12:00:00+00:00",
-   "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-28T19:17:10+00:00",
+   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-   "blurb": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+   "headline": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+   "blurb": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
    "source": "BBC",
-   "ts": "2026-12-28T09:35:35+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-28T12:07:00+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -332,27 +332,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "The coming AI global disruption",
-   "blurb": "The threat of transformational AI threat is vastly greater than what we have seen so far.",
+   "headline": "Trump withholds signature on chip bills",
+   "blurb": "{beacon} Technology Technology The Big Story Trump won't sign chip bills, but will allow to become law President Trump said he would not sign an export control package that was passed by Congress to combat chip smuggling but he would let it become law. © Jacquelyn Martin, Associated Press “I am not going to...",
    "source": "The Hill",
-   "ts": "2026-12-28T15:00:00+00:00",
-   "url": "https://thehill.com/opinion/technology/6292105-the-coming-ai-global-disruption/"
+   "ts": "2026-12-28T22:17:07+00:00",
+   "url": "https://thehill.com/newsletters/technology/6305060-trump-withholds-signature-on-chip-bills/"
   },
   {
    "category": "India Politics",
-   "headline": "Karnataka scraps nearly 18,000 vehicles; over 13,000 privately owned and 4,821 government vehicles",
-   "blurb": "Karnataka has scrapped 17,932 vehicles since 2023-24, including 13,111 private and 4,821 government vehicles. However, the State has only three operational Registered Vehicle Scrapping Facilities and three Automated Testing Stations, according to a Union government reply in the Rajya Sabha",
+   "headline": "Four soldiers feared dead in Kashmir avalanches",
+   "blurb": "Lieutenant Governor reviews situation and orders all possible assistance in Kupwara",
    "source": "The Hindu",
-   "ts": "2026-12-28T16:02:43+00:00",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece"
+   "ts": "2026-12-28T21:43:15+00:00",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece"
   },
   {
    "category": "AI",
-   "headline": "I’m ready to hand my inbox over to AI",
-   "blurb": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+   "headline": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "blurb": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
    "source": "The Verge",
-   "ts": "2026-12-23T23:19:16+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+   "ts": "2026-12-24T10:50:37+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
   },
   {
    "category": "Equities",
@@ -364,19 +364,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-   "blurb": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
+   "headline": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+   "blurb": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
    "source": "Cointelegraph",
-   "ts": "2026-12-28T11:56:31+00:00",
-   "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-28T16:43:29+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "blurb": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "headline": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+   "blurb": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
    "source": "BBC",
-   "ts": "2026-12-28T08:29:23+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-28T09:35:35+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -388,19 +388,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "Trump creates new political firestorm with attack on Cuba",
-   "blurb": "President Trump's decision to launch a military strike against Cuba is drawing intense criticism from Democrats, who are about to take over the majorities in Congress. It's the third major military action launched by Trump after the Iran war and a largely successful intervention in Venezuela that saw the removal of President Nicolás Maduro from...",
+   "headline": "Stocks dip to start last week of 2026",
+   "blurb": "{beacon} /a> Business & Economy Business & Economy The Big Story Stocks dip after U.S. strikes Cuba Stocks dipped slightly on Monday, starting off the final week of the year on a negative note after the U.S. struck Cuban military targets. © Yuki Iwamura, Associated Press The Nasdaq Composite closed at 25,090.63 points, down...",
    "source": "The Hill",
-   "ts": "2026-12-28T14:51:54+00:00",
-   "url": "https://thehill.com/homenews/editors-call/6303670-editors-call-trump-cuba-strike-firestorm/"
+   "ts": "2026-12-28T22:09:50+00:00",
+   "url": "https://thehill.com/newsletters/business-economy/6305046-stocks-dip-last-week-of-2026/"
   },
   {
    "category": "India Politics",
-   "headline": "Andhra Pradesh seeks curbs on fish meal exports to ease aqua sector woes",
-   "blurb": "Atchannaidu seeks domestic obligation policy to ensure adequate availability of raw materials for aquaculture, besides 200 deep-sea fishing boats and ₹136 crore in livestock assistance",
+   "headline": "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram",
+   "blurb": "Taking a swipe at the leader of the opposition, Mr. Oram challenged him to disclose his ‘gotra‘ and caste, arguing that tribal communities had distinct customs and traditions, including the prohibition on marriage within the same ‘gotra’",
    "source": "The Hindu",
-   "ts": "2026-12-28T15:56:57+00:00",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-seeks-curbs-on-fish-meal-exports-to-ease-aqua-sector-woes/article71866037.ece"
+   "ts": "2026-12-28T21:35:20+00:00",
+   "url": "https://www.thehindu.com/news/national/rahul-gandhi-insulted-tribals-by-calling-them-vanvasi-says-minister-jual-oram/article71866560.ece"
   },
   {
    "category": "AI",
@@ -420,19 +420,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-   "blurb": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025.",
+   "headline": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+   "blurb": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
    "source": "Cointelegraph",
-   "ts": "2026-12-28T11:39:47+00:00",
-   "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-28T14:17:03+00:00",
+   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Japan executes man who stabbed 19 people in a care home",
-   "blurb": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+   "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "blurb": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "source": "BBC",
-   "ts": "2026-12-28T07:15:27+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-28T08:29:23+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -444,19 +444,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "Mike Lee questions Cuba strikes, lack of congressional authorization",
-   "blurb": "Sen. Mike Lee (R-Utah) on Monday joined a growing group of lawmakers questioning U.S. strikes earlier in the morning on Cuba. Lee criticized the strikes for lacking congressional authorization. “Looking forward to being briefed soon on why these airstrikes were necessary, how long they’re likely to continue, and why no AUMF or declaration of war...",
+   "headline": "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
+   "blurb": "Democratic Senate Leader Chuck Schumer (N.Y.) is leading the call for Secretary of State Marco Rubio and Defense Secretary Pete Hegseth to testify before Congress while under oath about the reason the Trump administration chose to launch strikes against Cuba. “Today’s belated call with a handful of congressional leaders exposed just how little this administration...",
    "source": "The Hill",
-   "ts": "2026-12-28T14:33:53+00:00",
-   "url": "https://thehill.com/homenews/senate/6303809-lee-mace-criticize-unauthorized-attacks/"
+   "ts": "2026-12-28T21:37:19+00:00",
+   "url": "https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony/"
   },
   {
    "category": "India Politics",
-   "headline": "Hyderabad Traffic Police book 49 motorists for drunk-driving during daytime checks",
-   "blurb": "",
+   "headline": "Calcutta High Court directs DIG CID to probe into Rubel Sheikh’s encounter",
+   "blurb": "The court has highlighted that there is no document on record to substantiate the allegations over the manner of Rubel’s arrest and then being killed in a police firing. In such circumstances, a report is imperative, said the division bench of the court",
    "source": "The Hindu",
-   "ts": "2026-12-28T15:56:24+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/hyderabad-traffic-police-book-49-motorists-for-drunk-driving-during-daytime-checks/article71865896.ece"
+   "ts": "2026-12-28T21:18:22+00:00",
+   "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-directs-dig-cid-to-probe-into-rubel-sheikhs-encounter/article71865734.ece"
   },
   {
    "category": "AI",
