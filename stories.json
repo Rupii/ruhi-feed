@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:51:39+00:00",
+ "updated": "2026-12-31T16:16:25+00:00",
  "count": 58,
  "stories": [
   {
@@ -15,48 +15,48 @@
    "headline": "Here’s what happened in crypto today",
    "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "source": "Cointelegraph",
-   "ts": "2026-12-31T06:00:00+00:00",
+   "ts": "2026-12-31T14:10:18+00:00",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
-   "headline": "The Energy Report: Strategic Adaptability",
+   "headline": "Copper’s Tariff Rally: The Charts Knew Before the News",
    "blurb": "",
    "source": "Investing.com",
-   "ts": "2026-12-30T16:20:00+00:00",
-   "url": "https://www.investing.com/analysis/the-energy-report-strategic-adaptability-200694457"
+   "ts": "2026-12-31T15:45:00+00:00",
+   "url": "https://www.investing.com/analysis/coppers-tariff-rally-the-charts-knew-before-the-news-200694513"
   },
   {
    "category": "Geopolitics",
-   "headline": "Trump signs legislation to ban Chinese cars from US market",
-   "blurb": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "headline": "Why has the US banned Chinese cars?",
+   "blurb": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
    "source": "BBC",
-   "ts": "2026-12-31T07:20:23+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T15:16:36+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "blurb": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+   "headline": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "blurb": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
    "source": "BBC",
-   "ts": "2026-12-31T00:07:05+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T12:06:55+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Trump weighing resumption of major military strikes on Iran: Report",
-   "blurb": "President Trump is weighing on a new round of military strikes against Iran and administration officials have convened in the past week to discuss options, the New York Times reported. On Wednesday, Trump administration officials met at the president’s Mar-a-Lago residence in Florida to discuss options, the report said. Earlier this week, Vice President Vance and...",
+   "headline": "Iran warns US against renewed strikes as oil prices jump",
+   "blurb": "Iranian Foreign Minister Abbas Araghchi on Thursday warned the U.S. against renewing hostilities after The New York Times reported President Trump is considering fresh strikes, causing oil prices to jump. \"Our powerful armed forces are loaded and locked to confront any new aggression,\" Araghchi told reporters while at the site of the Shajareh Tayyebeh school in...",
    "source": "The Hill",
-   "ts": "2026-12-31T03:36:32+00:00",
-   "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
+   "ts": "2026-12-31T15:41:55+00:00",
+   "url": "https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-retaliation-oil-prices/"
   },
   {
    "category": "India Politics",
-   "headline": "Maharashtra FDA suspends licences of 39 food establishments; Burger King, Zepto, Blinkit outlets among those facing action in Mumbai",
-   "blurb": "The FDA conducted 115 inspections across Maharashtra, cancelled three licences or registrations, and seized food stock worth ₹16.59 lakh; 24 people were arrested in a crackdown on prohibited food products",
+   "headline": "CJP launches initiative for drought-hit farmers in Maharashtra, alleges data on farmers’ death manipulated",
+   "blurb": "With ‘Operation Annadata’, the CJP aims to provide rations to farmers facing food shortages, water tankers to villages facing water shortages, and raise funds to support the education of children from families where farmers have ended their lives",
    "source": "The Hindu",
-   "ts": "2026-12-31T07:32:40+00:00",
-   "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-39-food-establishments-burger-king-zepto-blinkit-outlets-among-those-facing-action-in-mumbai/article71875560.ece"
+   "ts": "2026-12-31T16:13:43+00:00",
+   "url": "https://www.thehindu.com/news/national/maharashtra/cjp-launches-initiative-for-drought-hit-farmers-in-maharashtra-alleges-data-on-farmers-death-manipulated/article71877256.ece"
   },
   {
    "category": "AI",
@@ -76,51 +76,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-   "blurb": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+   "headline": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+   "blurb": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
    "source": "Cointelegraph",
-   "ts": "2026-12-31T05:09:07+00:00",
-   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-31T12:40:29+00:00",
+   "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
-   "headline": "Gold’s Technical Outlook Points to a Potential Retest of April 2025 Lows",
+   "headline": "Will Billions in Fund Trades Boost Gold, Silver and Oil in January?",
    "blurb": "",
    "source": "Investing.com",
-   "ts": "2026-12-30T14:39:00+00:00",
-   "url": "https://www.investing.com/analysis/golds-technical-outlook-points-to-a-potential-retest-of-april-2025-lows-200694451"
+   "ts": "2026-12-31T15:10:00+00:00",
+   "url": "https://www.investing.com/analysis/will-billions-in-fund-trades-boost-gold-silver-and-oil-in-january-200694509"
   },
   {
    "category": "Geopolitics",
-   "headline": "New year ceasefire between Russia and Ukraine appears to be holding",
-   "blurb": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "blurb": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
    "source": "BBC",
-   "ts": "2026-12-31T06:49:42+00:00",
+   "ts": "2026-12-31T14:55:56+00:00",
    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "blurb": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "headline": "Household energy bills forecast to fall in spring - but by just 1%",
+   "blurb": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
    "source": "BBC",
-   "ts": "2026-12-30T16:27:31+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T09:21:59+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
-   "blurb": "A special committee of New Mexico lawmakers that was launched to investigate deceased convicted sex offender Jeffrey Epstein’s Zorro Ranch released a final report that revealed failures where people connected to the disgraced financier “chose to not recognize his conduct as trafficking and abuse.” The New Mexico Survivors’ Truth Commission released a final report of...",
+   "headline": "Trump levels 15 percent tariffs on refined copper imports",
+   "blurb": "The United States will impose a 15-percent tariff on refined copper imports in 2027, the White House announced Wednesday, adding that these tariffs will increase to 30 percent in 2028. Citing concerns about U.S. reliance on foreign copper refining industries, the White House release stated that offshoring refinement of domestic copper leaves the U.S. vulnerable...",
    "source": "The Hill",
-   "ts": "2026-12-31T01:07:16+00:00",
-   "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/"
+   "ts": "2026-12-31T15:37:32+00:00",
+   "url": "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/"
   },
   {
    "category": "India Politics",
-   "headline": "Villupuram police shoot murder accused in leg after attack on sub-inspector",
-   "blurb": "The incident occurred when Bharath, the sixth accused in the murder of Kaviarasan, was taken by a special team to Vettappur to recover a machete allegedly used in the murder.",
+   "headline": "Rahul Gandhi attempting to derail delimitation, says BJP",
+   "blurb": "BJP leader Sambit Patra said Narendra Modi ‘has resolved that women will get reservation’ and dismissed allegations levelled by Congress’s Rahul Gandhi",
    "source": "The Hindu",
-   "ts": "2026-12-31T07:32:25+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/villupuram-police-shoot-murder-accused-in-leg-after-attack-on-sub-inspector/article71875495.ece"
+   "ts": "2026-12-31T16:11:25+00:00",
+   "url": "https://www.thehindu.com/news/national/gandhi-family-cant-be-judge-of-constitutional-propriety-bjp-hits-back-at-rahul-over-delimitation-claims/article71876265.ece"
   },
   {
    "category": "AI",
@@ -140,43 +140,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-   "blurb": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+   "headline": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+   "blurb": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
    "source": "Cointelegraph",
-   "ts": "2026-12-31T02:14:05+00:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-31T12:30:00+00:00",
+   "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "blurb": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "headline": "California's Rose Parade postponed for first time ever over relentless storm",
+   "blurb": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
    "source": "BBC",
-   "ts": "2026-12-31T06:32:41+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T14:48:18+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "blurb": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "headline": "Bet365 boss gets £276m payout but profits fall",
+   "blurb": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
    "source": "BBC",
-   "ts": "2026-12-30T15:32:19+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T08:11:04+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
-   "blurb": "SpaceX and Tesla CEO Elon Musk slammed a report claiming his AI researchers used Anthropic’s models to train SpaceX’s Grok chatbot, saying he resolved the dispute and that the two companies maintain a “very positive” relationship. The New York Times reported Wednesday that SpaceX researchers had covertly used Anthropic, the owner of the Claude AI...",
+   "headline": "NSA identifies vulnerable cryptographic algorithms",
+   "blurb": "The National Security Agency (NSA) on Wednesday identified several traditional encryption algorithms that are at risk from new AI developments, after issuing a warning earlier this month for organizations to quickly update their systems. Four encryption algorithms are particularly vulnerable to recent mathematical discoveries by leading AI labs and should be transitioned on an \"accelerated...",
    "source": "The Hill",
-   "ts": "2026-12-31T00:05:56+00:00",
-   "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/"
+   "ts": "2026-12-31T15:00:02+00:00",
+   "url": "https://thehill.com/policy/technology/6309727-nsa-warns-ai-encryption-risks/"
   },
   {
    "category": "India Politics",
-   "headline": "Crime falls 12% in Kurnool district in 2026; murders rise by nearly 38%",
-   "blurb": "Cybercrime cases also go up, says SP Vikrant Patil, but crimes against women and road accidents fall",
+   "headline": "‘Haste’ shown by Centre in notifying Delimitation Commission dangerous, says Pinarayi",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-31T07:32:16+00:00",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/crime-falls-12-in-kurnool-district-in-2026-murders-rise-by-nearly-38/article71875666.ece"
+   "ts": "2026-12-31T16:07:47+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/haste-shown-by-centre-in-notifying-delimitation-commission-dangerous-says-pinarayi/article71876920.ece"
   },
   {
    "category": "AI",
@@ -196,43 +196,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "NSA names cryptographic algorithms at risk from AI advances",
-   "blurb": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
+   "headline": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "blurb": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
    "source": "Cointelegraph",
-   "ts": "2026-12-30T23:26:58+00:00",
-   "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-31T10:25:50+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-   "blurb": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+   "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "blurb": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
    "source": "BBC",
-   "ts": "2026-12-31T02:19:56+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T13:29:33+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Google says cutting-edge AI code stolen in Christmas hack",
-   "blurb": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "headline": "Trump signs legislation to ban Chinese cars from US market",
+   "blurb": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
    "source": "BBC",
-   "ts": "2026-12-30T10:47:35+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T07:20:23+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "DeSantis says 'the worst Democrat' would win over 'your favorite Republican' if presidential election held now",
-   "blurb": "Outgoing Florida Gov. Ron DeSantis (R) said the Republican brand is facing challenges at present but predicted that the Democrats could grow unpopular in the next two years before the 2028 presidential elections. “Pick your favorite Republican; pick the worst Democrat. … If the presidential election were today, with sentiment that's out there, the Democrats...",
+   "headline": "Before the ‘silver tsunami’ hits, Congress must rein in private equity in eldercare",
+   "blurb": "American seniors deserve better. So do American families.",
    "source": "The Hill",
-   "ts": "2026-12-30T23:40:13+00:00",
-   "url": "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/"
+   "ts": "2026-12-31T15:00:00+00:00",
+   "url": "https://thehill.com/opinion/congress-blog/6308467-congress-eldercare-reform-mandate/"
   },
   {
    "category": "India Politics",
-   "headline": "K. Thomas Oommen, veteran journalist and educator, dies",
-   "blurb": "Popularly known as KTO among generations of journalism students, he served as Dean of Asian College of Journalism and Dean of Indian Institute of Mass Communication, among several other key positions",
+   "headline": "Justice Sharma takes charge of Delimitation Commission; Congress calls exercise ‘pre-cooked’",
+   "blurb": "Leader of the Opposition Rahul Gandhi said Narendra Modi and Amit Shah ‘already have the Delimitation Commission’s report ready’ and CEC Gyanesh Kumar ‘will implement a roadmap designed to ensure a BJP win’",
    "source": "The Hindu",
-   "ts": "2026-12-31T07:26:42+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/k-thomas-oommen-veteran-journalist-and-educator-dies/article71871781.ece"
+   "ts": "2026-12-31T16:07:24+00:00",
+   "url": "https://www.thehindu.com/news/national/delimitation-commission-rahul-gandhi-slams-modi-shah-gyanesh-justice-sharma/article71875767.ece"
   },
   {
    "category": "AI",
@@ -252,14 +252,22 @@
   },
   {
    "category": "Crypto",
-   "headline": "Trump signs law banning war, death bets on US prediction markets: Report",
-   "blurb": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+   "headline": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "blurb": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
    "source": "Cointelegraph",
-   "ts": "2026-12-30T22:11:27+00:00",
-   "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-31T08:38:29+00:00",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
+   "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "blurb": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+   "source": "BBC",
+   "ts": "2026-12-31T12:33:17+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "category": "Macro",
    "headline": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
    "blurb": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
    "source": "BBC",
@@ -267,28 +275,20 @@
    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "category": "Macro",
-   "headline": "Young people have 'important part' in politics",
-   "blurb": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
-   "source": "BBC",
-   "ts": "2026-12-30T06:38:21+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "category": "US Politics",
-   "headline": "Trump vetoes BAAJA tweaks, Boebert water bill",
-   "blurb": "{beacon} Energy & Environment Energy & Environment The Big Story Trump vetoes Boebert water bill and permitting changes President Trump vetoed three bills Wednesday, including tweaks to a bipartisan permitting reform package and a measure that aimed to complete a Colorado water infrastructure project championed by former Rep. Lauren Boebert (R-Colo.). © Julia Demaree...",
+   "headline": "House Democrat: Republican's claim that Cuba poses threat 'absolutely ridiculous'",
+   "blurb": "Rep. Gregory Meeks (D-N.Y.), the incoming chair of the House Foreign Affairs Committee, slammed his Republican predecessor for saying that Cuba poses a threat to the U.S. and vowed oversight once he takes the gavel. In an interview on MS NOW, Meeks responded to Rep. Brian Mast (R-Fla)., the committee’s current chair, after he criticized...",
    "source": "The Hill",
-   "ts": "2026-12-30T23:28:22+00:00",
-   "url": "https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/"
+   "ts": "2026-12-31T14:49:35+00:00",
+   "url": "https://thehill.com/homenews/house/6309702-meeks-slams-mast-cuba/"
   },
   {
    "category": "India Politics",
-   "headline": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
-   "blurb": "Justice Sharma, who was born on November 30,1961 at Bhopal in Madhya Pradesh, brings wide experience on the Bench to the Delimitation Commission",
+   "headline": "Students advised to strike balance between academics, recreational activities",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-31T07:24:21+00:00",
-   "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece"
+   "ts": "2026-12-31T16:04:17+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/students-advised-to-strike-balance-between-academics-recreational-activities/article71876913.ece"
   },
   {
    "category": "AI",
@@ -308,43 +308,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Fed officials float larger rate hikes as inflation progress stalls",
-   "blurb": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+   "headline": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "blurb": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
    "source": "Cointelegraph",
-   "ts": "2026-12-30T21:46:13+00:00",
-   "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-31T05:09:07+00:00",
+   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "blurb": "The latest attacks have drawn condemnation from countries around the world.",
+   "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "blurb": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
    "source": "BBC",
-   "ts": "2026-12-31T01:16:09+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T11:08:35+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "India's biggest corporate feuds that went public in 2026",
-   "blurb": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+   "headline": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+   "blurb": "Questions are being raised about Britain's energy security and the system's increasing cost.",
    "source": "BBC",
-   "ts": "2026-12-30T01:40:10+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T00:07:05+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Days later, Trump formally informs Congress of Cuba strikes",
-   "blurb": "{beacon} Defense &National Security Defense &National Security The Big Story Days later, Trump formally informs Congress of Cuba strikes Days after President Trump ordered a U.S. military strike of Cuban facilities he claimed were used to develop and store drones, the commander-in-chief has formally informed Congress. © AP Photo/Alex Brandon Trump in a letter...",
+   "headline": "Watch live: NCPC weighs Trump’s DC projects in final meeting of 2026",
+   "blurb": "The National Capital Planning Commission (NCPC) will convene Thursday for a special New Year’s Eve meeting to consider several of President Trump’s plans to reshape the nation’s capital. On the agenda are proposals to overhaul East Potomac Park’s public golf courses, redevelop the Tidal Basin and build a promenade connecting the Lincoln Memorial to Arlington,...",
    "source": "The Hill",
-   "ts": "2026-12-30T23:16:10+00:00",
-   "url": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/"
+   "ts": "2026-12-31T14:47:05+00:00",
+   "url": "https://thehill.com/homenews/administration/6309699-watch-live-national-capital-planning-commission-new-years-eve-meeting-donald-trump-dc-projects/"
   },
   {
    "category": "India Politics",
-   "headline": "2.5 crore books, AI-recreated Chief Ministers to feature in Keralam Assembly literary fest",
-   "blurb": "LiL Fest 2027, formerly known as Kerala Legislative International Book Festival (KLIBF), to held from January 7 to January 13",
+   "headline": "Former Principal of Keralam school gets 11 years of jail for sexual assault of student",
+   "blurb": "V.V. Pradeep Kumar, 49, from Vadakkenchery has been imposed a fine of ₹60,000",
    "source": "The Hindu",
-   "ts": "2026-12-31T07:21:27+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/25-crore-books-ai-recreated-chief-ministers-to-feature-in-keralam-assembly-literary-fest/article71875706.ece"
+   "ts": "2026-12-31T16:02:21+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/former-principal-of-keralam-school-gets-11-years-of-jail-for-sexual-assault-of-student/article71877346.ece"
   },
   {
    "category": "AI",
@@ -364,43 +364,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-   "blurb": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
+   "headline": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "blurb": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
    "source": "Cointelegraph",
-   "ts": "2026-12-30T20:04:25+00:00",
-   "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-31T02:14:05+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "The 'quiet' Indian films that made a mark in 2026",
-   "blurb": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+   "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "blurb": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
    "source": "BBC",
-   "ts": "2026-12-30T23:17:53+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T10:52:37+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "The end of the world? Why some experts are worried - and others aren't",
-   "blurb": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+   "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "blurb": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
    "source": "BBC",
-   "ts": "2026-12-30T01:03:49+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-30T16:27:31+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Trump reinstates Minnesota mining leases canceled by Biden",
-   "blurb": "The Trump administration reinstated two leases Wednesday to mine in Superior National Forest in Minnesota that were canceled by the Biden administration. The leases, which the first Trump administration renewed for the company Twin Metals Minnesota in 2019, are contentious, as environmental advocates and Democrats have raised concerns about the proximity of potential mining to...",
+   "headline": "Senate Democrat: 'It's always the Epstein files and we attack'",
+   "blurb": "Sen. John Hickenlooper (D-Colo.) on Wednesday suggested President Trump directs U.S. forces to launch attacks somewhere across the globe anytime the government's files on the convicted sex offender Jeffrey Epstein make headlines. Hickenlooper told CNN's Elex Michaelson that when new information about the disgraced financier dropped last year following the passage of the original Epstein...",
    "source": "The Hill",
-   "ts": "2026-12-30T23:07:42+00:00",
-   "url": "https://thehill.com/policy/energy-environment/6309038-minnesota-mining-leases-superior-national-forest-boundary-waters-twin-metals/"
+   "ts": "2026-12-31T14:24:45+00:00",
+   "url": "https://thehill.com/homenews/senate/6309453-john-hickenlooper-senate-democrats-epstein-files-trump-administration-cuba-strikes/"
   },
   {
    "category": "India Politics",
-   "headline": "TGT-PGT row: Rahul accuses Uttar Pradesh government of ruining students' future; Akhilesh says youth disillusioned",
-   "blurb": "Candidates are protesting in Prayagraj alleging AI-generated and out-of-syllabus questions in the December tests, demanding their cancellation and fresh exams",
+   "headline": "SECI proposes ₹5,000-crore renewable energy project in Bhadradri Kothagudem district",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-31T07:21:20+00:00",
-   "url": "https://www.thehindu.com/news/national/uttar-pradesh/tgt-pgt-row-rahul-accuses-uttar-pradesh-government-of-ruining-students-future-akhilesh-says-youth-disillusioned/article71875375.ece"
+   "ts": "2026-12-31T16:01:26+00:00",
+   "url": "https://www.thehindu.com/news/national/telangana/seci-proposes-5000-crore-renewable-energy-project-in-bhadradri-kothagudem-district/article71877347.ece"
   },
   {
    "category": "AI",
@@ -420,43 +420,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-   "blurb": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
+   "headline": "NSA names cryptographic algorithms at risk from AI advances",
+   "blurb": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
    "source": "Cointelegraph",
-   "ts": "2026-12-30T19:38:27+00:00",
-   "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-30T23:26:58+00:00",
+   "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Watch: On the ground in Cuba after US strikes",
-   "blurb": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+   "headline": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+   "blurb": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
    "source": "BBC",
-   "ts": "2026-12-30T19:59:03+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T10:26:02+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Discount retailer Poundstretcher on brink of administration",
-   "blurb": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "blurb": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
    "source": "BBC",
-   "ts": "2026-12-29T16:18:28+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-30T15:32:19+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Khanna calls out lack of 'anti-war voices' in Senate committee assignments",
-   "blurb": "Rep. Ro Khanna (D-Calif.) took to the social platform X early Wednesday to call for increased representation of “real anti-war voices” on Senate committees that have oversight of military and intelligence matters. “None of the incoming Senators who called out the genocide in Gaza (@AbdulElSayed, @peggyflanagan, or @TroyJackson207) were appointed to the Foreign Affairs [Foreign...",
+   "headline": "Former Trump staffer: Vance needs to weigh in on Cuba strikes or resign",
+   "blurb": "Former Trump campaign staffer Caroline Sunshine blasted Vice President Vance for his notable silence about the U.S. strikes on Cuba, demanding that he should either come out in support of the operation or resign from the administration. “Alright, so President Trump struck Cuba, and where’s JD Vance? We haven’t heard from him,” Sunshine, who was...",
    "source": "The Hill",
-   "ts": "2026-12-30T23:01:22+00:00",
-   "url": "https://thehill.com/the-120/6308999-khanna-calls-antiwar-committee-seats/"
+   "ts": "2026-12-31T14:04:15+00:00",
+   "url": "https://thehill.com/homenews/administration/6309476-caroline-sunshine-jd-vance-cuba-strikes-silence/"
   },
   {
    "category": "India Politics",
-   "headline": "TVK flag colours on government hospital toilet block repainted at Tirukkoyilur after controversy",
-   "blurb": "The block was later repainted in blue and white. Kallakurichi Collector J.E. Padmaja said an enquiry has been ordered.",
+   "headline": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2026-12-31T07:12:28+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-flag-colours-on-public-toilet-block-repainted-at-tirukkoyilur-govt-hospital-after-controversy/article71875408.ece"
+   "ts": "2026-12-31T15:57:53+00:00",
+   "url": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece"
   },
   {
    "category": "AI",
