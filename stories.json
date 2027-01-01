@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:32:46+00:00",
+ "updated": "2027-01-01T20:47:03+00:00",
  "count": 58,
  "stories": [
   {
@@ -12,11 +12,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-   "blurb": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+   "headline": "Where crypto’s biggest predictions went wrong in 2026",
+   "blurb": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
    "source": "Cointelegraph",
-   "ts": "2027-01-01T12:20:41+00:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2027-01-01T17:13:39+00:00",
+   "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -28,11 +28,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-   "blurb": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+   "headline": "Truck explosion in New York City injures eight people",
+   "blurb": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
    "source": "BBC",
-   "ts": "2027-01-01T12:16:53+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T20:38:39+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -44,27 +44,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Trump faces lame-duck reality while eyeing bipartisan opportunities",
-   "blurb": "President Trump is facing down the new reality of a lame-duck presidency with Democrats holding majorities in the House and the Senate, posing the biggest challenge to his relevance yet as he seeks to cement his legacy. On top of Democrats being in control of both chambers, Trump may encounter congressional Republicans who could be...",
+   "headline": "China threatens countermeasures after Trump signs car import ban",
+   "blurb": "China on Friday threatened to take countermeasures against a new U.S. law banning the import, manufacture and sale of Chinese cars for 15 years. A spokesperson for Beijing's commerce ministry slammed the new measure as an example of unilateralism and protectionism, arguing it violates the fundamental principes of the World Trade Organization. China plans to...",
    "source": "The Hill",
-   "ts": "2027-01-01T11:00:00+00:00",
-   "url": "https://thehill.com/homenews/6300558-trump-lame-duck-presidency-challenges/"
+   "ts": "2027-01-01T20:08:26+00:00",
+   "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/"
   },
   {
    "category": "India Politics",
-   "headline": "Teen girl from Uttar Pradesh with speech disability sexually assaulted by unidentified men in Thanjavur",
-   "blurb": "Thanjavur police detain two persons for questioning",
+   "headline": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+   "blurb": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
    "source": "The Hindu",
-   "ts": "2027-01-01T12:26:57+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/teen-girl-from-uttar-pradesh-with-speech-disability-sexually-assaulted-by-unidentified-men-in-thanjavur/article71879898.ece"
+   "ts": "2027-01-01T20:23:28+00:00",
+   "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece"
   },
   {
    "category": "AI",
-   "headline": "2026’s biggest power play",
-   "blurb": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+   "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "blurb": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
    "source": "The Verge",
-   "ts": "2026-12-31T22:50:12+00:00",
-   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+   "ts": "2027-01-01T16:56:47+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
   },
   {
    "category": "Equities",
@@ -76,11 +76,11 @@
   },
   {
    "category": "Crypto",
-   "headline": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-   "blurb": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+   "headline": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "blurb": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
    "source": "Cointelegraph",
-   "ts": "2027-01-01T11:43:13+00:00",
-   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2027-01-01T16:14:13+00:00",
+   "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Gold",
@@ -92,11 +92,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "blurb": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+   "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "blurb": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
    "source": "BBC",
-   "ts": "2027-01-01T11:53:42+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T20:09:27+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -108,27 +108,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Gen Z is skeptical of Trump’s wars. Cuba is no exception",
-   "blurb": "Rep. Maxwell Frost (D-Fla.), the son of a Cuban immigrant, isn’t surprised that Generation Z largely disapproves of the Trump administration’s Monday strikes on a Cuban military facility and naval shipyard. “Young Americans are seeing the state of the economy, the state of the country, and they're asking themselves, ‘Why are we spending more and...",
+   "headline": "Rose Bowl game postponed due to Southern California storm",
+   "blurb": "The decision comes after significant rainfall and flooding overnight and Friday morning, with another band of storms expected to move through the area in the afternoon.",
    "source": "The Hill",
-   "ts": "2027-01-01T11:00:00+00:00",
-   "url": "https://thehill.com/homenews/house/6310861-gen-z-is-skeptical-trumps-wars-cuba-maxwell-frost/"
+   "ts": "2027-01-01T19:27:25+00:00",
+   "url": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/"
   },
   {
    "category": "India Politics",
-   "headline": "Opposition leaders flay T.N. government over sexual assault of minor girl with disabilities in Thanjavur",
-   "blurb": "Udhayanidhi Stalin questioned the effectiveness of the Singappen Special Force formed by the TVK-led government, describing it as merely a “Sincere Reels” force",
+   "headline": "Two teenagers drown during New Year sea outing in Kollam",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2027-01-01T12:26:43+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/opposition-leaders-flay-tn-government-over-sexual-assault-of-minor-girl-with-disabilities-in-thanjavur/article71879707.ece"
+   "ts": "2027-01-01T20:15:34+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/two-teenagers-drown-during-new-year-sea-outing-in-kollam/article71881314.ece"
   },
   {
    "category": "AI",
-   "headline": "Claude’s office suite is a logical step toward workplace slopification",
-   "blurb": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+   "headline": "2026’s biggest power play",
+   "blurb": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
    "source": "The Verge",
-   "ts": "2026-12-30T16:07:27+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+   "ts": "2026-12-31T22:50:12+00:00",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
   },
   {
    "category": "Equities",
@@ -140,19 +140,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-   "blurb": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+   "headline": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "blurb": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
    "source": "Cointelegraph",
-   "ts": "2026-12-31T18:00:00+00:00",
-   "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2027-01-01T13:33:03+00:00",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "In pictures: World rings in new year with spectacular celebrations",
-   "blurb": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+   "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "blurb": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
    "source": "BBC",
-   "ts": "2027-01-01T11:47:07+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T19:52:32+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -164,27 +164,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "5 moments that defined Washington's relationship with AI in 2026",
-   "blurb": "AI took Washington by storm over the past year, leaving federal officials scrambling to figure out how to rein in the technology that sparked waves of panic as its powerful new capabilities came into focus. It marked a rollercoaster year for the industry, which left 2025 riding high on sweeping new investments in AI infrastructure and a friendly administration backing up...",
+   "headline": "UK pulls embassy staff from Iran amid tensions",
+   "blurb": "The United Kingdom has pulled embassy staff from Iran because of the \"security situation,\" amid growing concerns about a potential new wave of strikes by the U.S. \"Our embassy continues to operate remotely,\" according to a notice published Friday. \"We continue to advise against all travel to Iran.\" The U.K.'s Foreign, Commonwealth and Development Office...",
    "source": "The Hill",
-   "ts": "2027-01-01T11:00:00+00:00",
-   "url": "https://thehill.com/policy/technology/6309650-ai-moments-defined-2026/"
+   "ts": "2027-01-01T19:17:50+00:00",
+   "url": "https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/"
   },
   {
    "category": "India Politics",
-   "headline": "After Madurai prison riots, 26 inmates transferred to jails across Tamil Nadu",
-   "blurb": "Two criminal cases registered against prisoners for attempt to murder, bid to escape",
+   "headline": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2027-01-01T12:22:04+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/madurai-prison-riots-26-prisoners-transferred-to-jails-across-tamil-nadu/article71879835.ece"
+   "ts": "2027-01-01T20:01:06+00:00",
+   "url": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece"
   },
   {
    "category": "AI",
-   "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
-   "blurb": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+   "headline": "Claude’s office suite is a logical step toward workplace slopification",
+   "blurb": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
    "source": "The Verge",
-   "ts": "2026-12-30T14:28:47+00:00",
-   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+   "ts": "2026-12-30T16:07:27+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
   },
   {
    "category": "Equities",
@@ -196,19 +196,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-   "blurb": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+   "headline": "Here’s what happened in crypto today",
+   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
    "source": "Cointelegraph",
-   "ts": "2026-12-31T17:32:01+00:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2027-01-01T13:31:03+00:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-   "blurb": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "blurb": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
    "source": "BBC",
-   "ts": "2027-01-01T11:03:29+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T19:10:11+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -220,27 +220,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "How a Trump appointee is trying to keep power over DC projects",
-   "blurb": "National Capital Planning Commission (NCPC) Chair Mark Paoletta surprised the rest of the board Thursday with a proposal that would allow President Trump’s allies to maintain power even after Democrats take control of Congress on Sunday. The meeting was already extraordinary, scheduled outside the usual calendar in a final push to approve four of Trump’s...",
+   "headline": "Multiple people hurt after vehicle explodes in New York City: FDNY",
+   "blurb": "At least eight people are injured after a vehicle exploded in the East Village on New Year's Day.",
    "source": "The Hill",
-   "ts": "2027-01-01T11:00:00+00:00",
-   "url": "https://thehill.com/homenews/administration/6311140-ncpc-trump-allies-power-proposal/"
+   "ts": "2027-01-01T18:59:03+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/"
   },
   {
    "category": "India Politics",
-   "headline": "J&K avalanche LIVE updates: Army team finds another avalanche-hit village in Gurez, 13 bodies found",
-   "blurb": "Government and Army didn’t know about avalanches for three days, says CM Abdullah",
+   "headline": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2027-01-01T12:20:23+00:00",
-   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+   "ts": "2027-01-01T19:26:00+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece"
   },
   {
    "category": "AI",
-   "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
-   "blurb": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+   "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "blurb": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
    "source": "The Verge",
-   "ts": "2026-12-30T11:00:48+00:00",
-   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+   "ts": "2026-12-30T14:28:47+00:00",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
   },
   {
    "category": "Equities",
@@ -252,19 +252,19 @@
   },
   {
    "category": "Crypto",
-   "headline": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-   "blurb": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+   "headline": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "blurb": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
    "source": "Cointelegraph",
-   "ts": "2026-12-31T16:59:29+00:00",
-   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2027-01-01T12:20:41+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "blurb": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+   "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "blurb": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
    "source": "BBC",
-   "ts": "2027-01-01T10:41:37+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T18:18:02+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -276,27 +276,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
-   "blurb": "President Trump said Thursday night there was “nothing imminent” planned for renewed military strikes against Iran but warned the country was \"misbehaving.\" “They’re misbehaving. They’re really misbehaving. Nothing imminent, but Iran is misbehaving,” Trump told NewsNation's Hannah Brandt, who asked if the Islamic Republic should expect more strikes. “Well, I wouldn’t tell you I was...",
+   "headline": "El-Sayed hails new Michigan governor in appearance at inauguration",
+   "blurb": "Sen.-elect Abdul El-Sayed (D-Mich.) touted new Michigan Gov. Jocelyn Benson (D) at her inauguration Friday, praising her eight-year tenure as the Wolverine State's secretary of state. \"She was called to serve in a moment of crisis for our democracy, when the nature of our elections ourselves were challenged from the highest office in the land,\"...",
    "source": "The Hill",
-   "ts": "2027-01-01T03:48:24+00:00",
-   "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
+   "ts": "2027-01-01T18:36:45+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6311855-el-sayed-benson-michigan-governor-inauguration/"
   },
   {
    "category": "India Politics",
-   "headline": "APCR moves Telangana Human Rights Commission over MEEM TV journalist’s arrest",
-   "blurb": "MBT leader Amjed Ullah Khan alleges that Hyderabad City Police, under the A. Revanth Reddy government, was attempting to silence critics of the AIMIM",
+   "headline": "Two held in Tirupattur for possession of ganja",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2027-01-01T12:14:31+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/apcr-moves-telangana-human-rights-commission-over-meem-tv-journalists-arrest/article71879943.ece"
+   "ts": "2027-01-01T19:25:35+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/two-held-in-tirupattur-for-possession-of-ganja/article71880258.ece"
   },
   {
    "category": "AI",
-   "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "blurb": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+   "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "blurb": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
    "source": "The Verge",
-   "ts": "2026-12-29T23:02:50+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+   "ts": "2026-12-30T11:00:48+00:00",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
   },
   {
    "category": "Equities",
@@ -308,51 +308,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Here’s what happened in crypto today",
-   "blurb": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "headline": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "blurb": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
    "source": "Cointelegraph",
-   "ts": "2026-12-31T14:10:18+00:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2027-01-01T11:43:13+00:00",
+   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "blurb": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+   "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "blurb": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
    "source": "BBC",
-   "ts": "2027-01-01T06:13:43+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T17:37:50+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Why has the US banned Chinese cars?",
-   "blurb": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+   "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "blurb": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
    "source": "BBC",
-   "ts": "2026-12-31T15:16:36+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T04:10:27+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Carlson's claim Trump watches 'graphic war pornography' draws president's ire",
-   "blurb": "Conservative commentator Tucker Carlson’s recent claims that Defense Secretary Pete Hegseth ordered White House aide Natalie Harp to show President Trump “graphic war pornography” drew a sharp rebuke from the commander in chief Thursday. “Since February of 2025, when the US military struck targets in northern Somalia, Hegseth has used Trump’s assistant Natalie Harp to...",
+   "headline": "Mamdani introduces new cats, Lovey and Dovey",
+   "blurb": "New York City Mayor Zohran Mamdani (D) on Friday introduced two new cats living with him and New York City first lady Rama Duwaji, Lovey and Dovey. \"Happy New Year from the newest residents of Gracie—Lovey and Dovey. Thank you to @NYCACC for the best cats we could ever ask for,\" Mamdani wrote on the...",
    "source": "The Hill",
-   "ts": "2027-01-01T01:35:29+00:00",
-   "url": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/"
+   "ts": "2027-01-01T18:10:31+00:00",
+   "url": "https://thehill.com/blogs/in-the-know/6311762-mamdani-adopts-acc-cats/"
   },
   {
    "category": "India Politics",
-   "headline": "‘We don’t know if they are alive or dead’: Families of Indians stuck in Russian military service protest at Delhi’s Ramlila Maidan",
-   "blurb": "At least 43 families from across the country seek answers about loved ones allegedly lured by agents with promises of civilian jobs but pushed into Russian military service; many have been out of contact for months.",
+   "headline": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+   "blurb": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
    "source": "The Hindu",
-   "ts": "2027-01-01T12:10:15+00:00",
-   "url": "https://www.thehindu.com/news/cities/Delhi/families-of-indians-trapped-in-russian-military-service-protest-at-ramlila-maidan-seek-safe-return-of-loved-ones/article71879187.ece"
+   "ts": "2027-01-01T19:24:35+00:00",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece"
   },
   {
    "category": "AI",
-   "headline": "A guide to Congress’ big plans for Big Tech",
-   "blurb": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+   "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "blurb": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
    "source": "The Verge",
-   "ts": "2026-12-29T14:17:59+00:00",
-   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+   "ts": "2026-12-29T23:02:50+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
   },
   {
    "category": "Equities",
@@ -364,43 +364,43 @@
   },
   {
    "category": "Crypto",
-   "headline": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-   "blurb": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+   "headline": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+   "blurb": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
    "source": "Cointelegraph",
-   "ts": "2026-12-31T12:40:29+00:00",
-   "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-31T18:00:00+00:00",
+   "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "blurb": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "headline": "Inside Havana shipyard targeted by US strikes",
+   "blurb": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
    "source": "BBC",
-   "ts": "2027-01-01T04:10:27+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T17:12:38+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-   "blurb": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+   "headline": "Why has the US banned Chinese cars?",
+   "blurb": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
    "source": "BBC",
-   "ts": "2026-12-31T12:06:55+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T15:16:36+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Cuban drones could reach Mar-a-Lago, Trump says",
-   "blurb": "{beacon} {beacon} Defense &National Security Defense &National Security The Big Story Trump says Israeli intelligence warned Cuban drones could reach Mar-a-Lago President Trump said Thursday he was briefed on Israeli intelligence that Cuba’s drones could target his Mar-a-Lago home in Florida. © Jacquelyn Martin, Associated Press “It’s not dangerous as long as we know...",
+   "headline": "Cuba started drone development as early as 2022, intel officials tell lawmakers",
+   "blurb": "Cuba began domestically producing drones as early as 2022 and has likely been testing some unmanned systems for more than a year, top intelligence officials told lawmakers Thursday. The island nation has tested and developed unmanned surface vessels, unmanned underwater vehicles and unmanned aerial vehicles, including \"some that can be modified for one-way attack,\" the...",
    "source": "The Hill",
-   "ts": "2027-01-01T01:09:13+00:00",
-   "url": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/"
+   "ts": "2027-01-01T17:58:55+00:00",
+   "url": "https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/"
   },
   {
    "category": "India Politics",
-   "headline": "Seven Andhra engineers, engineering students die in two road accidents on New Year’s Day",
-   "blurb": "Four B.Tech students were killed in Nandyal district and three software engineers near Tirupati",
+   "headline": "Vellore Corporation demolishes encroachments at new bus terminus",
+   "blurb": "",
    "source": "The Hindu",
-   "ts": "2027-01-01T12:09:49+00:00",
-   "url": "https://www.thehindu.com/news/national/andhra-pradesh/seven-andhra-engineers-engineering-students-die-in-two-road-accidents-on-new-years-day/article71879976.ece"
+   "ts": "2027-01-01T19:24:14+00:00",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/vellore-corporation-demolishes-encroachments-at-new-bus-terminus/article71880263.ece"
   },
   {
    "category": "AI",
@@ -420,51 +420,51 @@
   },
   {
    "category": "Crypto",
-   "headline": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-   "blurb": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+   "headline": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "blurb": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
    "source": "Cointelegraph",
-   "ts": "2026-12-31T12:30:00+00:00",
-   "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "ts": "2026-12-31T17:32:01+00:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "category": "Geopolitics",
-   "headline": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "blurb": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+   "headline": "Powerful storm threatens second tornado near Los Angeles",
+   "blurb": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
    "source": "BBC",
-   "ts": "2027-01-01T02:52:11+00:00",
+   "ts": "2027-01-01T16:37:30+00:00",
    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
-   "headline": "Household energy bills forecast to fall in spring - but by just 1%",
-   "blurb": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+   "headline": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "blurb": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
    "source": "BBC",
-   "ts": "2026-12-31T09:21:59+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+   "ts": "2026-12-31T12:06:55+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "US Politics",
-   "headline": "Trump directs officials to use anti-communist law against those 'involved' with Cuban regime",
-   "blurb": "President Trump is directing officials to use the Communist Control Act of 1954, an anti-communist law, against those believed to be “involved” with the current regime in Cuba following his administration’s strike this week on the island nation. The memo, released Thursday, ordered Attorney General Todd Blanche to determine potential “persons and organizations involved with...",
+   "headline": "Woman filmed harassing California train passenger fired by employer",
+   "blurb": "\"Nobody should be treated like that,\" the man who was targeted said. \"No matter your age, your occupation, where you are from, or what language you speak.\"",
    "source": "The Hill",
-   "ts": "2027-01-01T00:33:32+00:00",
-   "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/"
+   "ts": "2027-01-01T17:52:26+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6311778-woman-fired-caltrain-racist-harassment/"
   },
   {
    "category": "India Politics",
-   "headline": "Kerala State Electricity Board creates dedicated team for speedy BESS development",
-   "blurb": "The decision comes at a time when the KSEB has commissioned one large BESS unit, at Mulleria in Kasaragod, and is hoping to have four more ready by March this year for the summer months",
+   "headline": "Telangana High Court sets norms for AI usage in administration",
+   "blurb": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and without independent verification and application of mind cannot be permitted; lays down protocols to be followed by the authorities in the use of AI",
    "source": "The Hindu",
-   "ts": "2027-01-01T12:09:47+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/kerala-state-electricity-board-creates-dedicated-team-for-speedy-bess-development/article71880047.ece"
+   "ts": "2027-01-01T19:22:55+00:00",
+   "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece"
   },
   {
    "category": "AI",
-   "headline": "Anthropic removes Claude feature that silently scanned your devices",
-   "blurb": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+   "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "blurb": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
    "source": "The Verge",
-   "ts": "2026-12-29T11:11:29+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+   "ts": "2026-12-28T19:59:20+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
   }
  ]
 }
