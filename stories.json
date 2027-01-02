@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:47:03+00:00",
+ "updated": "2027-01-02T01:54:51+00:00",
  "count": 58,
  "stories": [
   {
@@ -28,11 +28,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Truck explosion in New York City injures eight people",
-   "blurb": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "blurb": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
    "source": "BBC",
-   "ts": "2027-01-01T20:38:39+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T23:42:46+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -44,27 +44,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "China threatens countermeasures after Trump signs car import ban",
-   "blurb": "China on Friday threatened to take countermeasures against a new U.S. law banning the import, manufacture and sale of Chinese cars for 15 years. A spokesperson for Beijing's commerce ministry slammed the new measure as an example of unilateralism and protectionism, arguing it violates the fundamental principes of the World Trade Organization. China plans to...",
+   "headline": "House Democrats to introduce Trump impeachment articles Sunday over Iran strikes",
+   "blurb": "Rep. Ro Khanna (D-Calif.) announced he's working with a fellow California Democrat, Rep.-elect Angela Gonzales-Torres, to introduce articles of impeachment against President Trump in light of the Friday resumption of U.S. military strikes against Iran. Khanna said the incoming Democratic lawmaker will introduce this measure at the beginning of the 120th Congress on Sunday. “Trump...",
    "source": "The Hill",
-   "ts": "2027-01-01T20:08:26+00:00",
-   "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/"
+   "ts": "2027-01-02T01:25:25+00:00",
+   "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/"
   },
   {
    "category": "India Politics",
-   "headline": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
-   "blurb": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
+   "headline": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+   "blurb": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
    "source": "The Hindu",
-   "ts": "2027-01-01T20:23:28+00:00",
-   "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece"
+   "ts": "2027-01-01T22:07:16+00:00",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece"
   },
   {
    "category": "AI",
-   "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-   "blurb": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+   "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "blurb": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
    "source": "The Verge",
-   "ts": "2027-01-01T16:56:47+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+   "ts": "2027-01-01T21:55:18+00:00",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
   },
   {
    "category": "Equities",
@@ -92,10 +92,10 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
    "blurb": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
    "source": "BBC",
-   "ts": "2027-01-01T20:09:27+00:00",
+   "ts": "2027-01-01T22:20:53+00:00",
    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
   },
   {
@@ -108,27 +108,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "Rose Bowl game postponed due to Southern California storm",
-   "blurb": "The decision comes after significant rainfall and flooding overnight and Friday morning, with another band of storms expected to move through the area in the afternoon.",
+   "headline": "Live updates: Trump announces US-Israeli strikes against Iran; Democrats vow quick action against war",
+   "blurb": "The U.S. and Israel launched strikes against Iran on Friday, a resumption of major combat operations. Explosions were heard in the capital, Tehran, and across the Islamic republic. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in...",
    "source": "The Hill",
-   "ts": "2027-01-01T19:27:25+00:00",
-   "url": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/"
+   "ts": "2027-01-02T01:11:29+00:00",
+   "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/"
   },
   {
    "category": "India Politics",
-   "headline": "Two teenagers drown during New Year sea outing in Kollam",
-   "blurb": "",
+   "headline": "Karnataka gets new Chief Justice",
+   "blurb": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
    "source": "The Hindu",
-   "ts": "2027-01-01T20:15:34+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/two-teenagers-drown-during-new-year-sea-outing-in-kollam/article71881314.ece"
+   "ts": "2027-01-01T22:02:19+00:00",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece"
   },
   {
    "category": "AI",
-   "headline": "2026’s biggest power play",
-   "blurb": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+   "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "blurb": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
    "source": "The Verge",
-   "ts": "2026-12-31T22:50:12+00:00",
-   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+   "ts": "2027-01-01T16:56:47+00:00",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
   },
   {
    "category": "Equities",
@@ -148,11 +148,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-   "blurb": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "headline": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "blurb": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
    "source": "BBC",
-   "ts": "2027-01-01T19:52:32+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T21:48:47+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -164,27 +164,27 @@
   },
   {
    "category": "US Politics",
-   "headline": "UK pulls embassy staff from Iran amid tensions",
-   "blurb": "The United Kingdom has pulled embassy staff from Iran because of the \"security situation,\" amid growing concerns about a potential new wave of strikes by the U.S. \"Our embassy continues to operate remotely,\" according to a notice published Friday. \"We continue to advise against all travel to Iran.\" The U.K.'s Foreign, Commonwealth and Development Office...",
+   "headline": "Jeffries, Schumer vow to end 'reckless' war after renewed Iran strikes",
+   "blurb": "The incoming Democratic leaders of the 120th Congress swiftly decried the U.S.’s New Year’s Day attacks on Iran and vowed to use their upcoming legislative majority to curtail these military operations. Speaker-designate Hakeem Jeffries (D-N.Y.) said the House will vote to advance a war powers resolution to urge the end of these “reckless and costly”...",
    "source": "The Hill",
-   "ts": "2027-01-01T19:17:50+00:00",
-   "url": "https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran/"
+   "ts": "2027-01-02T00:41:18+00:00",
+   "url": "https://thehill.com/the-120/6312272-schumer-jeffries-slam-iran-strikes/"
   },
   {
    "category": "India Politics",
-   "headline": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
-   "blurb": "",
+   "headline": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+   "blurb": "Rescue operations had to be halted as darkness set in and bad weather continued",
    "source": "The Hindu",
-   "ts": "2027-01-01T20:01:06+00:00",
-   "url": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece"
+   "ts": "2027-01-01T21:22:17+00:00",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
   },
   {
    "category": "AI",
-   "headline": "Claude’s office suite is a logical step toward workplace slopification",
-   "blurb": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+   "headline": "2026’s biggest power play",
+   "blurb": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
    "source": "The Verge",
-   "ts": "2026-12-30T16:07:27+00:00",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+   "ts": "2026-12-31T22:50:12+00:00",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
   },
   {
    "category": "Equities",
@@ -204,11 +204,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "blurb": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "headline": "Truck explosion in New York City injures eight people",
+   "blurb": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
    "source": "BBC",
-   "ts": "2027-01-01T19:10:11+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T20:38:39+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -220,19 +220,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "Multiple people hurt after vehicle explodes in New York City: FDNY",
-   "blurb": "At least eight people are injured after a vehicle exploded in the East Village on New Year's Day.",
+   "headline": "Five Democratic governors call for checks on AI development in op-ed",
+   "blurb": "Five Democratic governors are calling for stronger guardrails on AI, arguing states must step up if Washington doesn't. Govs. Mikie Sherrill (N.J.), Josh Shapiro (Pa.), Matt Meyer (Del.), Abigail Spanberger (Va.) and Wes Moore (Md.) said in a Washington Post opinion piece published earlier this week the country \"can’t afford to let AI development go...",
    "source": "The Hill",
-   "ts": "2027-01-01T18:59:03+00:00",
-   "url": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/"
+   "ts": "2027-01-01T23:28:50+00:00",
+   "url": "https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails/"
   },
   {
    "category": "India Politics",
-   "headline": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
-   "blurb": "",
+   "headline": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+   "blurb": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
    "source": "The Hindu",
-   "ts": "2027-01-01T19:26:00+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece"
+   "ts": "2027-01-01T21:21:52+00:00",
+   "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece"
   },
   {
    "category": "AI",
@@ -260,11 +260,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
-   "blurb": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "blurb": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
    "source": "BBC",
-   "ts": "2027-01-01T18:18:02+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T19:52:32+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -276,19 +276,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "El-Sayed hails new Michigan governor in appearance at inauguration",
-   "blurb": "Sen.-elect Abdul El-Sayed (D-Mich.) touted new Michigan Gov. Jocelyn Benson (D) at her inauguration Friday, praising her eight-year tenure as the Wolverine State's secretary of state. \"She was called to serve in a moment of crisis for our democracy, when the nature of our elections ourselves were challenged from the highest office in the land,\"...",
+   "headline": "US resumes major attacks against Iran",
+   "blurb": "The United States resumed major combat operations against Iran on Friday, with explosions reported across the country, including in the capital Tehran. The salvo is the first in what will be continued U.S.-Israeli strikes against Iran, according to two sources familiar with the matter, who spoke on condition of anonymity. “This evening, the United States...",
    "source": "The Hill",
-   "ts": "2027-01-01T18:36:45+00:00",
-   "url": "https://thehill.com/homenews/state-watch/6311855-el-sayed-benson-michigan-governor-inauguration/"
+   "ts": "2027-01-01T23:26:13+00:00",
+   "url": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/"
   },
   {
    "category": "India Politics",
-   "headline": "Two held in Tirupattur for possession of ganja",
-   "blurb": "",
+   "headline": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+   "blurb": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arrest in the case so far",
    "source": "The Hindu",
-   "ts": "2027-01-01T19:25:35+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/two-held-in-tirupattur-for-possession-of-ganja/article71880258.ece"
+   "ts": "2027-01-01T21:18:22+00:00",
+   "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
   },
   {
    "category": "AI",
@@ -316,11 +316,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "blurb": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "blurb": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
    "source": "BBC",
-   "ts": "2027-01-01T17:37:50+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T18:18:02+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -332,19 +332,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "Mamdani introduces new cats, Lovey and Dovey",
-   "blurb": "New York City Mayor Zohran Mamdani (D) on Friday introduced two new cats living with him and New York City first lady Rama Duwaji, Lovey and Dovey. \"Happy New Year from the newest residents of Gracie—Lovey and Dovey. Thank you to @NYCACC for the best cats we could ever ask for,\" Mamdani wrote on the...",
+   "headline": "Mamdani: Preliminary findings show NYC explosion was accidental",
+   "blurb": "A truck explosion that injured eight people in Manhattan on Friday morning appears to have been accidental, according to preliminary findings shared by New York City Mayor Zohran Mamdani (D). In an afternoon social media post, Mamdani said the initial investigation determined the explosion was “likely caused by a propane tank in the truck.” “Our...",
    "source": "The Hill",
-   "ts": "2027-01-01T18:10:31+00:00",
-   "url": "https://thehill.com/blogs/in-the-know/6311762-mamdani-adopts-acc-cats/"
+   "ts": "2027-01-01T23:04:16+00:00",
+   "url": "https://thehill.com/homenews/state-watch/6312118-manhattan-truck-explosion-accidental-findings-mamdani/"
   },
   {
    "category": "India Politics",
-   "headline": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
-   "blurb": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
+   "headline": "U.P. government forms panel to probe alleged irregularities in TGT-PGT exam",
+   "blurb": "Aspirants of Trained Graduate Teachers (TGT)-Post Graduate Teachers (PGT) examination continued protest in Prayagraj alleging irregularities in the examination held between December 15-24",
    "source": "The Hindu",
-   "ts": "2027-01-01T19:24:35+00:00",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece"
+   "ts": "2027-01-01T20:57:05+00:00",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-government-forms-panel-to-probe-alleged-irregularities-in-tgt-pgt-exam/article71881172.ece"
   },
   {
    "category": "AI",
@@ -372,11 +372,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Inside Havana shipyard targeted by US strikes",
-   "blurb": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "blurb": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
    "source": "BBC",
-   "ts": "2027-01-01T17:12:38+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T17:37:50+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -388,19 +388,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "Cuba started drone development as early as 2022, intel officials tell lawmakers",
-   "blurb": "Cuba began domestically producing drones as early as 2022 and has likely been testing some unmanned systems for more than a year, top intelligence officials told lawmakers Thursday. The island nation has tested and developed unmanned surface vessels, unmanned underwater vehicles and unmanned aerial vehicles, including \"some that can be modified for one-way attack,\" the...",
+   "headline": "Cuba says drones destroyed by US were 'purely defensive'",
+   "blurb": "A Cuban official said Friday the drones the U.S. military targeted in its attack on a Havana shipyard earlier this week were solely for defensive use. Lázaro Hernández Gómez, director of the Granma Military Industrial Enterprise complex, told reporters during a walkthrough of the site the technology was \"purely defensive. … It could not in...",
    "source": "The Hill",
-   "ts": "2027-01-01T17:58:55+00:00",
-   "url": "https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones/"
+   "ts": "2027-01-01T22:45:50+00:00",
+   "url": "https://thehill.com/policy/international/6312090-cuban-official-drones-defensive-u-s-strike/"
   },
   {
    "category": "India Politics",
-   "headline": "Vellore Corporation demolishes encroachments at new bus terminus",
-   "blurb": "",
+   "headline": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+   "blurb": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
    "source": "The Hindu",
-   "ts": "2027-01-01T19:24:14+00:00",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/vellore-corporation-demolishes-encroachments-at-new-bus-terminus/article71880263.ece"
+   "ts": "2027-01-01T20:48:17+00:00",
+   "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece"
   },
   {
    "category": "AI",
@@ -428,11 +428,11 @@
   },
   {
    "category": "Geopolitics",
-   "headline": "Powerful storm threatens second tornado near Los Angeles",
-   "blurb": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+   "headline": "Inside Havana shipyard targeted by US strikes",
+   "blurb": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
    "source": "BBC",
-   "ts": "2027-01-01T16:37:30+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+   "ts": "2027-01-01T17:12:38+00:00",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
   },
   {
    "category": "Macro",
@@ -444,19 +444,19 @@
   },
   {
    "category": "US Politics",
-   "headline": "Woman filmed harassing California train passenger fired by employer",
-   "blurb": "\"Nobody should be treated like that,\" the man who was targeted said. \"No matter your age, your occupation, where you are from, or what language you speak.\"",
+   "headline": "Should adults get measles vaccine? Experts say yes for some amid outbreaks",
+   "blurb": "Public health experts are advising some adults to get vaccinated against measles as cases climb across the country. While filling vaccination gaps in younger populations remains the central focus of immunization efforts, the Centers for Disease Control and Prevention (CDC) recommends that people born in or after 1957 who are unsure of their measles vaccination...",
    "source": "The Hill",
-   "ts": "2027-01-01T17:52:26+00:00",
-   "url": "https://thehill.com/homenews/state-watch/6311778-woman-fired-caltrain-racist-harassment/"
+   "ts": "2027-01-01T22:00:00+00:00",
+   "url": "https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination/"
   },
   {
    "category": "India Politics",
-   "headline": "Telangana High Court sets norms for AI usage in administration",
-   "blurb": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and without independent verification and application of mind cannot be permitted; lays down protocols to be followed by the authorities in the use of AI",
+   "headline": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+   "blurb": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
    "source": "The Hindu",
-   "ts": "2027-01-01T19:22:55+00:00",
-   "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece"
+   "ts": "2027-01-01T20:23:28+00:00",
+   "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece"
   },
   {
    "category": "AI",
